@@ -1,15 +1,14 @@
 {
-  "checkedAt": "2026-12-02T17:00:02.912Z",
+  "checkedAt": "2026-12-03T09:05:41.785Z",
   "source": "https://www.cogginnissanatlantic.com",
   "account": "cogginnissanonatlantic",
   "complete": true,
-  "total": 243,
+  "total": 239,
   "inventoryVins": [
     "3N8AP6BE9VL327040",
     "3N8AP6BE4VL325969",
     "3N8AP6BE7VL339459",
     "3N1AB9CV3VY224938",
-    "3N1AB9CV8VY247048",
     "3N1AB9CV6VY245167",
     "3N1AB9CV1VY250793",
     "3N1AB9CV3VY250729",
@@ -35,7 +34,6 @@
     "3N1AB9DV7VY228814",
     "3N1AB9DV4VY206947",
     "3N1AB9DV2VY206669",
-    "3N8AP6CB5VL320865",
     "3N8AP6CB0VL324421",
     "3N8AP6CB6VL325119",
     "3N8AP6CB9VL325146",
@@ -138,7 +136,6 @@
     "1N6ED1EJ4TN655753",
     "1N6ED1EJ3TN672057",
     "1N6ED1EJ2TN678903",
-    "1N6ED1EJ6TN679665",
     "1N6ED1EJ9VN609385",
     "1N6ED1EJ9VN608060",
     "1N6ED1EJ7VN622250",
@@ -192,19 +189,16 @@
     "5N1AZ3DS6VC112245",
     "5N1DR3DV9TC297492",
     "JN1BZ4BH1TM501049",
-    "5N1DR3DK5TC307246",
     "5N1AZ3DT4VC110115",
     "JN8AY3EE1V9460360",
     "JN8AY3CH8T9730548",
     "JN8AY3CH5T9730541",
     "1N6ED1EKXVN614619",
-    "3N1CB51D96L583740",
     "1N4AL3AP7FC425737",
     "3TMAZ5CN5GM016233",
     "JN1AZ4EH2GM931301",
     "5N1AZ2MG7HN140960",
     "5N1DR2MN1HC658733",
-    "1FADP3H27HL212799",
     "1C6RR6FT3JS221803",
     "4T1B61HK7JU135887",
     "5N1AZ2MGXJN128937",
@@ -215,6 +209,8 @@
     "1N4BL4BV7KC256269",
     "3FADP4BJ3KM164889",
     "5N1AZ2MJ6KN163603",
+    "3N1AB7AP6KY400899",
+    "1N6ED0CF0LN722437",
     "3N1CN8EV4ML826203",
     "5N1AT3BA2MC745514",
     "5N1AT3CAXMC828090",
@@ -237,7 +233,6 @@
     "5N1DR3DG1SC204321",
     "5TDYRKEC8SS242641",
     "5N1BT3BA4TC714686",
-    "3N1AB9EW6TY268578",
     "5N1AZ3CS4TC100870",
     "1N6ED1FJ2TN653384",
     "3N8AP6DA7TL309191",
@@ -247,7 +242,8 @@
     "JA4T0LA97TZ029873",
     "3N8AP6CE5TL309078",
     "JN1BZ4BH6VM550377",
-    "JN1BZ4BH1VM551064"
+    "JN1BZ4BH1VM551064",
+    "3N1AB9BV8VY243776"
   ],
   "vehicles": [
     {
@@ -267,7 +263,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-391b9db4ac1835231353a5d464f85a92.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL325969",
@@ -286,7 +282,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-44ce5cdfac181a19555748b6afd763d1.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL339459",
@@ -305,7 +301,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-f9af521eac183dfb4f41b157d0da5c9c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY224938",
@@ -324,26 +320,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-dda44e10ac181130db090a68f02a54f6.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "CJNVY247048",
-      "vin": "3N1AB9CV8VY247048",
-      "condition": "new",
-      "year": 2027,
-      "make": "Nissan",
-      "model": "Sentra",
-      "trim": "SV",
-      "color": "White",
-      "interiorColor": "Gray",
-      "mileage": null,
-      "msrp": 25945,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a4233115ac1800e06ea8fa61034577fe.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY245167",
@@ -362,7 +339,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a4233243ac182461e020f7bc683ff46e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY250793",
@@ -381,7 +358,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-d543af9dac183689e79dc0973b60cc8c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY250729",
@@ -400,7 +377,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-e73bdf4cac181dd197bdbdb93acfa6b6.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY252973",
@@ -419,7 +396,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-ea3c3462ac184b816384492273e08121.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VY254916",
@@ -438,7 +415,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-ef2c1518ac18110bd601a2e31c0e218b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VY254913",
@@ -457,7 +434,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-ef2c1662ac184d965eda863908d8d1d8.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VY253844",
@@ -476,7 +453,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-ef2c191bac185e6998a54871476dc688.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY253214",
@@ -495,7 +472,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-0ddc09fdac182d2e0469fb783a22ee6e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY241763",
@@ -514,7 +491,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-c6eececfac183b5a737be74c14f13e9f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VY254053",
@@ -533,7 +510,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-ea3c3061ac18352ba12d3da3c726c98a.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL334738",
@@ -552,7 +529,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-c6eed105ac184c26a5569d0de9524501.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VL340714",
@@ -571,7 +548,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-f9af506cac183f258afb53540d171403.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY246211",
@@ -590,7 +567,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a4232fddac1842b5072d655b9068fc18.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL320249",
@@ -609,7 +586,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-391ba126ac1835231353a5d4150cae18.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CNAVY216169",
@@ -628,7 +605,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1302019cac185301376147f07e48d6c7.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY229987",
@@ -647,7 +624,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1123b397ac183210c430dfaa33bba3e9.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY235474",
@@ -666,7 +643,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-25bd18dfac1845a2c588d9a5b90d737b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY214399",
@@ -685,7 +662,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-5298ab30ac184f13ed91f8cbe7276fa0.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY203585",
@@ -704,7 +681,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-68026440ac184d75e32c2e10f70b622b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY214880",
@@ -723,7 +700,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-68026e6aac184bccd6d58c5b9d4beebb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY217616",
@@ -742,7 +719,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a6639639ac18279fde168c344aaeddc3.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY217071",
@@ -761,7 +738,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-aa24c304ac18279fde168c34a04b21c3.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY228814",
@@ -780,7 +757,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-127b18c4ac1815683e0f53880d4d9602.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY206947",
@@ -799,7 +776,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1f193247ac18341f4df4ff9e4ad113fa.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY206669",
@@ -818,26 +795,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1f193d56ac1842897581138d11c1061c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "CJNVL320865",
-      "vin": "3N8AP6CB5VL320865",
-      "condition": "new",
-      "year": 2027,
-      "make": "Nissan",
-      "model": "Kicks",
-      "trim": "SV",
-      "color": "Brown",
-      "interiorColor": "Gray",
-      "mileage": null,
-      "msrp": 28515,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-1b70683bac183bd6400d388ce49f76e7.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL324421",
@@ -856,7 +814,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-17a15144ac1831418a026fd31afda11a.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL325119",
@@ -875,7 +833,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-1b7066f0ac180d50c4c90ee1128fa121.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL325146",
@@ -894,7 +852,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-23570bc0ac180fbb83f769e40fe413f0.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL328296",
@@ -913,7 +871,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-44ce58c2ac184aac7d7b10fee39fb16d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL327996",
@@ -932,7 +890,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-44ce5a18ac184ee43516cb47374cfa36.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL328966",
@@ -951,7 +909,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-49f59951ac1814a3e95687bafc27c54c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL329248",
@@ -970,7 +928,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-49f59ad8ac184ee43516cb47f8cd897d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL329055",
@@ -989,7 +947,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-49f5a02aac1826babac76bb12573c202.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL329902",
@@ -1008,7 +966,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-65af7459ac1848eb3b80d88abb6d5363.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL330361",
@@ -1027,7 +985,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-65af7599ac183997d1488028035cc2b9.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL304475",
@@ -1046,7 +1004,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-6c580340ac183b721f3e022385daec92.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL304801",
@@ -1065,7 +1023,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-a59707c3ac185bc6fc1af9b507ce6fed.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL304251",
@@ -1084,7 +1042,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-a59717b5ac1851979897d8869df824dc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260076",
@@ -1103,7 +1061,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Kicks-in-Jacksonville-64d622e1ac185252e576917f245c99c8.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL308035",
@@ -1122,7 +1080,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-a5970641ac183ecbd73d4eaec30bd584.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL317987",
@@ -1141,7 +1099,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-c90ac5e1ac180edf8db7c817956edf23.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL307187",
@@ -1160,7 +1118,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-127b1674ac180d50c4c90ee1eae033a0.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL307132",
@@ -1179,7 +1137,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-164a09c6ac1831418a026fd3dd14305f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL303732",
@@ -1198,7 +1156,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-44ce5ba8ac184ee43516cb47627c3c80.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL320422",
@@ -1217,7 +1175,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-17a14fdfac1844cced8e7ffca5ec69bd.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL331401",
@@ -1236,7 +1194,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-833d0dc4ac181f3d0fc7ccd9f1edc340.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN365020",
@@ -1255,7 +1213,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Altima-in-Jacksonville-d87e3afaac183e1692c7be596a29fd94.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVY207102",
@@ -1274,7 +1232,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a5970d01ac185fef39d0f00fc01b312e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN365779",
@@ -1293,7 +1251,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Altima-in-Jacksonville-f4fb1bbbac180048e88f6d7e3b129b24.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "TC874923D",
@@ -1312,7 +1270,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-cafbb786ac1814a66a8e8c5e41a4b4c7.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN357641",
@@ -1331,7 +1289,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Altima-in-Jacksonville-1f193798ac181da0dd1bebc310b6125f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVL317288",
@@ -1350,7 +1308,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-391b9b3bac18067071592c04a28d0c33.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC670631",
@@ -1369,7 +1327,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-bc6c3d7aac184ff9ddf8de418b45fba4.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC670282",
@@ -1388,7 +1346,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b1794ac180d50c4c90ee182513027.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC687640",
@@ -1407,7 +1365,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-49f5957aac1840e209bf44d21f5a98ba.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC692628",
@@ -1426,7 +1384,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-6dc7b67eac1848eb3b80d88a0f74b093.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC696890",
@@ -1445,7 +1403,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-c6eed575ac1830faa63d6f96c1edbb84.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC699484",
@@ -1464,7 +1422,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-c6eed6adac1843157aee933ea50ba361.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC679276",
@@ -1483,7 +1441,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b1529ac1806945ded6275cdfece05.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC693679",
@@ -1502,7 +1460,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-6dc7b556ac185949e7beb42ff3d60d08.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC692818",
@@ -1521,7 +1479,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-6dc7b7a4ac183997d148802878b5e7ed.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC695490",
@@ -1540,7 +1498,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-9219cf99ac182386efd5c8765ceb9223.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC692133",
@@ -1559,7 +1517,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-9219d0bcac182a678e69018bcb8b2e21.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC695433",
@@ -1578,7 +1536,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-c6eed211ac184c26a5569d0d18cbfc58.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC695349",
@@ -1597,7 +1555,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-c6eed47eac1832b5b898a9dd23a37191.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC700560",
@@ -1616,7 +1574,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-ea3c2db5ac1856ab35d6b687f5f9fff7.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC700381",
@@ -1635,7 +1593,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-ea3c2f4bac185e6998a54871c47e961f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VC703860",
@@ -1654,7 +1612,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-0ddc08b0ac1840f8c4e1df9fc554aae5.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC678762",
@@ -1673,7 +1631,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1b7069b0ac1854fcdbbb7336b24cb107.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC691645",
@@ -1692,7 +1650,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-9219ce6eac1817dfac417dcd0bcad66b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC680583",
@@ -1711,7 +1669,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b12abac1815683e0f53881b15f143.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC673978",
@@ -1730,7 +1688,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b13e7ac185c43e2a374ec39621e96.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC696500",
@@ -1749,7 +1707,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-a4232e6aac1819391fa31a93f741bf74.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC880592",
@@ -1768,7 +1726,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-2f236a32ac18393ecccba8dd9baf5cbb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC880529",
@@ -1787,7 +1745,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-2f236c20ac185c86595994b6d690e5d6.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC880352",
@@ -1806,7 +1764,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-2f236dfdac181fb2fad705a47a1e20ad.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC880398",
@@ -1825,7 +1783,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-2f236f9dac181fb2fad705a4003e9055.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC889326",
@@ -1844,7 +1802,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-484c7c65ac1827bd9540ac678ebe587e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC891461",
@@ -1863,7 +1821,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-5db335faac184ab54e39a495b2211b2a.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC891195",
@@ -1882,7 +1840,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-5db33888ac18005db88bfdc451584831.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC876124",
@@ -1901,7 +1859,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-fc8e0c6aac18341fab2e75cb14042d83.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC876087",
@@ -1920,7 +1878,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-fc8e0dcbac1820d641fd659972244014.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC880639",
@@ -1939,7 +1897,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-2f2371b5ac18090df99629c9c6d86465.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC681636",
@@ -1958,7 +1916,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b117aac1844cced8e7ffc3f8854bc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VC690472",
@@ -1977,7 +1935,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-6dc7bf56ac18580bd9dc5bbe829e8601.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC696884",
@@ -1996,7 +1954,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-a4232cd2ac18146d3def4bf363823a81.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC885232",
@@ -2015,7 +1973,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-68026592ac185ca9e7e2cb7fc7461d2c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC694899",
@@ -2034,7 +1992,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-a4232b8eac185057c76f07d42a6450e9.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC676733",
@@ -2053,7 +2011,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1123b0f6ac182bbee63c6cf33482d066.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC673881",
@@ -2072,7 +2030,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1123b737ac180fd524801314d3e36d85.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC676681",
@@ -2091,7 +2049,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b0ef0ac1815683e0f5388d370c26b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC682410",
@@ -2110,7 +2068,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b103cac180d50c4c90ee1309512ed.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC680439",
@@ -2129,7 +2087,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-25bd1793ac185f3ac5185ec487aee5b5.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC684106",
@@ -2148,7 +2106,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-391ba25dac18570c4725e22f8eef9712.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC695280",
@@ -2167,7 +2125,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-9219d778ac18146d3def4bf3cb100ef5.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC881494",
@@ -2186,7 +2144,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-b01c8e23ac18279fde168c34061cba7f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC673397",
@@ -2205,7 +2163,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-f4fb1a7bac180048e88f6d7ebcd1606e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC678015",
@@ -2224,7 +2182,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-f4fb1d97ac181555db079d353c288f58.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC673467",
@@ -2243,7 +2201,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1123aa7cac183210c430dfaa00c13e27.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC673187",
@@ -2262,7 +2220,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1123b4eaac180fd52480131491ce0d71.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC682580",
@@ -2281,7 +2239,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b1b80ac1831418a026fd3e802ddf4.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC682356",
@@ -2300,7 +2258,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-127b1cddac180fd524801314337d3707.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC681123",
@@ -2319,7 +2277,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1b706342ac183bd6400d388cc5862b86.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC682538",
@@ -2338,7 +2296,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-23570a7bac18265c5d7dcd3d87f48803.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC689724",
@@ -2357,7 +2315,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-65af70c1ac1822f5a3c0cac985a32c6f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC693218",
@@ -2376,7 +2334,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-6dc7be39ac181f93afca8f15ad84b02c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC699374",
@@ -2395,7 +2353,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-c6eecfe7ac1830faa63d6f96833a8c88.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC889069",
@@ -2414,7 +2372,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-5db339cbac182f002812faeb8b502fb2.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC890872",
@@ -2433,7 +2391,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-71a82880ac1813b262e6ac10634b4fa4.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC894197",
@@ -2452,7 +2410,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-a6639781ac18279fde168c3429525157.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC894134",
@@ -2471,7 +2429,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-a6639c9eac180edf8db7c817c6791694.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC894404",
@@ -2490,7 +2448,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-aa24bc10ac185bc6fc1af9b5c5e3a7ed.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN607543",
@@ -2509,7 +2467,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-aa24cddcac1817c99dfd0f5c7283f838.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN613577",
@@ -2528,7 +2486,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-1123ad2cac1806945ded627551a64359.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC683183",
@@ -2547,7 +2505,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Rogue-in-Jacksonville-1b706d8fac183210c430dfaa185e1051.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN604707",
@@ -2566,7 +2524,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-620d5f5fac180b7620d871aec2bccafb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN675503",
@@ -2585,7 +2543,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-7277d475ac181c46cdfd0dfe004efc95.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN601264",
@@ -2604,7 +2562,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-6c57ff64ac1859f7ab7450ad18263b1d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN601121",
@@ -2623,7 +2581,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-6c58020eac18278e4c624aba2a9257b9.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN607949",
@@ -2642,7 +2600,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8b3ec32fac18112a41dc78ae95dcee27.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN600349",
@@ -2661,7 +2619,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-6c57f5cdac1849bfafd15ef59cf2f9bc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN609776",
@@ -2680,7 +2638,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-c90ac841ac1812bef6ec80185f5c23ed.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN605736",
@@ -2699,7 +2657,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-f4fb1759ac184161c3469b7581e36c19.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN608793",
@@ -2718,7 +2676,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-a59710e7ac180452357e7dbbc319ae7d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJN260635",
@@ -2737,7 +2695,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-d9ca0629ac1839c94c8d3a4aafe4dfbc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN672057",
@@ -2756,7 +2714,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-f5014f85ac1848577d092645e8ab44bf.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTN678903",
@@ -2775,26 +2733,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-b3015930ac1836316e8e0c1631802f52.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "CJNTN679665",
-      "vin": "1N6ED1EJ6TN679665",
-      "condition": "new",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Frontier",
-      "trim": "SV",
-      "color": "Black",
-      "interiorColor": "Gray",
-      "mileage": null,
-      "msrp": 40585,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-d29b9a61ac182e013d1b274b7663b706.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN609385",
@@ -2813,7 +2752,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-aa24d015ac18431504067597d8a25413.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN608060",
@@ -2832,7 +2771,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8b3ec1d3ac1823ba6e362206ada7c5c9.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VN622250",
@@ -2851,7 +2790,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-b37e75eaac182688797bebd5441c3d46.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260163",
@@ -2870,7 +2809,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Frontier-in-Jacksonville-60e094c8ac1854109e3beb1a50341010.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN607504",
@@ -2889,7 +2828,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8b3ec47aac184d75e32c2e104dbb71ab.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VN623990",
@@ -2908,7 +2847,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-ef2c17bcac185e6998a54871112a2225.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VN625334",
@@ -2927,7 +2866,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-ef2c1a44ac185e6998a5487175b8cd0f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN617845",
@@ -2946,7 +2885,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-391ba385ac185fd0f33972f38e05acb6.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN601634",
@@ -2965,7 +2904,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-620d637fac181e63234f4fee0267255d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN620763",
@@ -2984,7 +2923,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8d541df1ac1842b56cb96808a1a9a11e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN621384",
@@ -3003,7 +2942,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-b37e7743ac184ff978a9883d441d66c2.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VN625629",
@@ -3022,7 +2961,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-ef2c13b7ac182010265842934cd1136d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN616115",
@@ -3041,7 +2980,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-391b9ed2ac18408556963d5e97ab757b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVN607975",
@@ -3060,7 +2999,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8b3ec08eac180ee004f7d21e34038317.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "TW013843D",
@@ -3079,7 +3018,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-c5d19a8cac185e90098054900e79ef55.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTW021253",
@@ -3098,7 +3037,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-f4bfc4e7ac181a97e52d58c47dfe9863.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC280725",
@@ -3117,7 +3056,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-f157c102ac18490df7541314e87bec9b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC280786",
@@ -3136,7 +3075,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-fc8e008fac180936a0a72ed8dbdd6d96.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CNATC280075",
@@ -3155,7 +3094,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-9065437fac1849e6c966ea6f6d7aa308.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "VC202279",
@@ -3174,7 +3113,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Pathfinder-in-Jacksonville-0ddc0787ac183d355ba5ea3eecc89020.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTW018161",
@@ -3193,7 +3132,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-a3b1e4a3ac181189b98677b05a6b6595.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC301369",
@@ -3212,7 +3151,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-25bd15bfac18551af8c02fae229cbcf8.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CNATN674071",
@@ -3231,7 +3170,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-1a24fa6cac18182097495ba86b2303ad.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC305534",
@@ -3250,7 +3189,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-6dc7bcfdac1822f5a3c0cac9deaa332e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTW020107",
@@ -3269,7 +3208,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-f4bfc3b6ac180b2ef137eb9f871ed356.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTW016220",
@@ -3288,7 +3227,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-9219d4b2ac182a678e69018b41268477.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC272842",
@@ -3307,7 +3246,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-514383a9ac1843223622966a018b8f0d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTW021237",
@@ -3326,7 +3265,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-febaea4fac182d298585b72fd947d3bc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJN260421",
@@ -3345,7 +3284,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-905c42d8ac182ccb5bdbebaef7f6e02c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJN260420",
@@ -3364,7 +3303,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-905c4683ac181d86d10bb9f72ec47812.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC269605",
@@ -3383,7 +3322,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-3d5d48e1ac180a3ce49606b46d03ddc2.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC276935",
@@ -3402,7 +3341,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-c2739ff7ac18065879bcb5eb873e67c8.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC276383",
@@ -3421,7 +3360,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-c273a289ac1829477e81ca70694e7bc1.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC278673",
@@ -3440,7 +3379,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-dd705b56ac185184d8a067b1c5b26cfc.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC293964",
@@ -3459,7 +3398,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-c90ac4b4ac183203d1d9fe255e61695d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC309518",
@@ -3478,7 +3417,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-0ddc063aac182d2e0469fb78cbe23b03.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC306486",
@@ -3497,7 +3436,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-6dc7bbdbac1822f5a3c0cac954d27c11.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC307557",
@@ -3516,7 +3455,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-a4232a0aac182a678e69018bf3288e3d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC308595",
@@ -3535,7 +3474,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-d543b0f7ac18100891b135ef01d0f8b2.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC297519",
@@ -3554,7 +3493,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-ee481624ac182dabbad5c25552a0a483.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC277147",
@@ -3573,7 +3512,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-c273a3a8ac1809a92caa6c07a03efa24.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTZ041279",
@@ -3592,7 +3531,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-Plug-In-Hybrid-in-Jacksonville-5143853aac1809e136d79eb2e221350e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC101106",
@@ -3611,7 +3550,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-6c57f8b3ac183d20eebe8ad19836c597.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC101503",
@@ -3630,7 +3569,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-4325aad1ac18460621052e7c2b2e507f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "TC296953D",
@@ -3649,7 +3588,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-d2a38e42ac18053f4b4d852e9e7554b1.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJN260453",
@@ -3668,7 +3607,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Murano-in-Jacksonville-2fcb6e9bac1846b2c5d9aed6821ca3ea.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTZ046796",
@@ -3687,7 +3626,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-Plug-In-Hybrid-in-Jacksonville-8a65e7e1ac18347aee8c697de1ade1bb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC108541",
@@ -3706,7 +3645,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-f4fb18edac180b5a8d6e7471ed625991.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC109468",
@@ -3725,7 +3664,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-1b7065b6ac184ea5d5917557a7d1ef3b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC105867",
@@ -3744,7 +3683,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-c90ac008ac1859095d9be20d6e13a70b.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC112245",
@@ -3763,7 +3702,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-ea3c3321ac1856ab35d6b68735d14b75.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTC297492",
@@ -3782,7 +3721,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-127b1a1dac180fd5248013140f28e1e2.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJN260133",
@@ -3801,26 +3740,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Z-in-Jacksonville-f675377aac185b829147d6b313b7481f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "TC307246",
-      "vin": "5N1DR3DK5TC307246",
-      "condition": "new",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "trim": "Platinum",
-      "color": "Gray",
-      "interiorColor": "Brown",
-      "mileage": null,
-      "msrp": 55910,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-0ddc0493ac1840f8c4e1df9ff72efdd5.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVC110115",
@@ -3839,7 +3759,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-391b9c8bac185fd0f33972f376f547db.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "V9460360",
@@ -3858,7 +3778,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Armada-in-Jacksonville-f4bfc295ac1800901df2ca9f82fb0feb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNT9730548",
@@ -3877,7 +3797,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Armada-in-Jacksonville-ed17cf4dac18336d3f8a8d6f810ca39e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNT9730541",
@@ -3896,7 +3816,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Armada-in-Jacksonville-ce3192b0ac185bc0410e180bea158777.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CNAVN614619",
@@ -3915,26 +3835,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-36e5714bac181099731b9f3a44b95ccd.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "6L583740T",
-      "vin": "3N1CB51D96L583740",
-      "condition": "used",
-      "year": 2006,
-      "make": "Nissan",
-      "model": "Sentra",
-      "trim": "1.8S",
-      "color": "Silver",
-      "interiorColor": "Gray",
-      "mileage": 104087,
-      "msrp": null,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2006-Nissan-Sentra-in-Jacksonville-35fae531ac1853de8eaa8e94f075a0de.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "FC425737T",
@@ -3953,7 +3854,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2015-Nissan-Altima-in-Jacksonville-ba61e48cac1803e19c0cf696c1144e64.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "GM016233T",
@@ -3972,7 +3873,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Toyota/2016-Toyota-Tacoma-in-Jacksonville-26360300ac1835e6a9acc83d04fb781f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "GM931301S",
@@ -3991,7 +3892,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2016-Nissan-370Z-in-Jacksonville-35fae66cac18037e9f76b2d267681463.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "HN140960T",
@@ -4010,7 +3911,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2017-Nissan-Murano-in-Jacksonville-ba61e30eac181692208c0f6fca164a86.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "HC658733T",
@@ -4029,26 +3930,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2017-Nissan-Pathfinder-in-Jacksonville-26360150ac183d35f9ee96439297e4e4.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "HL212799T",
-      "vin": "1FADP3H27HL212799",
-      "condition": "used",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Focus",
-      "trim": "SEL",
-      "color": "Black",
-      "interiorColor": "Black",
-      "mileage": 169697,
-      "msrp": null,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Ford/2017-Ford-Focus-in-Jacksonville-2d2ed2c2ac18182097495ba8e4290d4e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTJS221803",
@@ -4067,7 +3949,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Ram/2018-Ram-1500-in-Jacksonville-f8e3db51ac184360c70a902ab49de68e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "JU135887T",
@@ -4086,7 +3968,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Toyota/2018-Toyota-Camry-in-Jacksonville-cb55f59fac185b3f2fa96a44ec96cf6d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "JN128937T",
@@ -4105,7 +3987,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2018-Nissan-Murano-in-Jacksonville-d4158e7bac18100891b135ef8f15de3d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "J3057983T",
@@ -4124,7 +4006,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Toyota/2018-Toyota-Prius-in-Jacksonville-2635ffbcac18418c701cd76db0508678.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTKW623041",
@@ -4143,7 +4025,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Jeep/2019-Jeep-Wrangler-in-Jacksonville-a44c96efac1851979897d886e1fd24d6.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "KD509241T",
@@ -4162,7 +4044,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Toyota/2019-Toyota-RAV4-in-Jacksonville-a07a3484ac18240ddaef9832eb3b7229.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "KL365310S",
@@ -4181,7 +4063,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Versa-Note-in-Jacksonville-f7e96706ac185c6baa6b7e46d6098f4f.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "KC256269T",
@@ -4200,7 +4082,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Altima-in-Jacksonville-f9af2a76ac185835d41909edc61d4ec3.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "KM164889T",
@@ -4219,7 +4101,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Ford/2019-Ford-Fiesta-in-Jacksonville-040ae060ac18150fc7e843b298c63fa0.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "KN163603TA",
@@ -4238,7 +4120,45 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Murano-in-Jacksonville-35fae2e1ac183e02992f4da68f018689.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
+    },
+    {
+      "stockNumber": "KY400899T",
+      "vin": "3N1AB7AP6KY400899",
+      "condition": "used",
+      "year": 2019,
+      "make": "Nissan",
+      "model": "Sentra",
+      "trim": "S",
+      "color": "Black",
+      "interiorColor": "Gray",
+      "mileage": 153352,
+      "msrp": null,
+      "advertisedPrice": null,
+      "dealerDiscount": null,
+      "discountKind": "",
+      "sourceName": "Official dealer public inventory",
+      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Sentra-in-Jacksonville-39187791ac182f0315654a81f9382392.htm",
+      "checkedAt": "2026-12-03T09:05:41.785Z"
+    },
+    {
+      "stockNumber": "LN722437T",
+      "vin": "1N6ED0CF0LN722437",
+      "condition": "used",
+      "year": 2020,
+      "make": "Nissan",
+      "model": "Frontier",
+      "trim": "SV",
+      "color": "White",
+      "interiorColor": "Gray",
+      "mileage": 55481,
+      "msrp": null,
+      "advertisedPrice": null,
+      "dealerDiscount": null,
+      "discountKind": "",
+      "sourceName": "Official dealer public inventory",
+      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2020-Nissan-Frontier-in-Jacksonville-3b217e9bac1821046063ba7cd0c918db.htm",
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "ML826203T",
@@ -4257,7 +4177,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2021-Nissan-Versa-in-Jacksonville-724a335eac1855aa99cc24c3671d7a85.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "MC745514T",
@@ -4276,7 +4196,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2021-Nissan-Rogue-in-Jacksonville-dea5826cac185c1036044b3207446f53.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "MC828090T",
@@ -4295,7 +4215,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2021-Nissan-Rogue-in-Jacksonville-02375ca7ac1800af6b1f365c1b38007d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTNC111336",
@@ -4314,7 +4234,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2022-Nissan-Murano-in-Jacksonville-e1e06821ac18317c333ce9bd9f54cb2c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "NL496334T",
@@ -4333,7 +4253,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2022-Nissan-Kicks-in-Jacksonville-d01d547cac183f1e9f5905f9831fe80d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTPC754052",
@@ -4352,7 +4272,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2023-Nissan-Rogue-in-Jacksonville-3e6a8975ac185fd0f33972f33ace9238.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "PC749184T",
@@ -4371,7 +4291,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2023-Nissan-Rogue-in-Jacksonville-724a34f6ac181f3d0fc7ccd9dea0f595.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "PW312706T",
@@ -4390,7 +4310,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2023-Nissan-Rogue-in-Jacksonville-7a1189f4ac183997ad020d88278912d3.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "PC785234T",
@@ -4409,7 +4329,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2023-Nissan-Rogue-in-Jacksonville-742161d0ac185d005aaedd20af939d1c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "PC116853T",
@@ -4428,7 +4348,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2023-Nissan-Murano-in-Jacksonville-11c87dc3ac18449392bcd32dad08e913.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "PH648504T",
@@ -4447,7 +4367,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Dodge/2023-Dodge-Charger-in-Jacksonville-21398bbdac18583511ff7a667df3a747.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "P9835289T",
@@ -4466,7 +4386,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2023-Nissan-Armada-in-Jacksonville-30ba8841ac18544c04f1686e687ede10.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTR1156407",
@@ -4485,7 +4405,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Mazda/2024-Mazda-CX-90-Plug-In-Hybrid-in-Jacksonville-f8e3ddb9ac180048e88f6d7e20c62f6d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTRL560742",
@@ -4504,7 +4424,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2024-Nissan-Kicks-in-Jacksonville-4374f4b5ac182ca389c28a5aa17d1f06.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "RY218307T",
@@ -4523,7 +4443,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2024-Nissan-Sentra-in-Jacksonville-0ca05b5eac1847f924a345f95d104729.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CHOTSE000436",
@@ -4542,7 +4462,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Honda/2025-Honda-CR-V-in-Jacksonville-3bfff453ac1823476a7eab3f10c6b126.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "SR527571T",
@@ -4561,7 +4481,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Chrysler/2025-Chrysler-Pacifica-in-Jacksonville-c7d19e6eac185bc6fc1af9b5b3786d87.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "SN377704P",
@@ -4580,7 +4500,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2025-Nissan-Altima-in-Jacksonville-edaad1ddac184b81442233d491cdd8a1.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "SN340904P",
@@ -4599,7 +4519,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2025-Nissan-Altima-in-Jacksonville-edaad30cac182797be667a6583582c70.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "SC204321T",
@@ -4618,7 +4538,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2025-Nissan-Pathfinder-in-Jacksonville-fd0f4f51ac183dfb8bcccbedac435773.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "SS242641S",
@@ -4637,7 +4557,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Toyota/2025-Toyota-Sienna-in-Jacksonville-30ba867bac181193352259750f89f0df.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "714686",
@@ -4656,26 +4576,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Rogue-in-Jacksonville-64d621e8ac1819733e9ca9c42dae020e.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
-    },
-    {
-      "stockNumber": "CJNL260521",
-      "vin": "3N1AB9EW6TY268578",
-      "condition": "used",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Sentra",
-      "trim": "SL",
-      "color": "Black",
-      "interiorColor": "Gray",
-      "mileage": 7966,
-      "msrp": null,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2026-Nissan-Sentra-in-Jacksonville-a080d479ac182d59c0f767e204977fd5.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260061",
@@ -4694,7 +4595,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Murano-in-Jacksonville-d0fbb92fac185b829147d6b341342037.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNTTN653384",
@@ -4713,7 +4614,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Frontier-in-Jacksonville-e1e06952ac185bc0410e180b1e10cecb.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260024",
@@ -4732,7 +4633,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Kicks-in-Jacksonville-587669e0ac183d319ef18547fdbbd569.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "TL405576T",
@@ -4751,7 +4652,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Kicks-in-Jacksonville-d6181203ac18101fae2fc5585bd0753d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "TC303780T",
@@ -4770,7 +4671,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-b2fc2409ac18031ef338a299d9146e22.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260390",
@@ -4789,7 +4690,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Murano-in-Jacksonville-0bf92db3ac1857715e05f4fdde145f9d.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNL260605",
@@ -4808,7 +4709,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2026-Nissan-Rogue-Plug-In-Hybrid-in-Jacksonville-fdc88f82ac1828a51474883969abc325.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "309078",
@@ -4827,7 +4728,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2026-Nissan-Kicks-in-Jacksonville-97b025bfac183940af9ec96b08a11a45.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVM550377",
@@ -4846,7 +4747,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Z-in-Jacksonville-1f1941a8ac180771c28b0c0e848b1118.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     },
     {
       "stockNumber": "CJNVM551064",
@@ -4865,15 +4766,32 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Z-in-Jacksonville-1f1949f5ac180771c28b0c0e13a5b16c.htm",
-      "checkedAt": "2026-12-02T17:00:02.912Z"
+      "checkedAt": "2026-12-03T09:05:41.785Z"
+    },
+    {
+      "stockNumber": "VY243776TA",
+      "vin": "3N1AB9BV8VY243776",
+      "condition": "used",
+      "year": 2027,
+      "make": "Nissan",
+      "model": "Sentra",
+      "trim": "S",
+      "color": "Black",
+      "interiorColor": "Gray",
+      "mileage": 1043,
+      "msrp": null,
+      "advertisedPrice": null,
+      "dealerDiscount": null,
+      "discountKind": "",
+      "sourceName": "Official dealer public inventory",
+      "sourceUrl": "https://www.cogginnissanatlantic.com/used/Nissan/2027-Nissan-Sentra-in-Jacksonville-a42333a3ac1817dfac417dcded5f44a0.htm",
+      "checkedAt": "2026-12-03T09:05:41.785Z"
     }
   ],
   "dailyChanges": {
-    "date": "2026-12-02",
-    "baselineDate": "2026-12-01",
+    "date": "2026-12-03",
+    "baselineDate": "2026-12-02",
     "baselineVins": [
-      "3N8AP6BE4VL320481",
-      "3N8AP6BEXVL323014",
       "3N8AP6BE9VL327040",
       "3N8AP6BE4VL325969",
       "3N8AP6BE7VL339459",
@@ -4904,7 +4822,6 @@
       "3N1AB9DV7VY228814",
       "3N1AB9DV4VY206947",
       "3N1AB9DV2VY206669",
-      "3N8AP6CB1VL314691",
       "3N8AP6CB5VL320865",
       "3N8AP6CB0VL324421",
       "3N8AP6CB6VL325119",
@@ -4930,6 +4847,7 @@
       "1N4BL4DV6TN365020",
       "3N1AB9DVXVY207102",
       "1N4BL4DV1TN365779",
+      "5N1BT3AA0TC874923",
       "1N4BL4DV9TN357641",
       "3N8AP6DD0VL317288",
       "5N1BT3BA6VC670631",
@@ -5049,7 +4967,6 @@
       "5N1DR3CS0TC308595",
       "5N1DR3CS4TC297519",
       "5N1DR3CS3TC277147",
-      "1N6ED1EK1VN602052",
       "JA4T0LA90TZ041279",
       "5N1AZ3CS1VC101106",
       "5N1AZ3CS0VC101503",
@@ -5067,8 +4984,11 @@
       "JN8AY3EE1V9460360",
       "JN8AY3CH8T9730548",
       "JN8AY3CH5T9730541",
+      "1N6ED1EKXVN614619",
+      "3N1CB51D96L583740",
       "1N4AL3AP7FC425737",
       "3TMAZ5CN5GM016233",
+      "JN1AZ4EH2GM931301",
       "5N1AZ2MG7HN140960",
       "5N1DR2MN1HC658733",
       "1FADP3H27HL212799",
@@ -5081,6 +5001,7 @@
       "3N1CE2CP2KL365310",
       "1N4BL4BV7KC256269",
       "3FADP4BJ3KM164889",
+      "5N1AZ2MJ6KN163603",
       "3N1CN8EV4ML826203",
       "5N1AT3BA2MC745514",
       "5N1AT3CAXMC828090",
@@ -5116,11 +5037,9 @@
       "JN1BZ4BH1VM551064"
     ],
     "addedVins": [
-      "5N1BT3AA0TC874923",
-      "1N6ED1EKXVN614619",
-      "3N1CB51D96L583740",
-      "JN1AZ4EH2GM931301",
-      "5N1AZ2MJ6KN163603"
+      "3N1AB7AP6KY400899",
+      "1N6ED0CF0LN722437",
+      "3N1AB9BV8VY243776"
     ]
   },
   "stocks": {
@@ -5130,7 +5049,6 @@
     "CJNVL325969": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-44ce5cdfac181a19555748b6afd763d1.htm",
     "CJNVL339459": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-f9af521eac183dfb4f41b157d0da5c9c.htm",
     "CJNVY224938": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-dda44e10ac181130db090a68f02a54f6.htm",
-    "CJNVY247048": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a4233115ac1800e06ea8fa61034577fe.htm",
     "CJNVY245167": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-a4233243ac182461e020f7bc683ff46e.htm",
     "CJNVY250793": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-d543af9dac183689e79dc0973b60cc8c.htm",
     "CJNVY250729": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-e73bdf4cac181dd197bdbdb93acfa6b6.htm",
@@ -5156,7 +5074,6 @@
     "CJNVY228814": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-127b18c4ac1815683e0f53880d4d9602.htm",
     "CJNVY206947": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1f193247ac18341f4df4ff9e4ad113fa.htm",
     "CJNVY206669": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Sentra-in-Jacksonville-1f193d56ac1842897581138d11c1061c.htm",
-    "CJNVL320865": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-1b70683bac183bd6400d388ce49f76e7.htm",
     "CJNVL324421": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-17a15144ac1831418a026fd31afda11a.htm",
     "CJNVL325119": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-1b7066f0ac180d50c4c90ee1128fa121.htm",
     "CJNVL325146": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Kicks-in-Jacksonville-23570bc0ac180fbb83f769e40fe413f0.htm",
@@ -5259,7 +5176,6 @@
     "CJN260635": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-d9ca0629ac1839c94c8d3a4aafe4dfbc.htm",
     "CJNTN672057": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-f5014f85ac1848577d092645e8ab44bf.htm",
     "CJNTN678903": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-b3015930ac1836316e8e0c1631802f52.htm",
-    "CJNTN679665": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Frontier-in-Jacksonville-d29b9a61ac182e013d1b274b7663b706.htm",
     "CJNVN609385": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-aa24d015ac18431504067597d8a25413.htm",
     "CJNVN608060": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-8b3ec1d3ac1823ba6e362206ada7c5c9.htm",
     "VN622250": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-b37e75eaac182688797bebd5441c3d46.htm",
@@ -5313,19 +5229,16 @@
     "CJNVC112245": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-ea3c3321ac1856ab35d6b68735d14b75.htm",
     "CJNTC297492": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-127b1a1dac180fd5248013140f28e1e2.htm",
     "CJN260133": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Z-in-Jacksonville-f675377aac185b829147d6b313b7481f.htm",
-    "TC307246": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Pathfinder-in-Jacksonville-0ddc0493ac1840f8c4e1df9ff72efdd5.htm",
     "CJNVC110115": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Murano-in-Jacksonville-391b9c8bac185fd0f33972f376f547db.htm",
     "V9460360": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Armada-in-Jacksonville-f4bfc295ac1800901df2ca9f82fb0feb.htm",
     "CJNT9730548": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Armada-in-Jacksonville-ed17cf4dac18336d3f8a8d6f810ca39e.htm",
     "CJNT9730541": "https://www.cogginnissanatlantic.com/new/Nissan/2026-Nissan-Armada-in-Jacksonville-ce3192b0ac185bc0410e180bea158777.htm",
     "CNAVN614619": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Frontier-in-Jacksonville-36e5714bac181099731b9f3a44b95ccd.htm",
-    "6L583740T": "https://www.cogginnissanatlantic.com/used/Nissan/2006-Nissan-Sentra-in-Jacksonville-35fae531ac1853de8eaa8e94f075a0de.htm",
     "FC425737T": "https://www.cogginnissanatlantic.com/used/Nissan/2015-Nissan-Altima-in-Jacksonville-ba61e48cac1803e19c0cf696c1144e64.htm",
     "GM016233T": "https://www.cogginnissanatlantic.com/used/Toyota/2016-Toyota-Tacoma-in-Jacksonville-26360300ac1835e6a9acc83d04fb781f.htm",
     "GM931301S": "https://www.cogginnissanatlantic.com/used/Nissan/2016-Nissan-370Z-in-Jacksonville-35fae66cac18037e9f76b2d267681463.htm",
     "HN140960T": "https://www.cogginnissanatlantic.com/used/Nissan/2017-Nissan-Murano-in-Jacksonville-ba61e30eac181692208c0f6fca164a86.htm",
     "HC658733T": "https://www.cogginnissanatlantic.com/used/Nissan/2017-Nissan-Pathfinder-in-Jacksonville-26360150ac183d35f9ee96439297e4e4.htm",
-    "HL212799T": "https://www.cogginnissanatlantic.com/used/Ford/2017-Ford-Focus-in-Jacksonville-2d2ed2c2ac18182097495ba8e4290d4e.htm",
     "CJNTJS221803": "https://www.cogginnissanatlantic.com/used/Ram/2018-Ram-1500-in-Jacksonville-f8e3db51ac184360c70a902ab49de68e.htm",
     "JU135887T": "https://www.cogginnissanatlantic.com/used/Toyota/2018-Toyota-Camry-in-Jacksonville-cb55f59fac185b3f2fa96a44ec96cf6d.htm",
     "JN128937T": "https://www.cogginnissanatlantic.com/used/Nissan/2018-Nissan-Murano-in-Jacksonville-d4158e7bac18100891b135ef8f15de3d.htm",
@@ -5336,6 +5249,8 @@
     "KC256269T": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Altima-in-Jacksonville-f9af2a76ac185835d41909edc61d4ec3.htm",
     "KM164889T": "https://www.cogginnissanatlantic.com/used/Ford/2019-Ford-Fiesta-in-Jacksonville-040ae060ac18150fc7e843b298c63fa0.htm",
     "KN163603TA": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Murano-in-Jacksonville-35fae2e1ac183e02992f4da68f018689.htm",
+    "KY400899T": "https://www.cogginnissanatlantic.com/used/Nissan/2019-Nissan-Sentra-in-Jacksonville-39187791ac182f0315654a81f9382392.htm",
+    "LN722437T": "https://www.cogginnissanatlantic.com/used/Nissan/2020-Nissan-Frontier-in-Jacksonville-3b217e9bac1821046063ba7cd0c918db.htm",
     "ML826203T": "https://www.cogginnissanatlantic.com/used/Nissan/2021-Nissan-Versa-in-Jacksonville-724a335eac1855aa99cc24c3671d7a85.htm",
     "MC745514T": "https://www.cogginnissanatlantic.com/certified/Nissan/2021-Nissan-Rogue-in-Jacksonville-dea5826cac185c1036044b3207446f53.htm",
     "MC828090T": "https://www.cogginnissanatlantic.com/used/Nissan/2021-Nissan-Rogue-in-Jacksonville-02375ca7ac1800af6b1f365c1b38007d.htm",
@@ -5357,7 +5272,6 @@
     "SN340904P": "https://www.cogginnissanatlantic.com/used/Nissan/2025-Nissan-Altima-in-Jacksonville-edaad30cac182797be667a6583582c70.htm",
     "SC204321T": "https://www.cogginnissanatlantic.com/certified/Nissan/2025-Nissan-Pathfinder-in-Jacksonville-fd0f4f51ac183dfb8bcccbedac435773.htm",
     "SS242641S": "https://www.cogginnissanatlantic.com/used/Toyota/2025-Toyota-Sienna-in-Jacksonville-30ba867bac181193352259750f89f0df.htm",
-    "CJNL260521": "https://www.cogginnissanatlantic.com/used/Nissan/2026-Nissan-Sentra-in-Jacksonville-a080d479ac182d59c0f767e204977fd5.htm",
     "CJNL260061": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Murano-in-Jacksonville-d0fbb92fac185b829147d6b341342037.htm",
     "CJNTTN653384": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Frontier-in-Jacksonville-e1e06952ac185bc0410e180b1e10cecb.htm",
     "CJNL260024": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Kicks-in-Jacksonville-587669e0ac183d319ef18547fdbbd569.htm",
@@ -5366,14 +5280,14 @@
     "CJNL260390": "https://www.cogginnissanatlantic.com/certified/Nissan/2026-Nissan-Murano-in-Jacksonville-0bf92db3ac1857715e05f4fdde145f9d.htm",
     "CJNL260605": "https://www.cogginnissanatlantic.com/used/Nissan/2026-Nissan-Rogue-Plug-In-Hybrid-in-Jacksonville-fdc88f82ac1828a51474883969abc325.htm",
     "CJNVM550377": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Z-in-Jacksonville-1f1941a8ac180771c28b0c0e848b1118.htm",
-    "CJNVM551064": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Z-in-Jacksonville-1f1949f5ac180771c28b0c0e13a5b16c.htm"
+    "CJNVM551064": "https://www.cogginnissanatlantic.com/new/Nissan/2027-Nissan-Z-in-Jacksonville-1f1949f5ac180771c28b0c0e13a5b16c.htm",
+    "VY243776TA": "https://www.cogginnissanatlantic.com/used/Nissan/2027-Nissan-Sentra-in-Jacksonville-a42333a3ac1817dfac417dcded5f44a0.htm"
   },
   "stockNumbers": {
     "3N8AP6BE9VL327040": "CJNVL327040",
     "3N8AP6BE4VL325969": "CJNVL325969",
     "3N8AP6BE7VL339459": "CJNVL339459",
     "3N1AB9CV3VY224938": "CJNVY224938",
-    "3N1AB9CV8VY247048": "CJNVY247048",
     "3N1AB9CV6VY245167": "CJNVY245167",
     "3N1AB9CV1VY250793": "CJNVY250793",
     "3N1AB9CV3VY250729": "CJNVY250729",
@@ -5399,7 +5313,6 @@
     "3N1AB9DV7VY228814": "CJNVY228814",
     "3N1AB9DV4VY206947": "CJNVY206947",
     "3N1AB9DV2VY206669": "CJNVY206669",
-    "3N8AP6CB5VL320865": "CJNVL320865",
     "3N8AP6CB0VL324421": "CJNVL324421",
     "3N8AP6CB6VL325119": "CJNVL325119",
     "3N8AP6CB9VL325146": "CJNVL325146",
@@ -5502,7 +5415,6 @@
     "1N6ED1EJ4TN655753": "CJN260635",
     "1N6ED1EJ3TN672057": "CJNTN672057",
     "1N6ED1EJ2TN678903": "CJNTN678903",
-    "1N6ED1EJ6TN679665": "CJNTN679665",
     "1N6ED1EJ9VN609385": "CJNVN609385",
     "1N6ED1EJ9VN608060": "CJNVN608060",
     "1N6ED1EJ7VN622250": "VN622250",
@@ -5556,19 +5468,16 @@
     "5N1AZ3DS6VC112245": "CJNVC112245",
     "5N1DR3DV9TC297492": "CJNTC297492",
     "JN1BZ4BH1TM501049": "CJN260133",
-    "5N1DR3DK5TC307246": "TC307246",
     "5N1AZ3DT4VC110115": "CJNVC110115",
     "JN8AY3EE1V9460360": "V9460360",
     "JN8AY3CH8T9730548": "CJNT9730548",
     "JN8AY3CH5T9730541": "CJNT9730541",
     "1N6ED1EKXVN614619": "CNAVN614619",
-    "3N1CB51D96L583740": "6L583740T",
     "1N4AL3AP7FC425737": "FC425737T",
     "3TMAZ5CN5GM016233": "GM016233T",
     "JN1AZ4EH2GM931301": "GM931301S",
     "5N1AZ2MG7HN140960": "HN140960T",
     "5N1DR2MN1HC658733": "HC658733T",
-    "1FADP3H27HL212799": "HL212799T",
     "1C6RR6FT3JS221803": "CJNTJS221803",
     "4T1B61HK7JU135887": "JU135887T",
     "5N1AZ2MGXJN128937": "JN128937T",
@@ -5579,6 +5488,8 @@
     "1N4BL4BV7KC256269": "KC256269T",
     "3FADP4BJ3KM164889": "KM164889T",
     "5N1AZ2MJ6KN163603": "KN163603TA",
+    "3N1AB7AP6KY400899": "KY400899T",
+    "1N6ED0CF0LN722437": "LN722437T",
     "3N1CN8EV4ML826203": "ML826203T",
     "5N1AT3BA2MC745514": "MC745514T",
     "5N1AT3CAXMC828090": "MC828090T",
@@ -5601,7 +5512,6 @@
     "5N1DR3DG1SC204321": "SC204321T",
     "5TDYRKEC8SS242641": "SS242641S",
     "5N1BT3BA4TC714686": "714686",
-    "3N1AB9EW6TY268578": "CJNL260521",
     "5N1AZ3CS4TC100870": "CJNL260061",
     "1N6ED1FJ2TN653384": "CJNTTN653384",
     "3N8AP6DA7TL309191": "CJNL260024",
@@ -5611,14 +5521,14 @@
     "JA4T0LA97TZ029873": "CJNL260605",
     "3N8AP6CE5TL309078": "309078",
     "JN1BZ4BH6VM550377": "CJNVM550377",
-    "JN1BZ4BH1VM551064": "CJNVM551064"
+    "JN1BZ4BH1VM551064": "CJNVM551064",
+    "3N1AB9BV8VY243776": "VY243776TA"
   },
   "conditions": {
     "3N8AP6BE9VL327040": "new",
     "3N8AP6BE4VL325969": "new",
     "3N8AP6BE7VL339459": "new",
     "3N1AB9CV3VY224938": "new",
-    "3N1AB9CV8VY247048": "new",
     "3N1AB9CV6VY245167": "new",
     "3N1AB9CV1VY250793": "new",
     "3N1AB9CV3VY250729": "new",
@@ -5644,7 +5554,6 @@
     "3N1AB9DV7VY228814": "new",
     "3N1AB9DV4VY206947": "new",
     "3N1AB9DV2VY206669": "new",
-    "3N8AP6CB5VL320865": "new",
     "3N8AP6CB0VL324421": "new",
     "3N8AP6CB6VL325119": "new",
     "3N8AP6CB9VL325146": "new",
@@ -5747,7 +5656,6 @@
     "1N6ED1EJ4TN655753": "new",
     "1N6ED1EJ3TN672057": "new",
     "1N6ED1EJ2TN678903": "new",
-    "1N6ED1EJ6TN679665": "new",
     "1N6ED1EJ9VN609385": "new",
     "1N6ED1EJ9VN608060": "new",
     "1N6ED1EJ7VN622250": "new",
@@ -5801,19 +5709,16 @@
     "5N1AZ3DS6VC112245": "new",
     "5N1DR3DV9TC297492": "new",
     "JN1BZ4BH1TM501049": "new",
-    "5N1DR3DK5TC307246": "new",
     "5N1AZ3DT4VC110115": "new",
     "JN8AY3EE1V9460360": "new",
     "JN8AY3CH8T9730548": "new",
     "JN8AY3CH5T9730541": "new",
     "1N6ED1EKXVN614619": "new",
-    "3N1CB51D96L583740": "used",
     "1N4AL3AP7FC425737": "used",
     "3TMAZ5CN5GM016233": "used",
     "JN1AZ4EH2GM931301": "used",
     "5N1AZ2MG7HN140960": "used",
     "5N1DR2MN1HC658733": "used",
-    "1FADP3H27HL212799": "used",
     "1C6RR6FT3JS221803": "used",
     "4T1B61HK7JU135887": "used",
     "5N1AZ2MGXJN128937": "used",
@@ -5824,6 +5729,8 @@
     "1N4BL4BV7KC256269": "used",
     "3FADP4BJ3KM164889": "used",
     "5N1AZ2MJ6KN163603": "used",
+    "3N1AB7AP6KY400899": "used",
+    "1N6ED0CF0LN722437": "used",
     "3N1CN8EV4ML826203": "used",
     "5N1AT3BA2MC745514": "used",
     "5N1AT3CAXMC828090": "used",
@@ -5846,7 +5753,6 @@
     "5N1DR3DG1SC204321": "used",
     "5TDYRKEC8SS242641": "used",
     "5N1BT3BA4TC714686": "new",
-    "3N1AB9EW6TY268578": "used",
     "5N1AZ3CS4TC100870": "used",
     "1N6ED1FJ2TN653384": "used",
     "3N8AP6DA7TL309191": "used",
@@ -5856,7 +5762,8 @@
     "JA4T0LA97TZ029873": "used",
     "3N8AP6CE5TL309078": "used",
     "JN1BZ4BH6VM550377": "new",
-    "JN1BZ4BH1VM551064": "new"
+    "JN1BZ4BH1VM551064": "new",
+    "3N1AB9BV8VY243776": "used"
   },
   "offers": {
     "3N8AP6BE9VL327040": [
@@ -5926,28 +5833,6 @@
       }
     ],
     "3N1AB9CV3VY224938": [
-      {
-        "id": "z4a0617260dbab33c5229e2855efe32e",
-        "title": "Nissan Conditional Offer - College Graduate Discount",
-        "category": "graduate",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      },
-      {
-        "id": "zfc64a6b5d0c4811768b7df790be4e42",
-        "title": "Nissan Conditional Offer - Military Appreciation",
-        "category": "military",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      }
-    ],
-    "3N1AB9CV8VY247048": [
       {
         "id": "z4a0617260dbab33c5229e2855efe32e",
         "title": "Nissan Conditional Offer - College Graduate Discount",
@@ -6309,28 +6194,6 @@
     "3N1AB9DV7VY228814": [],
     "3N1AB9DV4VY206947": [],
     "3N1AB9DV2VY206669": [],
-    "3N8AP6CB5VL320865": [
-      {
-        "id": "ze94ce7706d1797ba6d5d26103c19ec9",
-        "title": "Nissan Conditional Offer - College Graduate Discount",
-        "category": "graduate",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      },
-      {
-        "id": "z6c030f53669f64b8cc3cbfdf1301f55",
-        "title": "Nissan Conditional Offer - Military Appreciation",
-        "category": "military",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      }
-    ],
     "3N8AP6CB0VL324421": [
       {
         "id": "ze94ce7706d1797ba6d5d26103c19ec9",
@@ -8533,28 +8396,6 @@
         "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
       }
     ],
-    "1N6ED1EJ6TN679665": [
-      {
-        "id": "ze8ee016daa5b3e180c32b1cf14adf70",
-        "title": "Nissan Conditional Offer - Military Appreciation",
-        "category": "military",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      },
-      {
-        "id": "z053763753b511f78b4381cc5ee86a72",
-        "title": "Nissan Conditional Offer - College Graduate Discount",
-        "category": "graduate",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      }
-    ],
     "1N6ED1EJ9VN609385": [
       {
         "id": "zbdfcd40ad740b181329839daa15f5f7",
@@ -9700,28 +9541,6 @@
         "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
       }
     ],
-    "5N1DR3DK5TC307246": [
-      {
-        "id": "z55401ea20cb5fde21820e9a902da04d",
-        "title": "Nissan Conditional Offer - Military Appreciation",
-        "category": "military",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      },
-      {
-        "id": "z558541ce3a44a273f0f111b16a0e2a6",
-        "title": "Nissan Conditional Offer - College Graduate Discount",
-        "category": "graduate",
-        "conditional": true,
-        "amount": 500,
-        "effectiveDate": "Dec 01, 2026",
-        "expirationDate": "Jan 04, 2027",
-        "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
-      }
-    ],
     "5N1AZ3DT4VC110115": [
       {
         "id": "z2876596a2960a701e878aa38691f68f",
@@ -9832,13 +9651,11 @@
         "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
       }
     ],
-    "3N1CB51D96L583740": [],
     "1N4AL3AP7FC425737": [],
     "3TMAZ5CN5GM016233": [],
     "JN1AZ4EH2GM931301": [],
     "5N1AZ2MG7HN140960": [],
     "5N1DR2MN1HC658733": [],
-    "1FADP3H27HL212799": [],
     "1C6RR6FT3JS221803": [],
     "4T1B61HK7JU135887": [],
     "5N1AZ2MGXJN128937": [],
@@ -9849,6 +9666,8 @@
     "1N4BL4BV7KC256269": [],
     "3FADP4BJ3KM164889": [],
     "5N1AZ2MJ6KN163603": [],
+    "3N1AB7AP6KY400899": [],
+    "1N6ED0CF0LN722437": [],
     "3N1CN8EV4ML826203": [],
     "5N1AT3BA2MC745514": [],
     "5N1AT3CAXMC828090": [],
@@ -9892,7 +9711,6 @@
         "terms": "Available to the following individuals with proof of eligibility: U.S. residents with a valid U.S. driver's license who are: (i) current U.S. Active and Reserve Military personnel,(ii) U.S. Military Veterans within 24 months of separation from Active or Reserve duty, (ii) U.S. Military Retirees who have completed at least 20 years of Active or Reserve duty, or (iii) U.S. military surviving spouse, child, or parent who provides dealer with a photocopy of DD-214, Summary of Benefits letter, or death certificate. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan College Grad Program offer or other VPP offers. Limit up to 2 vehicle leases or purchases per calendar year per qualified participant for personal use only. Offer not valid for fleet or business use. Other restrictions may apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
       }
     ],
-    "3N1AB9EW6TY268578": [],
     "5N1AZ3CS4TC100870": [],
     "1N6ED1FJ2TN653384": [],
     "3N8AP6DA7TL309191": [],
@@ -9944,14 +9762,14 @@
         "expirationDate": "Jan 04, 2027",
         "terms": "Proof of current enrollment in an accredited U.S. college, university, or graduate school with proof of graduation within the past 24 months, or written confirmation of upcoming graduation within the next 6 months, required. Cash offer is available towards the purchase or lease of an eligible vehicle from new dealer stock. Subject to residency restrictions. Cannot be combined with the Nissan Military Program offer or other VPP offers. Limit one vehicle purchase per qualified participant. Other restrictions apply. Contact dealer for details. Offer is subject to change or termination at any time without notice."
       }
-    ]
+    ],
+    "3N1AB9BV8VY243776": []
   },
   "retailPrices": {
     "3N8AP6BE9VL327040": null,
     "3N8AP6BE4VL325969": null,
     "3N8AP6BE7VL339459": null,
     "3N1AB9CV3VY224938": null,
-    "3N1AB9CV8VY247048": null,
     "3N1AB9CV6VY245167": null,
     "3N1AB9CV1VY250793": null,
     "3N1AB9CV3VY250729": null,
@@ -9977,7 +9795,6 @@
     "3N1AB9DV7VY228814": null,
     "3N1AB9DV4VY206947": null,
     "3N1AB9DV2VY206669": null,
-    "3N8AP6CB5VL320865": null,
     "3N8AP6CB0VL324421": null,
     "3N8AP6CB6VL325119": null,
     "3N8AP6CB9VL325146": null,
@@ -10080,7 +9897,6 @@
     "1N6ED1EJ4TN655753": null,
     "1N6ED1EJ3TN672057": null,
     "1N6ED1EJ2TN678903": null,
-    "1N6ED1EJ6TN679665": null,
     "1N6ED1EJ9VN609385": null,
     "1N6ED1EJ9VN608060": null,
     "1N6ED1EJ7VN622250": null,
@@ -10134,19 +9950,16 @@
     "5N1AZ3DS6VC112245": null,
     "5N1DR3DV9TC297492": null,
     "JN1BZ4BH1TM501049": null,
-    "5N1DR3DK5TC307246": null,
     "5N1AZ3DT4VC110115": null,
     "JN8AY3EE1V9460360": null,
     "JN8AY3CH8T9730548": null,
     "JN8AY3CH5T9730541": null,
     "1N6ED1EKXVN614619": null,
-    "3N1CB51D96L583740": 5999,
     "1N4AL3AP7FC425737": 8538,
     "3TMAZ5CN5GM016233": 18002,
     "JN1AZ4EH2GM931301": 24720,
     "5N1AZ2MG7HN140960": 16501,
     "5N1DR2MN1HC658733": 7840,
-    "1FADP3H27HL212799": 2250,
     "1C6RR6FT3JS221803": 15755,
     "4T1B61HK7JU135887": 21002,
     "5N1AZ2MGXJN128937": 17752,
@@ -10157,6 +9970,8 @@
     "1N4BL4BV7KC256269": 12908,
     "3FADP4BJ3KM164889": 8252,
     "5N1AZ2MJ6KN163603": 18502,
+    "3N1AB7AP6KY400899": 2175,
+    "1N6ED0CF0LN722437": 21746,
     "3N1CN8EV4ML826203": 10501,
     "5N1AT3BA2MC745514": 20811,
     "5N1AT3CAXMC828090": 22736,
@@ -10166,12 +9981,12 @@
     "5N1BT3BA4PC749184": 17846,
     "JN8BT3DD6PW312706": 20779,
     "5N1BT3AA6PC785234": 17252,
-    "5N1AZ2DJXPC116853": 24979,
+    "5N1AZ2DJXPC116853": 24879,
     "2C3CDXGJ7PH648504": 49002,
     "JN8AY2BB2P9835289": 33002,
     "JM3KKEHA2R1156407": 28774,
     "3N1CP5BV1RL560742": 15502,
-    "3N1AB8CV4RY218307": 18665,
+    "3N1AB8CV4RY218307": 18044,
     "7FARS3H76SE000436": 25480,
     "2C4RC1BG3SR527571": 26752,
     "1N4BL4DVXSN377704": 18752,
@@ -10179,7 +9994,6 @@
     "5N1DR3DG1SC204321": 33349,
     "5TDYRKEC8SS242641": 43311,
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": 23301,
     "5N1AZ3CS4TC100870": 32742,
     "1N6ED1FJ2TN653384": 30502,
     "3N8AP6DA7TL309191": 23130,
@@ -10189,14 +10003,14 @@
     "JA4T0LA97TZ029873": 36252,
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": 23628
   },
   "msrps": {
     "3N8AP6BE9VL327040": 24915,
     "3N8AP6BE4VL325969": 24915,
     "3N8AP6BE7VL339459": 24915,
     "3N1AB9CV3VY224938": 25515,
-    "3N1AB9CV8VY247048": 25945,
     "3N1AB9CV6VY245167": 25945,
     "3N1AB9CV1VY250793": 25945,
     "3N1AB9CV3VY250729": 25945,
@@ -10222,7 +10036,6 @@
     "3N1AB9DV7VY228814": 28125,
     "3N1AB9DV4VY206947": 28490,
     "3N1AB9DV2VY206669": 28515,
-    "3N8AP6CB5VL320865": 28515,
     "3N8AP6CB0VL324421": 28545,
     "3N8AP6CB6VL325119": 28545,
     "3N8AP6CB9VL325146": 28545,
@@ -10325,7 +10138,6 @@
     "1N6ED1EJ4TN655753": 40585,
     "1N6ED1EJ3TN672057": 40585,
     "1N6ED1EJ2TN678903": 40585,
-    "1N6ED1EJ6TN679665": 40585,
     "1N6ED1EJ9VN609385": 40690,
     "1N6ED1EJ9VN608060": 40890,
     "1N6ED1EJ7VN622250": 40935,
@@ -10379,19 +10191,16 @@
     "5N1AZ3DS6VC112245": 53565,
     "5N1DR3DV9TC297492": 53910,
     "JN1BZ4BH1TM501049": 55485,
-    "5N1DR3DK5TC307246": 55910,
     "5N1AZ3DT4VC110115": 56415,
     "JN8AY3EE1V9460360": 80485,
     "JN8AY3CH8T9730548": 88810,
     "JN8AY3CH5T9730541": 89780,
     "1N6ED1EKXVN614619": 639170,
-    "3N1CB51D96L583740": null,
     "1N4AL3AP7FC425737": null,
     "3TMAZ5CN5GM016233": null,
     "JN1AZ4EH2GM931301": null,
     "5N1AZ2MG7HN140960": null,
     "5N1DR2MN1HC658733": null,
-    "1FADP3H27HL212799": null,
     "1C6RR6FT3JS221803": null,
     "4T1B61HK7JU135887": null,
     "5N1AZ2MGXJN128937": null,
@@ -10402,6 +10211,8 @@
     "1N4BL4BV7KC256269": null,
     "3FADP4BJ3KM164889": null,
     "5N1AZ2MJ6KN163603": null,
+    "3N1AB7AP6KY400899": null,
+    "1N6ED0CF0LN722437": null,
     "3N1CN8EV4ML826203": null,
     "5N1AT3BA2MC745514": null,
     "5N1AT3CAXMC828090": null,
@@ -10424,7 +10235,6 @@
     "5N1DR3DG1SC204321": null,
     "5TDYRKEC8SS242641": null,
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": null,
     "5N1AZ3CS4TC100870": null,
     "1N6ED1FJ2TN653384": null,
     "3N8AP6DA7TL309191": null,
@@ -10434,14 +10244,14 @@
     "JA4T0LA97TZ029873": null,
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": null
   },
   "trims": {
     "3N8AP6BE9VL327040": "S",
     "3N8AP6BE4VL325969": "S",
     "3N8AP6BE7VL339459": "S",
     "3N1AB9CV3VY224938": "SV",
-    "3N1AB9CV8VY247048": "SV",
     "3N1AB9CV6VY245167": "SV",
     "3N1AB9CV1VY250793": "SV",
     "3N1AB9CV3VY250729": "SV",
@@ -10467,7 +10277,6 @@
     "3N1AB9DV7VY228814": "SR",
     "3N1AB9DV4VY206947": "SR",
     "3N1AB9DV2VY206669": "SR",
-    "3N8AP6CB5VL320865": "SV",
     "3N8AP6CB0VL324421": "SV",
     "3N8AP6CB6VL325119": "SV",
     "3N8AP6CB9VL325146": "SV",
@@ -10570,7 +10379,6 @@
     "1N6ED1EJ4TN655753": "SV",
     "1N6ED1EJ3TN672057": "SV",
     "1N6ED1EJ2TN678903": "SV",
-    "1N6ED1EJ6TN679665": "SV",
     "1N6ED1EJ9VN609385": "SV",
     "1N6ED1EJ9VN608060": "SV",
     "1N6ED1EJ7VN622250": "SV",
@@ -10624,19 +10432,16 @@
     "5N1AZ3DS6VC112245": "Platinum",
     "5N1DR3DV9TC297492": "Platinum",
     "JN1BZ4BH1TM501049": "Performance",
-    "5N1DR3DK5TC307246": "Platinum",
     "5N1AZ3DT4VC110115": "Platinum",
     "JN8AY3EE1V9460360": "Platinum",
     "JN8AY3CH8T9730548": "Platinum Reserve",
     "JN8AY3CH5T9730541": "Platinum Reserve",
     "1N6ED1EKXVN614619": "S",
-    "3N1CB51D96L583740": "1.8S",
     "1N4AL3AP7FC425737": "2.5 SV",
     "3TMAZ5CN5GM016233": "SR5 V6",
     "JN1AZ4EH2GM931301": "Base",
     "5N1AZ2MG7HN140960": "Platinum",
     "5N1DR2MN1HC658733": "SL",
-    "1FADP3H27HL212799": "SEL",
     "1C6RR6FT3JS221803": "Express",
     "4T1B61HK7JU135887": "XSE",
     "5N1AZ2MGXJN128937": "Platinum",
@@ -10647,6 +10452,8 @@
     "1N4BL4BV7KC256269": "2.5 S",
     "3FADP4BJ3KM164889": "SE",
     "5N1AZ2MJ6KN163603": "SL",
+    "3N1AB7AP6KY400899": "S",
+    "1N6ED0CF0LN722437": "SV",
     "3N1CN8EV4ML826203": "1.6 SV",
     "5N1AT3BA2MC745514": "SV",
     "5N1AT3CAXMC828090": "SL",
@@ -10669,7 +10476,6 @@
     "5N1DR3DG1SC204321": "Platinum",
     "5TDYRKEC8SS242641": "XLE 8 Passenger",
     "5N1BT3BA4TC714686": "SV",
-    "3N1AB9EW6TY268578": "SL",
     "5N1AZ3CS4TC100870": "SL",
     "1N6ED1FJ2TN653384": "SV",
     "3N8AP6DA7TL309191": "SR",
@@ -10679,14 +10485,14 @@
     "JA4T0LA97TZ029873": "SL",
     "3N8AP6CE5TL309078": "SV",
     "JN1BZ4BH6VM550377": "Performance",
-    "JN1BZ4BH1VM551064": "Performance"
+    "JN1BZ4BH1VM551064": "Performance",
+    "3N1AB9BV8VY243776": "S"
   },
   "interiorColors": {
     "3N8AP6BE9VL327040": "Gray",
     "3N8AP6BE4VL325969": "Gray",
     "3N8AP6BE7VL339459": "Gray",
     "3N1AB9CV3VY224938": "Gray",
-    "3N1AB9CV8VY247048": "Gray",
     "3N1AB9CV6VY245167": "Gray",
     "3N1AB9CV1VY250793": "Gray",
     "3N1AB9CV3VY250729": "Gray",
@@ -10712,7 +10518,6 @@
     "3N1AB9DV7VY228814": "Orange",
     "3N1AB9DV4VY206947": "Orange",
     "3N1AB9DV2VY206669": "Orange",
-    "3N8AP6CB5VL320865": "Gray",
     "3N8AP6CB0VL324421": "Gray",
     "3N8AP6CB6VL325119": "Gray",
     "3N8AP6CB9VL325146": "Gray",
@@ -10815,7 +10620,6 @@
     "1N6ED1EJ4TN655753": "Gray",
     "1N6ED1EJ3TN672057": "Gray",
     "1N6ED1EJ2TN678903": "Gray",
-    "1N6ED1EJ6TN679665": "Gray",
     "1N6ED1EJ9VN609385": "Gray",
     "1N6ED1EJ9VN608060": "Gray",
     "1N6ED1EJ7VN622250": "Gray",
@@ -10869,19 +10673,16 @@
     "5N1AZ3DS6VC112245": "Gray",
     "5N1DR3DV9TC297492": "Gray",
     "JN1BZ4BH1TM501049": "Gray",
-    "5N1DR3DK5TC307246": "Brown",
     "5N1AZ3DT4VC110115": "Blue",
     "JN8AY3EE1V9460360": "Brown",
     "JN8AY3CH8T9730548": "Brown",
     "JN8AY3CH5T9730541": "Brown",
     "1N6ED1EKXVN614619": "Gray",
-    "3N1CB51D96L583740": "Gray",
     "1N4AL3AP7FC425737": "Gray",
     "3TMAZ5CN5GM016233": "Gray",
     "JN1AZ4EH2GM931301": "Black",
     "5N1AZ2MG7HN140960": "Gray",
     "5N1DR2MN1HC658733": "Gray",
-    "1FADP3H27HL212799": "Black",
     "1C6RR6FT3JS221803": "Gray",
     "4T1B61HK7JU135887": "Black",
     "5N1AZ2MGXJN128937": "Gray",
@@ -10892,6 +10693,8 @@
     "1N4BL4BV7KC256269": "Gray",
     "3FADP4BJ3KM164889": "Black",
     "5N1AZ2MJ6KN163603": "Beige",
+    "3N1AB7AP6KY400899": "Gray",
+    "1N6ED0CF0LN722437": "Gray",
     "3N1CN8EV4ML826203": "Gray",
     "5N1AT3BA2MC745514": "Gray",
     "5N1AT3CAXMC828090": "Gray",
@@ -10914,7 +10717,6 @@
     "5N1DR3DG1SC204321": "Brown",
     "5TDYRKEC8SS242641": "Gray",
     "5N1BT3BA4TC714686": "Gray",
-    "3N1AB9EW6TY268578": "Gray",
     "5N1AZ3CS4TC100870": "Gray",
     "1N6ED1FJ2TN653384": "Gray",
     "3N8AP6DA7TL309191": "Orange",
@@ -10924,14 +10726,14 @@
     "JA4T0LA97TZ029873": "Black",
     "3N8AP6CE5TL309078": "Gray",
     "JN1BZ4BH6VM550377": "Gray",
-    "JN1BZ4BH1VM551064": "Red"
+    "JN1BZ4BH1VM551064": "Red",
+    "3N1AB9BV8VY243776": "Gray"
   },
   "carfax": {
     "3N8AP6BE9VL327040": null,
     "3N8AP6BE4VL325969": null,
     "3N8AP6BE7VL339459": null,
     "3N1AB9CV3VY224938": null,
-    "3N1AB9CV8VY247048": null,
     "3N1AB9CV6VY245167": null,
     "3N1AB9CV1VY250793": null,
     "3N1AB9CV3VY250729": null,
@@ -10957,7 +10759,6 @@
     "3N1AB9DV7VY228814": null,
     "3N1AB9DV4VY206947": null,
     "3N1AB9DV2VY206669": null,
-    "3N8AP6CB5VL320865": null,
     "3N8AP6CB0VL324421": null,
     "3N8AP6CB6VL325119": null,
     "3N8AP6CB9VL325146": null,
@@ -10971,7 +10772,7 @@
     "3N8AP6CB0VL304475": null,
     "3N8AP6CB9VL304801": null,
     "3N8AP6CB0VL304251": null,
-    "3N8AP6DA0TL324499": "https://www.carfax.com/vehiclehistory/ar20/c2TjQGwacoopgtO4yrUJ4IW8gjMm78Q6oU_VpW68GzqIsYprf-DpizCuhX9JsNStqsu-d_gi5Q-YhXWjH3lsiqDrvxPrU88zvqU",
+    "3N8AP6DA0TL324499": "https://www.carfax.com/vehiclehistory/ar20/vZiFaPXuzCNUoCwAFiterTVidMBbJiOohEleFh9YEMaFn3Rqcmfme8aJCoBBwsRUXapM0bAuo_6wrT25SUqW8el4Jlyg1FsANdg",
     "3N8AP6CB3VL308035": null,
     "3N8AP6CB4VL317987": null,
     "3N8AP6CBXVL307187": null,
@@ -11060,11 +10861,10 @@
     "1N6ED1EJ4TN655753": null,
     "1N6ED1EJ3TN672057": null,
     "1N6ED1EJ2TN678903": null,
-    "1N6ED1EJ6TN679665": null,
     "1N6ED1EJ9VN609385": null,
     "1N6ED1EJ9VN608060": null,
     "1N6ED1EJ7VN622250": null,
-    "1N6ED1EJ7TN621743": "https://www.carfax.com/vehiclehistory/ar20/-C4dlstFHIuALvk_ECRgb52DC4zbTWx1IYjg22TMSVl2WNR0EGU7pboIIr6b8HPW6sRbew9qx9xarIIE7brK6qu_x5HXJWEVklI",
+    "1N6ED1EJ7TN621743": "https://www.carfax.com/vehiclehistory/ar20/dk8XSJ29slihG62_lfjVz_iZYtfXrutN6iI19qKABVKHhYkTVmDs1M-E-QK_XL9jzz2eoSEM5xvhSn0E5m_bNC8ttRtxPCT3_Jg",
     "1N6ED1EJ3VN607504": null,
     "1N6ED1EJ8VN623990": null,
     "1N6ED1EJ6VN625334": null,
@@ -11114,69 +10914,67 @@
     "5N1AZ3DS6VC112245": null,
     "5N1DR3DV9TC297492": null,
     "JN1BZ4BH1TM501049": null,
-    "5N1DR3DK5TC307246": null,
     "5N1AZ3DT4VC110115": null,
     "JN8AY3EE1V9460360": null,
     "JN8AY3CH8T9730548": null,
     "JN8AY3CH5T9730541": null,
     "1N6ED1EKXVN614619": null,
-    "3N1CB51D96L583740": null,
-    "1N4AL3AP7FC425737": "https://www.carfax.com/vehiclehistory/ar20/CxmEyulGy9n6e92YQ4aC4u-_AhvvQfOarWC2tgIc8j3Mh26MtlaHyqwtDhfvt3OAtQp-5gNUbsJaizLd_UVGWJbPblPyHm3KuGE",
-    "3TMAZ5CN5GM016233": "https://www.carfax.com/vehiclehistory/ar20/qia-EzQJGRz6wwCC5gIhLuD97JDeB1l9MTwb0mQP6ISaMtbY0R1TcqKspPOXpKQ4-136j6Zp4-AtD9PKFZg-oc4h3HXNyYArTis",
+    "1N4AL3AP7FC425737": "https://www.carfax.com/vehiclehistory/ar20/eGrULaGT2PjK91rkp9YBZjb2S5ViP2Ho6fSOZSOtU0uuRws8-s-hjyxOod0QNcR60L2SdoqofPtOnHtBrylR9SGeWOUaGMOYzOo",
+    "3TMAZ5CN5GM016233": "https://www.carfax.com/vehiclehistory/ar20/WZCP4FqjRvzWbvu_jst5_Msl8OrDLYIs9TBfkWCVuIbxrd7YLt4QIfV3bJfV4TQINad37-kIgmJgDvipof13O-oKnoMOaUp4AFA",
     "JN1AZ4EH2GM931301": null,
-    "5N1AZ2MG7HN140960": "https://www.carfax.com/vehiclehistory/ar20/4Qe9eMLDLp-Wpc3HDB7IkcsIR4iHvWF4jidcOFG0r1bOEnlFkRsQWRBtB2zrCjn4mdVKOBoruUrLz24Z3RG8v-dtey3l0j3P1qA",
-    "5N1DR2MN1HC658733": "https://www.carfax.com/vehiclehistory/ar20/WtHymfyUkX6Fsa9oUhlWcuLZ6PB3CUw3QuNNJ1ZHphfjRjMUgLMDN2zM0scQxGXw4HGziPik9RUFai90Be23_FCJPBj_woNeIzI",
-    "1FADP3H27HL212799": "https://www.carfax.com/vehiclehistory/ar20/1VhkAqTD1qcVmMqGB3X1kKshA6BjnbRMyMqwZJdpSKchR7g-j2EcKxe6B6reV7Ih1uBCWWXtKbqAi1n0WYz6bWpa637No4lp03A",
-    "1C6RR6FT3JS221803": "https://www.carfax.com/vehiclehistory/ar20/86QHDcAlqBsR8d62GqNDftPvmsneOxCfOY-KqSDJ-cWNB-T8D-0aOXFN_3edhnUqc5Giei8cAMJ-eub4ZuV4_thgxvZUk_i4Oi4",
-    "4T1B61HK7JU135887": "https://www.carfax.com/vehiclehistory/ar20/lZHWM0irYpYMjEd7woeNZYNx4gepIBBJtJlDO4Pm6yOXXVjK1m7OW6ROdgMyjd7HwtHOPPvAI3T1ZYKOtfYfXQGjPiX5BUKIbrE",
-    "5N1AZ2MGXJN128937": "https://www.carfax.com/vehiclehistory/ar20/EzBJgMZx1Yvu96KlA1Pbx2efELKpPRQYqh5ElaQHAfuqiZ3dXmOMWoKTJyJ1xIQmBLURItNidWwYoELcliOAtBeI3notixSjRmU",
-    "JTDKARFU2J3057983": "https://www.carfax.com/vehiclehistory/ar20/wzzUgENjF-mXhsinWvUqvCCVvpuz4KcV5rZRkqN0Xz-RCi4WkzWwdWEwW6a5qCyygNbJEb6X4ZYreaStiH7adtDVp0lVkM_K5yg",
-    "1C4HJXEN8KW623041": "https://www.carfax.com/vehiclehistory/ar20/jEawbMYQ7nVaoSFJkx5ZQjgn3ITEJSgB1Tu2cKFtYkE3B4n4heG5J8bYAPuO2fObsfHVi4YpncpD4r3Gvh9AKeWW_Q6xRMm2I_A",
-    "JTMC1RFV5KD509241": "https://www.carfax.com/vehiclehistory/ar20/p1Fj1J88FJsepOS_US8M2hKnkPv0A3UxpiMG-FYa0FR_LnF3wHs6WHFtIyoCj0Ff9j6nWcU603-Mpf7L7VJ6K7oCzOVz_jhhNp8",
-    "3N1CE2CP2KL365310": "https://www.carfax.com/vehiclehistory/ar20/YLGr6NLbnUywDtff2NvLERi4ZyxHfWq2dsTOcEcrvmk8JaXVFrUcGwqNCIkG0UrdJGxatZR_Cy7Q9lILA4sW47JWZhdcg3Z7aaM",
-    "1N4BL4BV7KC256269": "https://www.carfax.com/vehiclehistory/ar20/_bOCAsZTAkDpgTrA9-GII2WBm7mswrPjZq6GqizQ6ip8aQEbLpzWtASJ5JJG8F65a_0R21ShEmn1mUVxf4eorab1EtVrdZMxDCE",
-    "3FADP4BJ3KM164889": "https://www.carfax.com/vehiclehistory/ar20/qUTyqMBubLMZzqLFKijv_kEM0gn-UWCQOzhnANJSmWiccHkvz9rz6_2ocY5EhFUlS1LGTIebNRvAqEGWL6Y6JE7VTfWHPceWo2o",
+    "5N1AZ2MG7HN140960": "https://www.carfax.com/vehiclehistory/ar20/bx3LnEzOrVv72McZaLYZffnSG5_YiCDeYfTJmTfeYKJuxMXPDuEX2rbhNme1J2Ackin0Enax9UZRBw3eRyvZ5SzsNstJHX85dls",
+    "5N1DR2MN1HC658733": "https://www.carfax.com/vehiclehistory/ar20/SSPsU76kvk2j7stvyowaft1_P3sQUpHcu-50Bt5hIgf2YT0MyCZWWHirofSJkVCNDHCjYBOj2sunnw58viuURJ4lBwCfS-j9gK4",
+    "1C6RR6FT3JS221803": "https://www.carfax.com/vehiclehistory/ar20/7a2YhOtqdsl82bYl3p9uNKi07PcV9cQsc3YKgB8rGHTBRN1rkc67Gdjtgu5Uag1cdn6WBHmcsQWOJTPHKINEcccQa69k3UlbhZw",
+    "4T1B61HK7JU135887": "https://www.carfax.com/vehiclehistory/ar20/tUGnYAibYYa1rhVr3LD1cG4bNIA5JyhHhmbl_E0m4kyiVU6zNC3Z-NxtLIgAD8lXp0C_OQdbnS0qLlwX8XVCBmeAH7EmnycvBq4",
+    "5N1AZ2MGXJN128937": "https://www.carfax.com/vehiclehistory/ar20/0dEmwidYrnuGe3t88v6bmbA1pOMov0S81xQ-trrxIPKWCxd6yBenzQwGQ9tDaXOidr2F-L5pMqkyTPKDFLRF2pGmOlUscl8j3I4",
+    "JTDKARFU2J3057983": "https://www.carfax.com/vehiclehistory/ar20/NueohY48BmjOsswYvGo2eeA4QmaVR_Lgm2ugsrHj37dTVMnlbZpWnSZbKph_Md1l759sFDCTG-IvrPS5OhavgYqAdcQWvV6DWK8",
+    "1C4HJXEN8KW623041": "https://www.carfax.com/vehiclehistory/ar20/NqNZR88q2dWflijjKvEBQSj0LYBTcHJmo9mz9q53sSTl6Ehg7ymA3SCPtYZP3NhHEhD_sDUu3WRCq9gn2wYLLskGiEY21fQqcF4",
+    "JTMC1RFV5KD509241": "https://www.carfax.com/vehiclehistory/ar20/kGOc-DCo8lUsB79oe6GeBqef8OuKw54NrV_NQshwHukxdpfpJHTEw7y8C_o_c01flhivf-9SOcvBu6JkxBSN88f0_FDLmkt-Ru4",
+    "3N1CE2CP2KL365310": "https://www.carfax.com/vehiclehistory/ar20/EiXUKGFKmBRaXFj7JEfq0nSpsuSz6jjgkTtYw3N4IcIjFv3BZupvxjAVUkYkDw2tld8wQ2z3EnOCwFsCvj3wH4ULg-EmcRp8kn4",
+    "1N4BL4BV7KC256269": "https://www.carfax.com/vehiclehistory/ar20/vVyARPnA63F7v3spwJ1POgyUXdWpYoYrtFwaGJFqGwqXfeFGg6QPejlFnXKLWyPJjwHH9lT-IWj08NuHYQM2gcdWTywKp-4GIis",
+    "3FADP4BJ3KM164889": "https://www.carfax.com/vehiclehistory/ar20/LxuJfqPN_zjXD4TMahxVM6C_pXT_0b4B0aaAs8na6-kcty5exPJjuAEXrp7T-cE96bw5DFfwnk4EBapDLL4aYh_0NnWKXeIXfPo",
     "5N1AZ2MJ6KN163603": null,
-    "3N1CN8EV4ML826203": "https://www.carfax.com/vehiclehistory/ar20/G-mZGUrv0OB3EKdQuDKIQrS3A2YtdzvXKb0Y3PS62o3SeFKFCXkbgxP0mgg32WjcABR9DAGWTwhN1ySEmN0G1HEa_35zSL4E4r8",
-    "5N1AT3BA2MC745514": "https://www.carfax.com/vehiclehistory/ar20/NW47C-PD7NCnh0oo7vNJyb5voMdnSNNsV49qelTm9onkpaNsy4-HzPTR0Wd8X2kd8g2QqGZZINUs3DTuFZ-K1yYOVJ_15qXd6ck",
-    "5N1AT3CAXMC828090": "https://www.carfax.com/vehiclehistory/ar20/tNNXvM1LRZ7BlIeEPjc6WbswFwSRz6OcjvwJPf-NUCydg2nXNwpqrOnrk9hN1i7CrcQr-ReNwvmS-TiXfv5hoJB5YaDjn8D_xLs",
-    "5N1AZ2CJ0NC111336": "https://www.carfax.com/vehiclehistory/ar20/PIWuoMmctTTG8bRzq7txizZAkU-mAEUQNX_Ck2OzfBp7FzlIIxk4w72X-kTNegQxvJYUSFna2pO0csyreQySHn2V4u3hxd7_F3w",
-    "3N1CP5BV2NL496334": "https://www.carfax.com/vehiclehistory/ar20/rfu8mPB_EmtVpZKxAnCnN1G9bVhoYFPdIdj-I2jdCbhcAjG1U_q0OWXGP8tqny-EV5BSTu3VXaCQZicGGja3mqcLK3K6vc-g14Q",
-    "5N1BT3BA1PC754052": "https://www.carfax.com/vehiclehistory/ar20/r-Nm7jvOIfR8UhtqdsyjFRDLLk8oF3EcQMUuxg2lURqMu7jGGt9WAFnvbESoujkLgphmsztq2UsZfEH9MZXRKfH2bBCjbdWjq-c",
-    "5N1BT3BA4PC749184": "https://www.carfax.com/vehiclehistory/ar20/ofUKRu0rxSbVlp_OmFzRi5t7mvvu4qEZGkl2I1dddoHtwaefuKpWZwLlNnPhGqwB7ly9CYKYavKmK2ff0K-aIDp8PIC4SooZM3I",
-    "JN8BT3DD6PW312706": "https://www.carfax.com/vehiclehistory/ar20/txTFn2VgGR5yAuZLs-BG3kijtaf8dmbHg9RtE1nO-7_6arlPALSHQTycafVcBG2zTBFWWemYwVND_0hOBskTDYWd2L4kMaJeCyM",
-    "5N1BT3AA6PC785234": "https://www.carfax.com/vehiclehistory/ar20/91Sf7Eyr8gZeZvEjUKfENJAc_w4UIDA29G5qSOb4PvplYdGsF7OucofyxTD5IZPOY1nLmjIWtUtJg-oSRoMIJfghmVI_nxEz-1Y",
-    "5N1AZ2DJXPC116853": "https://www.carfax.com/vehiclehistory/ar20/XeaefWTtOJ_-dIxGETj6dfg5hbVhlYhTFNbzzrj61r3EVm5Ei-1SecZ7tWhnbA5ExtDgo_LJ5xcN8b4YkFUOedqwOjPkACcQWhU",
-    "2C3CDXGJ7PH648504": "https://www.carfax.com/vehiclehistory/ar20/XvmwagjEGU_LYoVwWqs0aqRk1Z4237NPsfDWIhrwCUiko-7ZO9ZaGXghGrIBkdZcgBoZ-yVZSG5iIh5oFNm5cLWFhKLmRhQx868",
-    "JN8AY2BB2P9835289": null,
-    "JM3KKEHA2R1156407": "https://www.carfax.com/vehiclehistory/ar20/GQv44xXb5LYYM0FePo8-3xvYereh21_WRnQYRfCt0A1aerujZvP6iMcTLaIlAWrCXnU5tL-1UYDWiOPZyKouhn_Ld5az2-yqCBU",
-    "3N1CP5BV1RL560742": "https://www.carfax.com/vehiclehistory/ar20/KzGNKKSYGm7NOiBLkQW4zPaLe1wgxvFSAUvmryFRJ6AZApVrzLhEWpdrOWbvy-QB4AS6WSzKE-jaOfJe1e89Iz2r8VhM8w4YAnE",
-    "3N1AB8CV4RY218307": "https://www.carfax.com/vehiclehistory/ar20/2mG3y46kCPaX_nEGAsqFpjTruycdLW2Vu31ZZyqJ901s0gJvTT_tWbgVDepNk5biQ8ldseAT74v5y-i6OJx9FCMXlGTtG8xROLY",
-    "7FARS3H76SE000436": "https://www.carfax.com/vehiclehistory/ar20/8pQWc7SgKVi_68_e0gv92BzoJQ8NAZcKAJJ_Bry7pwbykof8a80tVBjY6Drd7-qArJQSP2gSk8ynQcDYPfqEZDDYdsMVkwYWv9o",
-    "2C4RC1BG3SR527571": "https://www.carfax.com/vehiclehistory/ar20/aht-y_IBVB0SXVs2pC9skUHVYrpJrT9f4U3B7_h033M4dxjIv0ZREaX_jdglXPzBBkG7u7nfBMDhgd3M-SJmovhMDe7iImp9mg0",
-    "1N4BL4DVXSN377704": "https://www.carfax.com/vehiclehistory/ar20/AE2dRpRo3bJJmpUvM_h4TrxovEmoBQS-F0-3XgNGy8r3RsYTMgwI8IIHWyb6IDt31tW5tK54_VicYnGIV_8WHVkAaWE5c0EmG28",
-    "1N4BL4DV9SN340904": "https://www.carfax.com/vehiclehistory/ar20/FMyfZk2Pww2wYujA_Qkatj7WUfHqpZV7CaVxeN7PmyGq6luxSrAwL0YIprmSeh4EgdM56k2p552lR2I8t3gjdMwq3PZGro09uwM",
-    "5N1DR3DG1SC204321": "https://www.carfax.com/vehiclehistory/ar20/_vXmQf1tHQKvxhO9naQSYEB93ReGzxe0cM4zhgIzRGcexhm6lVFve89zZrHjtka7wA3hSZZUHnnYc8XazXDpH9DjlHKoK8cP85Y",
-    "5TDYRKEC8SS242641": null,
+    "3N1AB7AP6KY400899": null,
+    "1N6ED0CF0LN722437": null,
+    "3N1CN8EV4ML826203": "https://www.carfax.com/vehiclehistory/ar20/HRDTr_Psja6UIV5zjR4LITfl_lhE9FdD0Lm0htarONsB2aYsOq3Ji_IDpZzpaudul8pscpD12_A3YaCpMfsdsliAO1JZBlS-FdQ",
+    "5N1AT3BA2MC745514": "https://www.carfax.com/vehiclehistory/ar20/TBbNuaK0-qZFSWjwLuqEOsCbLjI9rH1QTHPLBwz7oC_dbNRim1X5GDRru8_4Toz0b2InjaxYaRkZOAlNgg-bGJLhX__ovNNfjOE",
+    "5N1AT3CAXMC828090": "https://www.carfax.com/vehiclehistory/ar20/8eTt1A6zHtCuYudQniRwutHssOZ18XFqHGbblnVfMFdz9fdz8hAH5r3HQEgPUJeCAcAXSIaFgdxuyIN4Ec0myrnPEBcsC05nU-g",
+    "5N1AZ2CJ0NC111336": "https://www.carfax.com/vehiclehistory/ar20/N91hSrrdz6eXEH8Ba3kUgSb4J8uAZM-dGKWR07ak0fBQYaZ5lu1UmHpI7ZwOWQKzhhpvMrNMYpWf0sHTjxZotXW6D_yEbEBc4No",
+    "3N1CP5BV2NL496334": "https://www.carfax.com/vehiclehistory/ar20/fqmG02GSV-OOFnamJPvQ_Dmi2qqGTJPKkDj8lX2bnB7E7vedh7sVLUdXveSvm_RoohJbbmeqHBoM3kTHdwdOMWmGLJbRIbXgQUc",
+    "5N1BT3BA1PC754052": "https://www.carfax.com/vehiclehistory/ar20/STSBZMDjdU_aFUtPfBUeSHcjX12ACbE-qgEBCa9n4uhIkRWuF-jRCLViynlsW_cniYNeSG5TrBv4-DieW2t1HDL7i161xRi0x3w",
+    "5N1BT3BA4PC749184": "https://www.carfax.com/vehiclehistory/ar20/5qdoZK5SEH5jlp0N2R48cd-hWIoc_Ni2sUrdbxeTkGrM6JIQux9np5-c0G0cDO6E2hkrIvb7wiyBGmlKCTspE8c-vK8fJj-q65o",
+    "JN8BT3DD6PW312706": "https://www.carfax.com/vehiclehistory/ar20/wHvP1evHgsg7wcr295OfwvzsKH5egDKEHzqBoeJy5lWD14lHpWxKtnMEeWz4xZZuvPZ-0wmU217CPi2VDrSoOJTy0BgH41aWJec",
+    "5N1BT3AA6PC785234": "https://www.carfax.com/vehiclehistory/ar20/KWUjTWVJqOGxGGesdMWZy_X8zXOR9YMwBepggSy4ylrFK945PYjSIEWKejYC-cdxS7dq4_P522lzo8_9i5MtK0s6gixSN74gjyQ",
+    "5N1AZ2DJXPC116853": "https://www.carfax.com/vehiclehistory/ar20/EVnWxH_QWcHE64hcvsvb7Sav7OvGUH9-Z-nxzWOn-9PqfJKZx4adjx8Tc2PoYevDissTbdEpVdZLDyCVdbVurp1dHbqM-kiXX40",
+    "2C3CDXGJ7PH648504": "https://www.carfax.com/vehiclehistory/ar20/GJw2ZPvWOGuX0AN4h3nmUpWI98Tr9sXxDfpSaIm3C7nPvHdNaP9B7PpXEl1_CHU0U4mBFjDJWhhYs-W_TwtKnjGWg0JkF5YdCcA",
+    "JN8AY2BB2P9835289": "https://www.carfax.com/vehiclehistory/ar20/oJNAvQPQNw5aWj_tMOjmE9NSjlE5aCt6T-6vRb6A91_oSQyI2bJBfWv44y27zdIhBc2hZuDVg-nkPcevjWaERTd63xvlYtVNMhM",
+    "JM3KKEHA2R1156407": "https://www.carfax.com/vehiclehistory/ar20/5D2boXz6MHuuZTdqXDi8e_Lh2C1FdVpNen__JJR5Y59Rn9GekvqGmn_LVJzk-1s4evIY9i8qoiPjUvUSMumVppOyTos2KaLvac4",
+    "3N1CP5BV1RL560742": "https://www.carfax.com/vehiclehistory/ar20/B3Rm8S7wq2k8OarUPZOfcj0Nx7Mn5R25vT5mCCRfgNJCOrEMYdEcyoD3Qejw6NPP8EouqKcxv0fzroXp-DtnijN2vz8cYWjl2Xw",
+    "3N1AB8CV4RY218307": "https://www.carfax.com/vehiclehistory/ar20/bdBkIMbs5VOjxYUzHT8LNwgW4tSW4ZeR5t-nZoIJjoFGUd7C6_NgjWB1NAFrvWlAv3tlsxN8ZkRNdnRszOj54UPRQPEMFd4rriU",
+    "7FARS3H76SE000436": "https://www.carfax.com/vehiclehistory/ar20/CT_QHe96fRoIM8L0Vl6YeJJveuozyrIueYCQfRnHwgMU3lwiUkg8xJvR9LwqveN4EaHwQVwwLnszaKuZELEY6p8uIGpDnAXq8SQ",
+    "2C4RC1BG3SR527571": "https://www.carfax.com/vehiclehistory/ar20/blY24bWypAX9mTNWoyix9tvy81cRVNEaWJ7Rl6skAj0EOVeTX7eNCQHWl0pi9lCX4j5g5BQIDZCMKwp9wCH1jH3oStEb_GF74Vg",
+    "1N4BL4DVXSN377704": "https://www.carfax.com/vehiclehistory/ar20/ppdMNHDUzEDX4YoV3ndqqa6vMmTydBfjd-IaA2BwE0DrNPrWJncttOgp8N5S1ZN8XOhL0Etgrm1NeNP0SNeOAQtMjO41FupEgT4",
+    "1N4BL4DV9SN340904": "https://www.carfax.com/vehiclehistory/ar20/VjHr3Sj1sITa7ZVLUAURriiMxL4nuNBIbt7maUlAGyeqLqI2P4hBjGIn_upoMpiUFHqK2z0CpjCoXaj117USHpF0AgCkTAVkF-Y",
+    "5N1DR3DG1SC204321": "https://www.carfax.com/vehiclehistory/ar20/7oR_0hpQQGs2DtgPHKvwj8XMSS48qLrFCby9eZWJfv3W4L6gOO5stKesZ91UQ4y9jcnFDQoDvUAUZ3rhBlETQOYbfaPrJcagKKU",
+    "5TDYRKEC8SS242641": "https://www.carfax.com/vehiclehistory/ar20/zGzsQI-gxVfq8eMBQ1KZ2WM2200QKpJEUDEY_2Hw3m4hgrEajtroBpanubjXvm2wJfsIgP0N5Bx_p3QjoiQaSEkT2SJvwcwkJZ4",
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": "https://www.carfax.com/vehiclehistory/ar20/FPK5lYTyd_vHcFPC55UvGdG1mboW5JhK_mMkxq2kkCuqu4lhsZn_KsQ_G_SJWZdbL2O1vE9aDsiYPP32Ycq-05_h8vkNwjjyH2s",
-    "5N1AZ3CS4TC100870": "https://www.carfax.com/vehiclehistory/ar20/CyUXY0B7YkYk1SQFYmvxMGBBpO3E1d6t_MeQhP5vRGt29v56pZRDa2kw94IH47aaBfTgIbWh3-ybONCyqp4Xz5axvBUHDgGNvhQ",
-    "1N6ED1FJ2TN653384": "https://www.carfax.com/vehiclehistory/ar20/I6BKIVSTbsfqc6fppZ6FdIHLkPVnMbPEJzm8c62P6ySeRn5nPBlNWqSDY7wy--tOpZmuIRGXLyQ77FMFeSslZUyCh14sgfPatuI",
-    "3N8AP6DA7TL309191": "https://www.carfax.com/vehiclehistory/ar20/Cjk1ND8ugR8GsRv1G2iBCQv4EEE7-JpEyX5BMpL_29g6xTtAnVLh0GfwKW4cV9Ye6D3t_rT-j6MqheFs8XBU9yxIxsSJC_lrFbU",
-    "3N8AP6CE8TL405576": "https://www.carfax.com/vehiclehistory/ar20/UF86Dt8jfEFm7Bf3o-6qXAwWddhUVNlC3hKZmHVSU_1UcpyiMBY38KKLOkPN95bt9NlE2O1l9VDjPClvZ6tYme30C4_7THjToZQ",
-    "5N1DR3DV2TC303780": "https://www.carfax.com/vehiclehistory/ar20/MZAq_QaxVDtkm3onYAsiSMnMi9nLS-PahEn_RUgL8ZreLTTBVH9JkZ93fthR0xMeR_2Mdbgk5FEh1SNAUZWHF8utU-KVyHafwv0",
-    "5N1AZ3CS5TC116740": "https://www.carfax.com/vehiclehistory/ar20/9dKjAmnbJdggo_5zHlHmT-Pk_0Muossu-GehzbZz75IE8p37NimcJ0mL8Vyzqt8H6_ktQ6gmmKYLacAAuga7KppOidDd3Vp9MAI",
-    "JA4T0LA97TZ029873": "https://www.carfax.com/vehiclehistory/ar20/eBiMsSiwvmylJG15rmIe72V88osEnkmXtuV_cQqchTRj4fOwLqMOPlt-HIRQb7dEWp2xvDFG09JtRzl3OEdj-cIFrPGKR2v9Kds",
-    "3N8AP6CE5TL309078": "https://www.carfax.com/vehiclehistory/ar20/apcLfOY4uq4g7tIexMW8DVa0xnEH5dmB1pbEMPDEJ0oQBhrB3R9EOakPuaQgjhDR9NpGdiHoEyXN-B4BCtJD47i4nXuTrc0mdps",
+    "5N1AZ3CS4TC100870": "https://www.carfax.com/vehiclehistory/ar20/FmElU47Wqj35n_OOUVdQxCy6wHrzQwxJBUVVYmMnEeVvCAnnnGSFgAfiRQ9BPzDqZBpu0DPZ88uJB4NNY5EGgt7R_bY2dsA97kg",
+    "1N6ED1FJ2TN653384": "https://www.carfax.com/vehiclehistory/ar20/Dd14d-UfyvgvAXRAptLOX9s5z74MX5t3SqfKSC_FWj7TIbt_OfrKKXkNMM20fwkfP7Pm4dApNBNa70xoWvswzXMh1n5kcQN1gCw",
+    "3N8AP6DA7TL309191": "https://www.carfax.com/vehiclehistory/ar20/Lds75l9Q2GvcZMFcZ953OYjPrDxpli-Ii2kW8HBRL61cwGSBwLKMkdsQnnKs-3L5E3vnr8S22mQvFZSREv2Y08ujjfTBlLcL1JQ",
+    "3N8AP6CE8TL405576": "https://www.carfax.com/vehiclehistory/ar20/dCo3DmEWEwH0XVzxa447YWrzNfC35oNIktRQhn2n0ke8E1gXVcR2DJEpBqtKV6n-CkP2wTY83Qh7bEVSW8DdbystS4idOtt50SE",
+    "5N1DR3DV2TC303780": "https://www.carfax.com/vehiclehistory/ar20/1kkcAb4Hv8VOZ2zHm_DP-e7x52WA8qlieQ7bMZHXdWWB7wDztmL_dSY0qelZgdO01dk7VGtSRdLlI7GD2XBGhlE5uxaytJuMaNI",
+    "5N1AZ3CS5TC116740": "https://www.carfax.com/vehiclehistory/ar20/B7kwOQGV4PGAdK2p5wi-gKULDVWEmUrkkGL1-3fvskJRylEmY9mTHa4368ZQbwEFM7i3oDjoj5WymD35jApzr48KuolV7qHvYRA",
+    "JA4T0LA97TZ029873": "https://www.carfax.com/vehiclehistory/ar20/p__-RA8OpCapQY7IpSCmp5DfYXKNay4T0QjEDNCzVEfthHNueNUBy2PLE4HyrXrw3T3l0Sx_QT6C_pi1cutvQjXknDIrCRlUSr8",
+    "3N8AP6CE5TL309078": "https://www.carfax.com/vehiclehistory/ar20/b9tFyhDZ0X9lv_D6GLjgWn-wdyaScHugMlL_3XItquw63jzZiAKLwHDl2K7rLrwuisXN6NHXN6D04pLHwnktmJCv2r1Bzi7of4E",
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": null
   },
   "certified": {
     "3N8AP6BE9VL327040": false,
     "3N8AP6BE4VL325969": false,
     "3N8AP6BE7VL339459": false,
     "3N1AB9CV3VY224938": false,
-    "3N1AB9CV8VY247048": false,
     "3N1AB9CV6VY245167": false,
     "3N1AB9CV1VY250793": false,
     "3N1AB9CV3VY250729": false,
@@ -11202,7 +11000,6 @@
     "3N1AB9DV7VY228814": false,
     "3N1AB9DV4VY206947": false,
     "3N1AB9DV2VY206669": false,
-    "3N8AP6CB5VL320865": false,
     "3N8AP6CB0VL324421": false,
     "3N8AP6CB6VL325119": false,
     "3N8AP6CB9VL325146": false,
@@ -11305,7 +11102,6 @@
     "1N6ED1EJ4TN655753": false,
     "1N6ED1EJ3TN672057": false,
     "1N6ED1EJ2TN678903": false,
-    "1N6ED1EJ6TN679665": false,
     "1N6ED1EJ9VN609385": false,
     "1N6ED1EJ9VN608060": false,
     "1N6ED1EJ7VN622250": false,
@@ -11359,19 +11155,16 @@
     "5N1AZ3DS6VC112245": false,
     "5N1DR3DV9TC297492": false,
     "JN1BZ4BH1TM501049": false,
-    "5N1DR3DK5TC307246": false,
     "5N1AZ3DT4VC110115": false,
     "JN8AY3EE1V9460360": false,
     "JN8AY3CH8T9730548": false,
     "JN8AY3CH5T9730541": false,
     "1N6ED1EKXVN614619": false,
-    "3N1CB51D96L583740": false,
     "1N4AL3AP7FC425737": false,
     "3TMAZ5CN5GM016233": false,
     "JN1AZ4EH2GM931301": false,
     "5N1AZ2MG7HN140960": false,
     "5N1DR2MN1HC658733": false,
-    "1FADP3H27HL212799": false,
     "1C6RR6FT3JS221803": false,
     "4T1B61HK7JU135887": false,
     "5N1AZ2MGXJN128937": false,
@@ -11382,6 +11175,8 @@
     "1N4BL4BV7KC256269": false,
     "3FADP4BJ3KM164889": false,
     "5N1AZ2MJ6KN163603": false,
+    "3N1AB7AP6KY400899": false,
+    "1N6ED0CF0LN722437": false,
     "3N1CN8EV4ML826203": false,
     "5N1AT3BA2MC745514": true,
     "5N1AT3CAXMC828090": false,
@@ -11404,7 +11199,6 @@
     "5N1DR3DG1SC204321": true,
     "5TDYRKEC8SS242641": false,
     "5N1BT3BA4TC714686": false,
-    "3N1AB9EW6TY268578": false,
     "5N1AZ3CS4TC100870": true,
     "1N6ED1FJ2TN653384": true,
     "3N8AP6DA7TL309191": true,
@@ -11414,14 +11208,14 @@
     "JA4T0LA97TZ029873": false,
     "3N8AP6CE5TL309078": false,
     "JN1BZ4BH6VM550377": false,
-    "JN1BZ4BH1VM551064": false
+    "JN1BZ4BH1VM551064": false,
+    "3N1AB9BV8VY243776": false
   },
   "priceCheckedAt": {
     "3N8AP6BE9VL327040": null,
     "3N8AP6BE4VL325969": null,
     "3N8AP6BE7VL339459": null,
     "3N1AB9CV3VY224938": null,
-    "3N1AB9CV8VY247048": null,
     "3N1AB9CV6VY245167": null,
     "3N1AB9CV1VY250793": null,
     "3N1AB9CV3VY250729": null,
@@ -11447,7 +11241,6 @@
     "3N1AB9DV7VY228814": null,
     "3N1AB9DV4VY206947": null,
     "3N1AB9DV2VY206669": null,
-    "3N8AP6CB5VL320865": null,
     "3N8AP6CB0VL324421": null,
     "3N8AP6CB6VL325119": null,
     "3N8AP6CB9VL325146": null,
@@ -11461,7 +11254,7 @@
     "3N8AP6CB0VL304475": null,
     "3N8AP6CB9VL304801": null,
     "3N8AP6CB0VL304251": null,
-    "3N8AP6DA0TL324499": "2026-12-02T17:00:02.912Z",
+    "3N8AP6DA0TL324499": "2026-12-03T09:05:41.785Z",
     "3N8AP6CB3VL308035": null,
     "3N8AP6CB4VL317987": null,
     "3N8AP6CBXVL307187": null,
@@ -11550,11 +11343,10 @@
     "1N6ED1EJ4TN655753": null,
     "1N6ED1EJ3TN672057": null,
     "1N6ED1EJ2TN678903": null,
-    "1N6ED1EJ6TN679665": null,
     "1N6ED1EJ9VN609385": null,
     "1N6ED1EJ9VN608060": null,
     "1N6ED1EJ7VN622250": null,
-    "1N6ED1EJ7TN621743": "2026-12-02T17:00:02.912Z",
+    "1N6ED1EJ7TN621743": "2026-12-03T09:05:41.785Z",
     "1N6ED1EJ3VN607504": null,
     "1N6ED1EJ8VN623990": null,
     "1N6ED1EJ6VN625334": null,
@@ -11604,69 +11396,67 @@
     "5N1AZ3DS6VC112245": null,
     "5N1DR3DV9TC297492": null,
     "JN1BZ4BH1TM501049": null,
-    "5N1DR3DK5TC307246": null,
     "5N1AZ3DT4VC110115": null,
     "JN8AY3EE1V9460360": null,
     "JN8AY3CH8T9730548": null,
     "JN8AY3CH5T9730541": null,
     "1N6ED1EKXVN614619": null,
-    "3N1CB51D96L583740": "2026-12-02T17:00:02.912Z",
-    "1N4AL3AP7FC425737": "2026-12-02T17:00:02.912Z",
-    "3TMAZ5CN5GM016233": "2026-12-02T17:00:02.912Z",
-    "JN1AZ4EH2GM931301": "2026-12-02T17:00:02.912Z",
-    "5N1AZ2MG7HN140960": "2026-12-02T17:00:02.912Z",
-    "5N1DR2MN1HC658733": "2026-12-02T17:00:02.912Z",
-    "1FADP3H27HL212799": "2026-12-02T17:00:02.912Z",
-    "1C6RR6FT3JS221803": "2026-12-02T17:00:02.912Z",
-    "4T1B61HK7JU135887": "2026-12-02T17:00:02.912Z",
-    "5N1AZ2MGXJN128937": "2026-12-02T17:00:02.912Z",
-    "JTDKARFU2J3057983": "2026-12-02T17:00:02.912Z",
-    "1C4HJXEN8KW623041": "2026-12-02T17:00:02.912Z",
-    "JTMC1RFV5KD509241": "2026-12-02T17:00:02.912Z",
-    "3N1CE2CP2KL365310": "2026-12-02T17:00:02.912Z",
-    "1N4BL4BV7KC256269": "2026-12-02T17:00:02.912Z",
-    "3FADP4BJ3KM164889": "2026-12-02T17:00:02.912Z",
-    "5N1AZ2MJ6KN163603": "2026-12-02T17:00:02.912Z",
-    "3N1CN8EV4ML826203": "2026-12-02T17:00:02.912Z",
-    "5N1AT3BA2MC745514": "2026-12-02T17:00:02.912Z",
-    "5N1AT3CAXMC828090": "2026-12-02T17:00:02.912Z",
-    "5N1AZ2CJ0NC111336": "2026-12-02T17:00:02.912Z",
-    "3N1CP5BV2NL496334": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA1PC754052": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4PC749184": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD6PW312706": "2026-12-02T17:00:02.912Z",
-    "5N1BT3AA6PC785234": "2026-12-02T17:00:02.912Z",
-    "5N1AZ2DJXPC116853": "2026-12-02T17:00:02.912Z",
-    "2C3CDXGJ7PH648504": "2026-12-02T17:00:02.912Z",
-    "JN8AY2BB2P9835289": "2026-12-02T17:00:02.912Z",
-    "JM3KKEHA2R1156407": "2026-12-02T17:00:02.912Z",
-    "3N1CP5BV1RL560742": "2026-12-02T17:00:02.912Z",
-    "3N1AB8CV4RY218307": "2026-12-02T17:00:02.912Z",
-    "7FARS3H76SE000436": "2026-12-02T17:00:02.912Z",
-    "2C4RC1BG3SR527571": "2026-12-02T17:00:02.912Z",
-    "1N4BL4DVXSN377704": "2026-12-02T17:00:02.912Z",
-    "1N4BL4DV9SN340904": "2026-12-02T17:00:02.912Z",
-    "5N1DR3DG1SC204321": "2026-12-02T17:00:02.912Z",
-    "5TDYRKEC8SS242641": "2026-12-02T17:00:02.912Z",
+    "1N4AL3AP7FC425737": "2026-12-03T09:05:41.785Z",
+    "3TMAZ5CN5GM016233": "2026-12-03T09:05:41.785Z",
+    "JN1AZ4EH2GM931301": "2026-12-03T09:05:41.785Z",
+    "5N1AZ2MG7HN140960": "2026-12-03T09:05:41.785Z",
+    "5N1DR2MN1HC658733": "2026-12-03T09:05:41.785Z",
+    "1C6RR6FT3JS221803": "2026-12-03T09:05:41.785Z",
+    "4T1B61HK7JU135887": "2026-12-03T09:05:41.785Z",
+    "5N1AZ2MGXJN128937": "2026-12-03T09:05:41.785Z",
+    "JTDKARFU2J3057983": "2026-12-03T09:05:41.785Z",
+    "1C4HJXEN8KW623041": "2026-12-03T09:05:41.785Z",
+    "JTMC1RFV5KD509241": "2026-12-03T09:05:41.785Z",
+    "3N1CE2CP2KL365310": "2026-12-03T09:05:41.785Z",
+    "1N4BL4BV7KC256269": "2026-12-03T09:05:41.785Z",
+    "3FADP4BJ3KM164889": "2026-12-03T09:05:41.785Z",
+    "5N1AZ2MJ6KN163603": "2026-12-03T09:05:41.785Z",
+    "3N1AB7AP6KY400899": "2026-12-03T09:05:41.785Z",
+    "1N6ED0CF0LN722437": "2026-12-03T09:05:41.785Z",
+    "3N1CN8EV4ML826203": "2026-12-03T09:05:41.785Z",
+    "5N1AT3BA2MC745514": "2026-12-03T09:05:41.785Z",
+    "5N1AT3CAXMC828090": "2026-12-03T09:05:41.785Z",
+    "5N1AZ2CJ0NC111336": "2026-12-03T09:05:41.785Z",
+    "3N1CP5BV2NL496334": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA1PC754052": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4PC749184": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD6PW312706": "2026-12-03T09:05:41.785Z",
+    "5N1BT3AA6PC785234": "2026-12-03T09:05:41.785Z",
+    "5N1AZ2DJXPC116853": "2026-12-03T09:05:41.785Z",
+    "2C3CDXGJ7PH648504": "2026-12-03T09:05:41.785Z",
+    "JN8AY2BB2P9835289": "2026-12-03T09:05:41.785Z",
+    "JM3KKEHA2R1156407": "2026-12-03T09:05:41.785Z",
+    "3N1CP5BV1RL560742": "2026-12-03T09:05:41.785Z",
+    "3N1AB8CV4RY218307": "2026-12-03T09:05:41.785Z",
+    "7FARS3H76SE000436": "2026-12-03T09:05:41.785Z",
+    "2C4RC1BG3SR527571": "2026-12-03T09:05:41.785Z",
+    "1N4BL4DVXSN377704": "2026-12-03T09:05:41.785Z",
+    "1N4BL4DV9SN340904": "2026-12-03T09:05:41.785Z",
+    "5N1DR3DG1SC204321": "2026-12-03T09:05:41.785Z",
+    "5TDYRKEC8SS242641": "2026-12-03T09:05:41.785Z",
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3CS4TC100870": "2026-12-02T17:00:02.912Z",
-    "1N6ED1FJ2TN653384": "2026-12-02T17:00:02.912Z",
-    "3N8AP6DA7TL309191": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CE8TL405576": "2026-12-02T17:00:02.912Z",
-    "5N1DR3DV2TC303780": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3CS5TC116740": "2026-12-02T17:00:02.912Z",
-    "JA4T0LA97TZ029873": "2026-12-02T17:00:02.912Z",
+    "5N1AZ3CS4TC100870": "2026-12-03T09:05:41.785Z",
+    "1N6ED1FJ2TN653384": "2026-12-03T09:05:41.785Z",
+    "3N8AP6DA7TL309191": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CE8TL405576": "2026-12-03T09:05:41.785Z",
+    "5N1DR3DV2TC303780": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3CS5TC116740": "2026-12-03T09:05:41.785Z",
+    "JA4T0LA97TZ029873": "2026-12-03T09:05:41.785Z",
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": "2026-12-03T09:05:41.785Z"
   },
   "priceRetained": {
     "3N8AP6BE9VL327040": false,
     "3N8AP6BE4VL325969": false,
     "3N8AP6BE7VL339459": false,
     "3N1AB9CV3VY224938": false,
-    "3N1AB9CV8VY247048": false,
     "3N1AB9CV6VY245167": false,
     "3N1AB9CV1VY250793": false,
     "3N1AB9CV3VY250729": false,
@@ -11692,7 +11482,6 @@
     "3N1AB9DV7VY228814": false,
     "3N1AB9DV4VY206947": false,
     "3N1AB9DV2VY206669": false,
-    "3N8AP6CB5VL320865": false,
     "3N8AP6CB0VL324421": false,
     "3N8AP6CB6VL325119": false,
     "3N8AP6CB9VL325146": false,
@@ -11795,7 +11584,6 @@
     "1N6ED1EJ4TN655753": false,
     "1N6ED1EJ3TN672057": false,
     "1N6ED1EJ2TN678903": false,
-    "1N6ED1EJ6TN679665": false,
     "1N6ED1EJ9VN609385": false,
     "1N6ED1EJ9VN608060": false,
     "1N6ED1EJ7VN622250": false,
@@ -11849,19 +11637,16 @@
     "5N1AZ3DS6VC112245": false,
     "5N1DR3DV9TC297492": false,
     "JN1BZ4BH1TM501049": false,
-    "5N1DR3DK5TC307246": false,
     "5N1AZ3DT4VC110115": false,
     "JN8AY3EE1V9460360": false,
     "JN8AY3CH8T9730548": false,
     "JN8AY3CH5T9730541": false,
     "1N6ED1EKXVN614619": false,
-    "3N1CB51D96L583740": false,
     "1N4AL3AP7FC425737": false,
     "3TMAZ5CN5GM016233": false,
     "JN1AZ4EH2GM931301": false,
     "5N1AZ2MG7HN140960": false,
     "5N1DR2MN1HC658733": false,
-    "1FADP3H27HL212799": false,
     "1C6RR6FT3JS221803": false,
     "4T1B61HK7JU135887": false,
     "5N1AZ2MGXJN128937": false,
@@ -11872,6 +11657,8 @@
     "1N4BL4BV7KC256269": false,
     "3FADP4BJ3KM164889": false,
     "5N1AZ2MJ6KN163603": false,
+    "3N1AB7AP6KY400899": false,
+    "1N6ED0CF0LN722437": false,
     "3N1CN8EV4ML826203": false,
     "5N1AT3BA2MC745514": false,
     "5N1AT3CAXMC828090": false,
@@ -11894,7 +11681,6 @@
     "5N1DR3DG1SC204321": false,
     "5TDYRKEC8SS242641": false,
     "5N1BT3BA4TC714686": false,
-    "3N1AB9EW6TY268578": false,
     "5N1AZ3CS4TC100870": false,
     "1N6ED1FJ2TN653384": false,
     "3N8AP6DA7TL309191": false,
@@ -11904,14 +11690,14 @@
     "JA4T0LA97TZ029873": false,
     "3N8AP6CE5TL309078": false,
     "JN1BZ4BH6VM550377": false,
-    "JN1BZ4BH1VM551064": false
+    "JN1BZ4BH1VM551064": false,
+    "3N1AB9BV8VY243776": false
   },
   "observedRetailPrices": {
     "3N8AP6BE9VL327040": null,
     "3N8AP6BE4VL325969": null,
     "3N8AP6BE7VL339459": null,
     "3N1AB9CV3VY224938": null,
-    "3N1AB9CV8VY247048": null,
     "3N1AB9CV6VY245167": null,
     "3N1AB9CV1VY250793": null,
     "3N1AB9CV3VY250729": null,
@@ -11937,7 +11723,6 @@
     "3N1AB9DV7VY228814": null,
     "3N1AB9DV4VY206947": null,
     "3N1AB9DV2VY206669": null,
-    "3N8AP6CB5VL320865": null,
     "3N8AP6CB0VL324421": null,
     "3N8AP6CB6VL325119": null,
     "3N8AP6CB9VL325146": null,
@@ -12040,7 +11825,6 @@
     "1N6ED1EJ4TN655753": null,
     "1N6ED1EJ3TN672057": null,
     "1N6ED1EJ2TN678903": null,
-    "1N6ED1EJ6TN679665": null,
     "1N6ED1EJ9VN609385": null,
     "1N6ED1EJ9VN608060": null,
     "1N6ED1EJ7VN622250": null,
@@ -12094,19 +11878,16 @@
     "5N1AZ3DS6VC112245": null,
     "5N1DR3DV9TC297492": null,
     "JN1BZ4BH1TM501049": null,
-    "5N1DR3DK5TC307246": null,
     "5N1AZ3DT4VC110115": null,
     "JN8AY3EE1V9460360": null,
     "JN8AY3CH8T9730548": null,
     "JN8AY3CH5T9730541": null,
     "1N6ED1EKXVN614619": null,
-    "3N1CB51D96L583740": 5999,
     "1N4AL3AP7FC425737": 8538,
     "3TMAZ5CN5GM016233": 18002,
     "JN1AZ4EH2GM931301": 24720,
     "5N1AZ2MG7HN140960": 16501,
     "5N1DR2MN1HC658733": 7840,
-    "1FADP3H27HL212799": 2250,
     "1C6RR6FT3JS221803": 15755,
     "4T1B61HK7JU135887": 21002,
     "5N1AZ2MGXJN128937": 17752,
@@ -12117,6 +11898,8 @@
     "1N4BL4BV7KC256269": 12908,
     "3FADP4BJ3KM164889": 8252,
     "5N1AZ2MJ6KN163603": 18502,
+    "3N1AB7AP6KY400899": 2175,
+    "1N6ED0CF0LN722437": 21746,
     "3N1CN8EV4ML826203": 10501,
     "5N1AT3BA2MC745514": 20811,
     "5N1AT3CAXMC828090": 22736,
@@ -12126,12 +11909,12 @@
     "5N1BT3BA4PC749184": 17846,
     "JN8BT3DD6PW312706": 20779,
     "5N1BT3AA6PC785234": 17252,
-    "5N1AZ2DJXPC116853": 24979,
+    "5N1AZ2DJXPC116853": 24879,
     "2C3CDXGJ7PH648504": 49002,
     "JN8AY2BB2P9835289": 33002,
     "JM3KKEHA2R1156407": 28774,
     "3N1CP5BV1RL560742": 15502,
-    "3N1AB8CV4RY218307": 18665,
+    "3N1AB8CV4RY218307": 18044,
     "7FARS3H76SE000436": 25480,
     "2C4RC1BG3SR527571": 26752,
     "1N4BL4DVXSN377704": 18752,
@@ -12139,7 +11922,6 @@
     "5N1DR3DG1SC204321": 33349,
     "5TDYRKEC8SS242641": 43311,
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": 23301,
     "5N1AZ3CS4TC100870": 32742,
     "1N6ED1FJ2TN653384": 30502,
     "3N8AP6DA7TL309191": 23130,
@@ -12149,209 +11931,204 @@
     "JA4T0LA97TZ029873": 36252,
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": 23628
   },
   "msrpCheckedAt": {
-    "3N8AP6BE9VL327040": "2026-12-02T17:00:02.912Z",
-    "3N8AP6BE4VL325969": "2026-12-02T17:00:02.912Z",
-    "3N8AP6BE7VL339459": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV3VY224938": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV8VY247048": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV6VY245167": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV1VY250793": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV3VY250729": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV2VY252973": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV0VY254916": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV5VY254913": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV7VY253844": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV7VY253214": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV2VY241763": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV3VY254053": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CEXVL334738": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CE4VL340714": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CVXVY246211": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CE2VL320249": "2026-12-02T17:00:02.912Z",
-    "3N1AB9CV8VY216169": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DVXVY229987": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV0VY235474": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV6VY214399": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV3VY203585": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV5VY214880": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV3VY217616": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV9VY217071": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV7VY228814": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV4VY206947": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DV2VY206669": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB5VL320865": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB0VL324421": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB6VL325119": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB9VL325146": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CBXVL328296": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB0VL327996": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB7VL328966": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB4VL329248": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB4VL329055": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB8VL329902": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB5VL330361": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB0VL304475": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB9VL304801": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB0VL304251": "2026-12-02T17:00:02.912Z",
+    "3N8AP6BE9VL327040": "2026-12-03T09:05:41.785Z",
+    "3N8AP6BE4VL325969": "2026-12-03T09:05:41.785Z",
+    "3N8AP6BE7VL339459": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV3VY224938": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV6VY245167": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV1VY250793": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV3VY250729": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV2VY252973": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV0VY254916": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV5VY254913": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV7VY253844": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV7VY253214": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV2VY241763": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV3VY254053": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CEXVL334738": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CE4VL340714": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CVXVY246211": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CE2VL320249": "2026-12-03T09:05:41.785Z",
+    "3N1AB9CV8VY216169": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DVXVY229987": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV0VY235474": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV6VY214399": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV3VY203585": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV5VY214880": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV3VY217616": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV9VY217071": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV7VY228814": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV4VY206947": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DV2VY206669": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB0VL324421": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB6VL325119": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB9VL325146": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CBXVL328296": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB0VL327996": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB7VL328966": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB4VL329248": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB4VL329055": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB8VL329902": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB5VL330361": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB0VL304475": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB9VL304801": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB0VL304251": "2026-12-03T09:05:41.785Z",
     "3N8AP6DA0TL324499": null,
-    "3N8AP6CB3VL308035": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB4VL317987": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CBXVL307187": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB7VL307132": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB0VL303732": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB4VL320422": "2026-12-02T17:00:02.912Z",
-    "3N8AP6CB7VL331401": "2026-12-02T17:00:02.912Z",
-    "1N4BL4DV6TN365020": "2026-12-02T17:00:02.912Z",
-    "3N1AB9DVXVY207102": "2026-12-02T17:00:02.912Z",
-    "1N4BL4DV1TN365779": "2026-12-02T17:00:02.912Z",
-    "5N1BT3AA0TC874923": "2026-12-02T17:00:02.912Z",
-    "1N4BL4DV9TN357641": "2026-12-02T17:00:02.912Z",
-    "3N8AP6DD0VL317288": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC670631": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA7VC670282": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4VC687640": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC692628": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC696890": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BAXVC699484": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA2VC679276": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC693679": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA0VC692818": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA7VC695490": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA1VC692133": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC695433": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC695349": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA7VC700560": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA7VC700381": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA1VC703860": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6VC678762": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA1VC691645": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA5VC680583": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4VC673978": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA0VC696500": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA2TC880592": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6TC880529": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4TC880352": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA6TC880398": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4TC889326": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA9TC891461": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA3TC891195": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA4TC876124": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA2TC876087": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA2TC880639": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA5VC681636": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA2VC690472": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA0VC696884": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BA8TC885232": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB2VC694899": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BBXVC676733": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BBXVC673881": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB6VC676681": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB5VC682410": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB8VC680439": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB1VC684106": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB6VC695280": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB6TC881494": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB5VC673397": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB1VC678015": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB0VC673467": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB5VC673187": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB8VC682580": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB3VC682356": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB8VC681123": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB9VC682538": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB8VC689724": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB2VC693218": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB2VC699374": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB9TC889069": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB2TC890872": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BBXTC894197": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB8TC894134": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB0TC894404": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ2VN607543": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ5VN613577": "2026-12-02T17:00:02.912Z",
-    "5N1BT3BB3VC683183": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ2VN604707": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ4TN675503": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EK0VN601264": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EK0VN601121": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ8VN607949": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ4VN600349": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ2VN609776": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ3VN605736": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ8VN608793": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ4TN655753": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ3TN672057": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ2TN678903": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ6TN679665": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ9VN609385": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ9VN608060": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ7VN622250": "2026-12-02T17:00:02.912Z",
+    "3N8AP6CB3VL308035": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB4VL317987": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CBXVL307187": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB7VL307132": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB0VL303732": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB4VL320422": "2026-12-03T09:05:41.785Z",
+    "3N8AP6CB7VL331401": "2026-12-03T09:05:41.785Z",
+    "1N4BL4DV6TN365020": "2026-12-03T09:05:41.785Z",
+    "3N1AB9DVXVY207102": "2026-12-03T09:05:41.785Z",
+    "1N4BL4DV1TN365779": "2026-12-03T09:05:41.785Z",
+    "5N1BT3AA0TC874923": "2026-12-03T09:05:41.785Z",
+    "1N4BL4DV9TN357641": "2026-12-03T09:05:41.785Z",
+    "3N8AP6DD0VL317288": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC670631": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA7VC670282": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4VC687640": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC692628": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC696890": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BAXVC699484": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA2VC679276": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC693679": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA0VC692818": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA7VC695490": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA1VC692133": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC695433": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC695349": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA7VC700560": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA7VC700381": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA1VC703860": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6VC678762": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA1VC691645": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA5VC680583": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4VC673978": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA0VC696500": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA2TC880592": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6TC880529": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4TC880352": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA6TC880398": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4TC889326": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA9TC891461": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA3TC891195": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA4TC876124": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA2TC876087": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA2TC880639": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA5VC681636": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA2VC690472": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA0VC696884": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BA8TC885232": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB2VC694899": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BBXVC676733": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BBXVC673881": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB6VC676681": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB5VC682410": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB8VC680439": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB1VC684106": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB6VC695280": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB6TC881494": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB5VC673397": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB1VC678015": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB0VC673467": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB5VC673187": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB8VC682580": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB3VC682356": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB8VC681123": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB9VC682538": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB8VC689724": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB2VC693218": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB2VC699374": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB9TC889069": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB2TC890872": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BBXTC894197": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB8TC894134": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB0TC894404": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ2VN607543": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ5VN613577": "2026-12-03T09:05:41.785Z",
+    "5N1BT3BB3VC683183": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ2VN604707": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ4TN675503": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EK0VN601264": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EK0VN601121": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ8VN607949": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ4VN600349": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ2VN609776": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ3VN605736": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ8VN608793": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ4TN655753": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ3TN672057": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ2TN678903": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ9VN609385": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ9VN608060": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ7VN622250": "2026-12-03T09:05:41.785Z",
     "1N6ED1EJ7TN621743": null,
-    "1N6ED1EJ3VN607504": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ8VN623990": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ6VN625334": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ2VN617845": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ8VN601634": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ4VN620763": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ1VN621384": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ3VN625629": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ4VN616115": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ9VN607975": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD8TW013843": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD5TW021253": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BS8TC280725": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BS6TC280786": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BS6TC280075": "2026-12-02T17:00:02.912Z",
-    "5N1DR3B13VC202279": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD7TW018161": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BS9TC301369": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EJ7TN674071": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BS7TC305534": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD0TW020107": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD9TW016220": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS7TC272842": "2026-12-02T17:00:02.912Z",
-    "JN8BT3DD7TW021237": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS8TC218191": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CSXTC216264": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS0TC269605": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS1TC276935": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CSXTC276383": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS7TC278673": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS5TC293964": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS9TC309518": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS7TC306486": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS9TC307557": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS0TC308595": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS4TC297519": "2026-12-02T17:00:02.912Z",
-    "5N1DR3CS3TC277147": "2026-12-02T17:00:02.912Z",
-    "JA4T0LA90TZ041279": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3CS1VC101106": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3CS0VC101503": "2026-12-02T17:00:02.912Z",
-    "5N1DR3BT1TC296953": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3CS2TC118185": "2026-12-02T17:00:02.912Z",
-    "JA4T0MA94TZ046796": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3DS1VC108541": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3DS0VC109468": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3DS5VC105867": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3DS6VC112245": "2026-12-02T17:00:02.912Z",
-    "5N1DR3DV9TC297492": "2026-12-02T17:00:02.912Z",
-    "JN1BZ4BH1TM501049": "2026-12-02T17:00:02.912Z",
-    "5N1DR3DK5TC307246": "2026-12-02T17:00:02.912Z",
-    "5N1AZ3DT4VC110115": "2026-12-02T17:00:02.912Z",
-    "JN8AY3EE1V9460360": "2026-12-02T17:00:02.912Z",
-    "JN8AY3CH8T9730548": "2026-12-02T17:00:02.912Z",
-    "JN8AY3CH5T9730541": "2026-12-02T17:00:02.912Z",
-    "1N6ED1EKXVN614619": "2026-12-02T17:00:02.912Z",
-    "3N1CB51D96L583740": null,
+    "1N6ED1EJ3VN607504": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ8VN623990": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ6VN625334": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ2VN617845": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ8VN601634": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ4VN620763": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ1VN621384": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ3VN625629": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ4VN616115": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ9VN607975": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD8TW013843": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD5TW021253": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BS8TC280725": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BS6TC280786": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BS6TC280075": "2026-12-03T09:05:41.785Z",
+    "5N1DR3B13VC202279": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD7TW018161": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BS9TC301369": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EJ7TN674071": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BS7TC305534": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD0TW020107": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD9TW016220": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS7TC272842": "2026-12-03T09:05:41.785Z",
+    "JN8BT3DD7TW021237": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS8TC218191": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CSXTC216264": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS0TC269605": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS1TC276935": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CSXTC276383": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS7TC278673": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS5TC293964": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS9TC309518": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS7TC306486": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS9TC307557": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS0TC308595": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS4TC297519": "2026-12-03T09:05:41.785Z",
+    "5N1DR3CS3TC277147": "2026-12-03T09:05:41.785Z",
+    "JA4T0LA90TZ041279": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3CS1VC101106": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3CS0VC101503": "2026-12-03T09:05:41.785Z",
+    "5N1DR3BT1TC296953": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3CS2TC118185": "2026-12-03T09:05:41.785Z",
+    "JA4T0MA94TZ046796": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3DS1VC108541": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3DS0VC109468": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3DS5VC105867": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3DS6VC112245": "2026-12-03T09:05:41.785Z",
+    "5N1DR3DV9TC297492": "2026-12-03T09:05:41.785Z",
+    "JN1BZ4BH1TM501049": "2026-12-03T09:05:41.785Z",
+    "5N1AZ3DT4VC110115": "2026-12-03T09:05:41.785Z",
+    "JN8AY3EE1V9460360": "2026-12-03T09:05:41.785Z",
+    "JN8AY3CH8T9730548": "2026-12-03T09:05:41.785Z",
+    "JN8AY3CH5T9730541": "2026-12-03T09:05:41.785Z",
+    "1N6ED1EKXVN614619": "2026-12-03T09:05:41.785Z",
     "1N4AL3AP7FC425737": null,
     "3TMAZ5CN5GM016233": null,
     "JN1AZ4EH2GM931301": null,
     "5N1AZ2MG7HN140960": null,
     "5N1DR2MN1HC658733": null,
-    "1FADP3H27HL212799": null,
     "1C6RR6FT3JS221803": null,
     "4T1B61HK7JU135887": null,
     "5N1AZ2MGXJN128937": null,
@@ -12362,6 +12139,8 @@
     "1N4BL4BV7KC256269": null,
     "3FADP4BJ3KM164889": null,
     "5N1AZ2MJ6KN163603": null,
+    "3N1AB7AP6KY400899": null,
+    "1N6ED0CF0LN722437": null,
     "3N1CN8EV4ML826203": null,
     "5N1AT3BA2MC745514": null,
     "5N1AT3CAXMC828090": null,
@@ -12384,7 +12163,6 @@
     "5N1DR3DG1SC204321": null,
     "5TDYRKEC8SS242641": null,
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": null,
     "5N1AZ3CS4TC100870": null,
     "1N6ED1FJ2TN653384": null,
     "3N8AP6DA7TL309191": null,
@@ -12394,14 +12172,14 @@
     "JA4T0LA97TZ029873": null,
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": null
   },
   "msrpRetained": {
     "3N8AP6BE9VL327040": false,
     "3N8AP6BE4VL325969": false,
     "3N8AP6BE7VL339459": false,
     "3N1AB9CV3VY224938": false,
-    "3N1AB9CV8VY247048": false,
     "3N1AB9CV6VY245167": false,
     "3N1AB9CV1VY250793": false,
     "3N1AB9CV3VY250729": false,
@@ -12427,7 +12205,6 @@
     "3N1AB9DV7VY228814": false,
     "3N1AB9DV4VY206947": false,
     "3N1AB9DV2VY206669": false,
-    "3N8AP6CB5VL320865": false,
     "3N8AP6CB0VL324421": false,
     "3N8AP6CB6VL325119": false,
     "3N8AP6CB9VL325146": false,
@@ -12530,7 +12307,6 @@
     "1N6ED1EJ4TN655753": false,
     "1N6ED1EJ3TN672057": false,
     "1N6ED1EJ2TN678903": false,
-    "1N6ED1EJ6TN679665": false,
     "1N6ED1EJ9VN609385": false,
     "1N6ED1EJ9VN608060": false,
     "1N6ED1EJ7VN622250": false,
@@ -12584,19 +12360,16 @@
     "5N1AZ3DS6VC112245": false,
     "5N1DR3DV9TC297492": false,
     "JN1BZ4BH1TM501049": false,
-    "5N1DR3DK5TC307246": false,
     "5N1AZ3DT4VC110115": false,
     "JN8AY3EE1V9460360": false,
     "JN8AY3CH8T9730548": false,
     "JN8AY3CH5T9730541": false,
     "1N6ED1EKXVN614619": false,
-    "3N1CB51D96L583740": false,
     "1N4AL3AP7FC425737": false,
     "3TMAZ5CN5GM016233": false,
     "JN1AZ4EH2GM931301": false,
     "5N1AZ2MG7HN140960": false,
     "5N1DR2MN1HC658733": false,
-    "1FADP3H27HL212799": false,
     "1C6RR6FT3JS221803": false,
     "4T1B61HK7JU135887": false,
     "5N1AZ2MGXJN128937": false,
@@ -12607,6 +12380,8 @@
     "1N4BL4BV7KC256269": false,
     "3FADP4BJ3KM164889": false,
     "5N1AZ2MJ6KN163603": false,
+    "3N1AB7AP6KY400899": false,
+    "1N6ED0CF0LN722437": false,
     "3N1CN8EV4ML826203": false,
     "5N1AT3BA2MC745514": false,
     "5N1AT3CAXMC828090": false,
@@ -12629,7 +12404,6 @@
     "5N1DR3DG1SC204321": false,
     "5TDYRKEC8SS242641": false,
     "5N1BT3BA4TC714686": false,
-    "3N1AB9EW6TY268578": false,
     "5N1AZ3CS4TC100870": false,
     "1N6ED1FJ2TN653384": false,
     "3N8AP6DA7TL309191": false,
@@ -12639,14 +12413,14 @@
     "JA4T0LA97TZ029873": false,
     "3N8AP6CE5TL309078": false,
     "JN1BZ4BH6VM550377": false,
-    "JN1BZ4BH1VM551064": false
+    "JN1BZ4BH1VM551064": false,
+    "3N1AB9BV8VY243776": false
   },
   "observedMsrps": {
     "3N8AP6BE9VL327040": 24915,
     "3N8AP6BE4VL325969": 24915,
     "3N8AP6BE7VL339459": 24915,
     "3N1AB9CV3VY224938": 25515,
-    "3N1AB9CV8VY247048": 25945,
     "3N1AB9CV6VY245167": 25945,
     "3N1AB9CV1VY250793": 25945,
     "3N1AB9CV3VY250729": 25945,
@@ -12672,7 +12446,6 @@
     "3N1AB9DV7VY228814": 28125,
     "3N1AB9DV4VY206947": 28490,
     "3N1AB9DV2VY206669": 28515,
-    "3N8AP6CB5VL320865": 28515,
     "3N8AP6CB0VL324421": 28545,
     "3N8AP6CB6VL325119": 28545,
     "3N8AP6CB9VL325146": 28545,
@@ -12775,7 +12548,6 @@
     "1N6ED1EJ4TN655753": 40585,
     "1N6ED1EJ3TN672057": 40585,
     "1N6ED1EJ2TN678903": 40585,
-    "1N6ED1EJ6TN679665": 40585,
     "1N6ED1EJ9VN609385": 40690,
     "1N6ED1EJ9VN608060": 40890,
     "1N6ED1EJ7VN622250": 40935,
@@ -12829,19 +12601,16 @@
     "5N1AZ3DS6VC112245": 53565,
     "5N1DR3DV9TC297492": 53910,
     "JN1BZ4BH1TM501049": 55485,
-    "5N1DR3DK5TC307246": 55910,
     "5N1AZ3DT4VC110115": 56415,
     "JN8AY3EE1V9460360": 80485,
     "JN8AY3CH8T9730548": 88810,
     "JN8AY3CH5T9730541": 89780,
     "1N6ED1EKXVN614619": 639170,
-    "3N1CB51D96L583740": null,
     "1N4AL3AP7FC425737": null,
     "3TMAZ5CN5GM016233": null,
     "JN1AZ4EH2GM931301": null,
     "5N1AZ2MG7HN140960": null,
     "5N1DR2MN1HC658733": null,
-    "1FADP3H27HL212799": null,
     "1C6RR6FT3JS221803": null,
     "4T1B61HK7JU135887": null,
     "5N1AZ2MGXJN128937": null,
@@ -12852,6 +12621,8 @@
     "1N4BL4BV7KC256269": null,
     "3FADP4BJ3KM164889": null,
     "5N1AZ2MJ6KN163603": null,
+    "3N1AB7AP6KY400899": null,
+    "1N6ED0CF0LN722437": null,
     "3N1CN8EV4ML826203": null,
     "5N1AT3BA2MC745514": null,
     "5N1AT3CAXMC828090": null,
@@ -12874,7 +12645,6 @@
     "5N1DR3DG1SC204321": null,
     "5TDYRKEC8SS242641": null,
     "5N1BT3BA4TC714686": null,
-    "3N1AB9EW6TY268578": null,
     "5N1AZ3CS4TC100870": null,
     "1N6ED1FJ2TN653384": null,
     "3N8AP6DA7TL309191": null,
@@ -12884,6 +12654,7 @@
     "JA4T0LA97TZ029873": null,
     "3N8AP6CE5TL309078": null,
     "JN1BZ4BH6VM550377": null,
-    "JN1BZ4BH1VM551064": null
+    "JN1BZ4BH1VM551064": null,
+    "3N1AB9BV8VY243776": null
   }
 }
