@@ -23,18 +23,21 @@ export async function collectBrowserBatch(tab,config,{checkpoint,maxPages=3,onCh
  if(!Number.isInteger(maxPages)||maxPages<1||maxPages>5)throw Error('Use batches of one to five pages');
  const state=checkpoint?structuredClone(checkpoint):{source:config.origin,adapter:config.adapter,startedAt:new Date().toISOString(),sections:[],nextUrl:new URL(config.sections[0].path,config.origin).href};
  const collection=restoreOfficialCheckpoint(config,state);
+ const checkAccess=async()=>{
+  if(/access denied|verify(?:ing)? you are human|security challenge|too many requests/i.test(await tab.playwright.domSnapshot()))throw Error('Dealer access challenge');
+ };
  for(let processed=0;processed<maxPages&&state.nextUrl;processed++){
   const index=state.sections.filter(s=>s.done).length,section=config.sections[index];
   if(!section)throw Error('Unexpected collection section');
   const destination=new URL(state.nextUrl);if(destination.origin!==config.origin||destination.pathname!==section.path)throw Error('Checkpoint destination mismatch');
   if(await tab.url()!==destination.href)await tab.goto(destination.href);
-  await tab.playwright.domSnapshot();
+  await checkAccess();
   const pageNumber=Number(destination.searchParams.get('_p')||1);
-  await tab.playwright.getByText(new RegExp('Page\\s+'+pageNumber+' of \\d+')).waitFor({state:'visible',timeoutMs:10000});
+  await tab.playwright.getByText(new RegExp('Page\\s+'+pageNumber+' of \\d+')).waitFor({state:'visible',timeout:10000});
   const readTotal=async()=>{const headings=await tab.playwright.getByRole('heading',{name:new RegExp(config.countHeading)}).allTextContents();return Number(headings.find(t=>/^[\d,]+/.test(t))?.match(/^[\d,]+/)[0].replaceAll(',',''));};
   let total=await readTotal();
   // Hydration can briefly render the unfiltered count during navigation.
-  if(collection.section&&total!==collection.section.total){await tab.playwright.domSnapshot();total=await readTotal();}
+  if(collection.section&&total!==collection.section.total){await checkAccess();total=await readTotal();}
   if(!collection.section){collection.start(section.condition,total);state.sections.push({condition:section.condition,total,pages:[],done:false});}
   if(total!==collection.section.total)throw Error('Official filters or count changed during collection');
   const cards=await tab.playwright.locator(config.cardSelector).evaluateAll(es=>es.map(e=>({text:e.innerText,url:e.querySelector('a[href*="/inventory/"]')?.href})));
@@ -59,8 +62,8 @@ export async function collectBrowserBatch(tab,config,{checkpoint,maxPages=3,onCh
     // Keyboard activation avoids shifting dealer call-to-action overlays.
     const vin=cards[0].text.match(/VIN\s*:\s*([A-HJ-NPR-Z0-9]{17})/i)?.[1];
     await next.press('Enter');
-    await tab.playwright.locator(config.cardSelector).filter({hasText:vin}).waitFor({state:'hidden',timeoutMs:10000});
-    await tab.playwright.domSnapshot();state.nextUrl=await tab.url();
+    await tab.playwright.locator(config.cardSelector).filter({hasText:vin}).waitFor({state:'hidden',timeout:10000});
+    await checkAccess();state.nextUrl=await tab.url();
     nextPageUrl(state.nextUrl,state.nextUrl,config,section);
    }
   }

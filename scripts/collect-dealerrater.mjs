@@ -6,13 +6,16 @@ import {dealerraterPage} from '../src/dealerrater-inventory.js';
 const configs={greenway:{name:'Greenway Kia at the Avenues',address:'10564 Philips',id:'26040',path:'/classifieds/dealer/Greenway-Kia-at-the-Avenues-cars-26040/'},'coggin-atlantic':{name:'Coggin Nissan On Atlantic',address:'10600 Atlantic Blvd',id:'3377',path:'/classifieds/dealer/Coggin-Nissan-On-Atlantic-cars-3377/'},'coggin-avenues':{name:'Coggin Nissan at the Avenues',address:'10859 Phillips Highway',id:'22911',path:'/classifieds/dealer/Coggin-Nissan-at-the-Avenues-cars-22911/'}};
 const key=process.argv[2]||'greenway',dealer=configs[key];if(!dealer)throw Error('Unknown store');
 const startedAt=new Date().toISOString();
-let passes=0;
+const started = performance.now();
+let passes=0, requests=0;
+const metrics = () => ({passes,requests,elapsedMs:Math.round(performance.now()-started)});
 async function collectPass(){
 passes++;
 const checkedAt=new Date().toISOString(),rows=new Map(),seenPages=new Set();let expected,listed=0,duplicates=0;
 let url='https://www.dealerrater.com'+dealer.path;
 for(let pageNumber=1;url&&pageNumber<=100;pageNumber++){
  if(seenPages.has(url))throw Error('Inventory pagination repeated; previous snapshot retained.');seenPages.add(url);
+ requests++;
  const response=await fetch(url,{signal:AbortSignal.timeout(30000)});
  if(!response.ok)throw Error(`DealerRater returned HTTP ${response.status}; previous snapshot retained.`);
  const page=dealerraterPage(await response.text(),checkedAt,dealer);
@@ -41,9 +44,9 @@ await writeFile(`public/inventory/${key}.json.tmp`,JSON.stringify({dealer:dealer
 await rename(`public/inventory/${key}.json.tmp`,`public/inventory/${key}.json`);
 console.log(`Saved ${rows.size} public DealerRater listings.`);
 await mkdir('tmp/public-inventory-diagnostics',{recursive:true});
-await writeFile(`tmp/public-inventory-diagnostics/${key}.json`,JSON.stringify({store:key,source:'DealerRater public listings',startedAt,finishedAt:new Date().toISOString(),status:'success',checkedAt,coverage:collected.coverage},null,2));
+await writeFile(`tmp/public-inventory-diagnostics/${key}.json`,JSON.stringify({store:key,source:'DealerRater public listings',startedAt,finishedAt:new Date().toISOString(),status:'success',metrics:metrics(),checkedAt,coverage:collected.coverage},null,2));
 }catch(error){
  await mkdir('tmp/public-inventory-diagnostics',{recursive:true});
- await writeFile(`tmp/public-inventory-diagnostics/${key}.json`,JSON.stringify({store:key,source:'DealerRater public listings',startedAt,finishedAt:new Date().toISOString(),status:'failure',code:error.code||'PUBLIC_COLLECTION_FAILED',reason:error.message,coverage:error.coverage||null,priorEvidenceRetained:true},null,2));
+ await writeFile(`tmp/public-inventory-diagnostics/${key}.json`,JSON.stringify({store:key,source:'DealerRater public listings',startedAt,finishedAt:new Date().toISOString(),status:'failure',metrics:metrics(),code:error.code||'PUBLIC_COLLECTION_FAILED',reason:error.message,coverage:error.coverage||null,priorEvidenceRetained:true},null,2));
  throw error;
 }

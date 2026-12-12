@@ -4,7 +4,7 @@ import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {resolve,dirname} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {isDeepStrictEqual} from 'node:util';
-import {randomUUID} from 'node:crypto';
+import {createHash,randomUUID} from 'node:crypto';
 import {restoreOfficialCheckpoint} from './browser-inventory.mjs';
 import {verifiedCarfaxUrl} from '../src/carfax.js';
 import {finalizeHutchinsonInventory,finalizeHutchinsonRun} from './finalize-hutchinson-run.mjs';
@@ -13,7 +13,7 @@ import {autoNationVehicle} from '../src/autonation-inventory.js';
 import {checkpointForm,checkpointError,checkpointHtmlHeaders,readCheckpointForm,assertAcceptedPrefix} from './checkpoint-form.mjs';
 import {applyCheckpointDelta} from './checkpoint-delta.mjs';
 
-export async function atomicJson(path,value){await mkdir(dirname(path),{recursive:true});await writeFile(path+'.tmp',JSON.stringify(value));await rename(path+'.tmp',path);}
+export async function atomicJson(path,value){await mkdir(dirname(path),{recursive:true});const json=JSON.stringify(value);await writeFile(path+'.tmp',json);await rename(path+'.tmp',path);return json;}
 const same=(a,b,label)=>{if(!isDeepStrictEqual(a,b))throw Error('Accepted evidence changed: '+label);};
 const preserveMap=(a,b,label)=>{for(const [key,value] of Object.entries(a||{}))same(value,b?.[key],label);};
 const ageCheck=(state,limit)=>{const age=Date.now()-Date.parse(state.startedAt);if(!Number.isFinite(age)||age<0||age>limit)throw Error('Expired checkpoint; reserve a fresh run');};
@@ -80,6 +80,23 @@ export async function reserveBridgeRun(store,{directory=resolve('tmp/browser-bri
  await atomicJson(meta.checkpoint,{version:0,state,progress:{phase:'reserved'}});await atomicJson(meta.metadata,meta);return meta;
 }
 
+// Wall time includes interruptions between bounded calls. It is deliberately
+// separate from the client's active batch times and every evidence timestamp.
+function recordTiming(previous,state,begin,bytes) {
+ const now=Date.now();
+ const prior=previous.progress.timing;
+ const phase=previous.progress.phase==='reserved'?'list':previous.progress.phase;
+ const byPhase={...prior?.byPhase};
+ const old=byPhase[phase]??{saves:0,wallMs:0,validationMs:0,updateBytes:0};
+ byPhase[phase]={
+  saves:old.saves+1,
+  wallMs:old.wallMs+Math.max(0,now-(prior?.acceptedMs??Date.parse(state.startedAt))),
+  validationMs:old.validationMs+Math.round(performance.now()-begin),
+  updateBytes:old.updateBytes+bytes
+ };
+ return {acceptedMs:now,elapsedMs:now-Date.parse(state.startedAt),byPhase};
+}
+
 export function bridgeServer(meta,{port=4321}={}){
  const origin='http://127.0.0.1:'+port,path='/'+meta.route;let queue=Promise.resolve();
  const handler=async(req,res)=>{try{
@@ -87,6 +104,7 @@ export function bridgeServer(meta,{port=4321}={}){
   let saved=JSON.parse(await readFile(meta.checkpoint,'utf8'));
   if(req.method==='POST'){
    if(req.headers.origin!==origin)throw Error('Same-origin form required');
+   const begin=performance.now();
    const incoming=await readCheckpointForm(req,24000000);
    if(incoming.delta){if(incoming.version!==saved.version)throw Error('Checkpoint version changed; reload before resuming');incoming.state=applyCheckpointDelta(saved.state,incoming.delta);}
    if(incoming.version!==saved.version){if(!isDeepStrictEqual(incoming.state,saved.state))throw Error('Checkpoint version changed; reload before resuming');}
@@ -96,10 +114,17 @@ export function bridgeServer(meta,{port=4321}={}){
     if(result.inventory){await atomicJson(meta.inventorySnapshot,result.inventory);await atomicJson(meta.inventoryEvidence,state);}
     if(result.done){if(meta.config.adapter==='autonation-browser')await finalizeAutoNationRun(state,meta);else await atomicJson(meta.snapshot,result.snapshot);await atomicJson(meta.evidence,state);}
     const progress={phase:state.phase||(result.done?'done':state.nextUrl?'list':'reports'),done:!!result.done,pages:state.pages?.length??state.sections?.reduce((n,s)=>n+s.pages.filter(Boolean).length,0),details:state.detailIndex??state.detailCount??state.reportDetails?.length,inventoryReady:!!result.inventory,snapshot:result.done?meta.snapshot:null,inventorySnapshot:result.inventory?meta.inventorySnapshot:null};
-    saved={version:saved.version+1,state,progress};await atomicJson(meta.checkpoint,saved);
+    progress.timing=recordTiming(saved,state,begin,Buffer.byteLength(JSON.stringify(incoming.delta??state)));
+    saved={version:saved.version+1,state,progress};
+    const serialized=await atomicJson(meta.checkpoint,saved);
+    // A receipt is issued only for the actual bytes read back from disk.
+    const written=await readFile(meta.checkpoint,'utf8');
+    if(written!==serialized)throw Error('Checkpoint read-back mismatch');
    }
   }else if(req.method!=='GET')throw Error('Unsupported local method');
-  res.writeHead(200,checkpointHtmlHeaders);res.end(checkpointForm({...saved,config:meta.config},JSON.stringify({version:saved.version,...saved.progress}),'Pocket Desking '+meta.store+' checkpoint',true));
+  const envelope={...saved,config:meta.config};
+  const receipt={sha256:createHash('sha256').update(JSON.stringify(envelope)).digest('hex'),inventoryCheckedAt:saved.state.inventoryCheckedAt};
+  res.writeHead(200,checkpointHtmlHeaders);res.end(checkpointForm(envelope,JSON.stringify({version:saved.version,...saved.progress,receipt}),'Pocket Desking '+meta.store+' checkpoint',true));
  }catch(error){res.writeHead(400,checkpointHtmlHeaders);res.end(checkpointError(error.message));}};
  const server=createServer((req,res)=>{queue=queue.then(()=>handler(req,res),()=>handler(req,res));});
  return {server,url:origin+path};

@@ -20,7 +20,7 @@ test('checked missing reports retain their own date; missing provenance stays un
 
 test('pagination survives missing printed VIN and a URL that lags the visible next page',async()=>{
  const origin='https://www.hutchinsoncadillac.com',url=origin+'/inventory/used-2023-cadillac-xt5-1gyknbr43tz120980/',card={url,text:'Pre-Owned 2023\nCadillac XT5\nSTOCK: TZ120980'},state={phase:'list',sectionIndex:1,nextUrl:origin+'/used-vehicles/',pages:[],details:{},detailQueue:[],detailIndex:0};let reads=0,pressed=false;
- const row={getByRole:()=>({click:async()=>{}}),innerText:async()=>card.text,locator:()=>({first:()=>({getAttribute:async()=>url})})};
+ const row={getByRole:()=>({press:async key=>{assert.equal(key,'Enter');}}),innerText:async()=>card.text,locator:()=>({first:()=>({getAttribute:async()=>url})})};
  const tab={url:async()=>pressed?origin+'/used-vehicles/?_p=2&_dFR[type][0]=Used':origin+'/used-vehicles/',playwright:{waitForURL:async()=>{},domSnapshot:async()=>'',getByText:pattern=>({allTextContents:async()=>['Page 1 of 2'],waitFor:async()=>{if(pressed)assert.ok(pattern.test('Page 2 of 2'));}}),getByRole:role=>role==='heading'?{allTextContents:async()=>['2 Used Vehicles']}:{isEnabled:async()=>true,press:async()=>{pressed=true;}},locator:()=>({evaluateAll:async()=>++reads===1?[url]:[card],nth:()=>row})}};
  await hutchinsonBrowserBatch(tab,state,{origin,sections:[{path:'/new-vehicles/',condition:'new'},{path:'/used-vehicles/',condition:'used'}]},{maxPages:1});
  assert.equal(pressed,true);assert.equal(new URL(state.nextUrl).searchParams.get('_p'),'2');assert.equal(state.pages.length,1);assert.equal(state.pages[0].cards[0].url,url);
@@ -29,7 +29,7 @@ test('pagination survives missing printed VIN and a URL that lags the visible ne
 test('resumed listing page preserves accepted detail text and its original timestamp',async()=>{
  const origin='https://www.kiaofmacon.com',url=origin+'/inventory/new-2026-kia-k4-3kpfu4de7te041698/',detail={text:'VIN: 3KPFU4DE7TE041698\nInterior: Crème • Sport',checkedAt:'2026-10-25T10:00:00Z'},card={url,text:'New 2026 Kia K4\nVIN: 3KPFU4DE7TE041698'},state={phase:'list',sectionIndex:0,nextUrl:origin+'/new-vehicles/',pages:[],details:{[url]:structuredClone(detail)},detailQueue:[],detailIndex:0};
  let reads=0,pricingRestored=0;
- const row={getByRole:(_role,{name})=>({click:async()=>{assert.equal(name,'pricing tab');pricingRestored++;}})};
+ const row={getByRole:(_role,{name})=>({press:async key=>{assert.equal(key,'Enter');assert.equal(name,'pricing tab');pricingRestored++;}})};
  const tab={url:async()=>state.nextUrl,playwright:{domSnapshot:async()=>'',getByText:()=>({waitFor:async()=>{},allTextContents:async()=>['Page 1 of 1']}),getByRole:()=>({allTextContents:async()=>['1 New Vehicle']}),locator:()=>({evaluateAll:async()=>++reads===1?[{url,pricingActive:false}]:[card],nth:()=>row})}};
  await hutchinsonBrowserBatch(tab,state,{origin,sections:[{path:'/new-vehicles/',condition:'new'},{path:'/used-vehicles/',condition:'used'}]});
  assert.equal(pricingRestored,1);assert.deepEqual(state.details[url],detail);assert.equal(state.pages.length,1);
@@ -45,4 +45,17 @@ test('identical repeated listings require a complete stable second pass and publ
  const recovered=finalizeHutchinsonRun(completeRetry,config);assert.equal(recovered.total,3);assert.equal(recovered.sections[0].completeRetry,true);assert.equal(recovered.vehicles.filter(v=>v.vin===newVin).length,1);
  const partialRetry=structuredClone(completeRetry);partialRetry.duplicateRun.pages[0].cards.pop();assert.throws(()=>finalizeHutchinsonRun(partialRetry,config),/Pagination/);
  for(const change of [s=>s.duplicateRun.pages.pop(),s=>s.duplicateRun.pages[0].cards[0].text+='\nHutchinson Price\n$1',s=>s.duplicateRun.inventoryFinalChecks=[],s=>s.duplicateRun.phase='list',s=>s.pages[0].cards[1].text+='\nHutchinson Price\n$1']){const bad=structuredClone(state);change(bad);assert.throws(()=>finalizeHutchinsonRun(bad,config));}
+});
+
+test('a human verification interstitial stops Hutchinson before any inventory or report evidence is accepted', async () => {
+ const heading = 'Verifying you are human. This may take a few seconds.';
+ const {state,config} = await fixture();
+ const url = new URL('/new-vehicles/',config.origin).href;
+ const initial = {phase:'list',sectionIndex:0,nextUrl:url,pages:[]};
+ const tab = {url:async()=>url,playwright:{domSnapshot:async()=>heading}};
+ await assert.rejects(hutchinsonBrowserBatch(tab,initial,{...config,sections:[{path:'/new-vehicles/'}]}),/Dealer access challenge/);
+ assert.deepEqual(initial.pages,[]);
+ const report = state.reports[state.detailQueue[0].vin];
+ report.body = heading + '\n' + report.vin;
+ assert.throws(()=>finalizeHutchinsonRun(state,config),/report identity/);
 });

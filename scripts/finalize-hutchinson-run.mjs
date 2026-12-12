@@ -1,3 +1,4 @@
+import {isHutchinsonAccessChallenge} from './hutchinson-browser-batch.mjs';
 import {readFile,writeFile} from 'node:fs/promises';import {resolve} from 'node:path';import {pathToFileURL} from 'node:url';
 import {buildHutchinsonSnapshot} from '../src/hutchinson-inventory.js';import {verifiedCarfaxUrl} from '../src/carfax.js';
 export function finalizeHutchinsonRun(state,config,now=Date.now()){
@@ -7,7 +8,7 @@ export function finalizeHutchinsonRun(state,config,now=Date.now()){
  if(state.detailIndex!==used.length||state.detailQueue.length!==used.length||Object.keys(state.reports).length!==used.length)throw Error('Incomplete Hutchinson report coverage');
  data.vehicles=data.vehicles.map(row=>{
   if(!state.details[row.dealerListingUrl]&&!state.duplicateRun?.details?.[row.dealerListingUrl])throw Error('Missing listing color detail');if(row.condition!=='used')return row;
-  const item=state.detailQueue.find(v=>v.vin===row.vin),report=state.reports[row.vin];if(item?.url!==row.dealerListingUrl||report?.url!==row.dealerListingUrl||!report.body.toUpperCase().includes(row.vin)||/access denied|verify you are human|security challenge/i.test(report.body)||!Number.isFinite(Date.parse(report.checkedAt))||Date.parse(report.checkedAt)>now)throw Error('Hutchinson report identity mismatch');
+  const item=state.detailQueue.find(v=>v.vin===row.vin),report=state.reports[row.vin];if(item?.url!==row.dealerListingUrl||report?.url!==row.dealerListingUrl||!report.body.toUpperCase().includes(row.vin)||isHutchinsonAccessChallenge(report.body)||!Number.isFinite(Date.parse(report.checkedAt))||Date.parse(report.checkedAt)>now)throw Error('Hutchinson report identity mismatch');
   const links=[...new Set(report.hrefs.map(verifiedCarfaxUrl).filter(Boolean))];if(links.length>1)throw Error('Conflicting Hutchinson Carfax reports');return {...row,carfaxUrl:links[0]||null,carfaxCheckedAt:report.checkedAt};
  });data.carfaxAuditAt=state.finishedAt;return data;
 }

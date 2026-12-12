@@ -1,8 +1,10 @@
+import {dailyStart,savePollingTimings} from './polling-timings.mjs';
+import {validateSevenStarsFeed} from '../src/seven-stars-inventory.js';
 import {validateHutchinsonFeed} from '../src/hutchinson-inventory.js';
 import {readFile,writeFile,rename,mkdir} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {easternSlot,validateCogginSnapshot} from './local-inventory-recovery.mjs';
+import {easternSlot,localSlot,validateCogginSnapshot} from './local-inventory-recovery.mjs';
 import {validateAutoNationFeed,validateAutoNationPromotions} from '../src/autonation-inventory.js';
 import {verifiedCarfaxUrl} from '../src/carfax.js';
 
@@ -41,7 +43,12 @@ export function auditOfficialMaps(registry,maps,{now=Date.now(),slotStartedAt=ea
   try{
    if(errors[file])throw Error(errors[file]);if(!data)throw Error('Live map unavailable');validDate(data.checkedAt,now);
    let metrics;
-   if(key==='greenway')metrics=validateGreenway(data,maps['greenway-carfax.json'],config,now);
+   if(key==='greenway'){
+    const reports=maps['greenway-carfax.json'];
+    metrics=validateGreenway(data,reports,config,now);
+    metrics.carfaxAuditAt=reports.checkedAt;
+    metrics.carfaxCurrent=Date.parse(reports.checkedAt)>=Date.parse(slotStartedAt);
+   }
    else if(config.adapter==='dealer-com-public-html'){
     // Structural verification is separate from freshness. Old valid maps are
     // retained evidence, not invalidated solely because their amounts are old.
@@ -57,12 +64,16 @@ export function auditOfficialMaps(registry,maps,{now=Date.now(),slotStartedAt=ea
     validateHutchinsonFeed(data,config);if(data.carfaxAuditAt)validDate(data.carfaxAuditAt,now);
     for(const row of data.vehicles){if(row.carfaxCheckedAt)validDate(row.carfaxCheckedAt,now);if(row.carfaxUrl!==null&&!verifiedCarfaxUrl(row.carfaxUrl))throw Error('Invalid Hutchinson dealer report');for(const [field,date,retained]of [['advertisedPrice','priceCheckedAt','priceRetained'],['msrp','msrpCheckedAt','msrpRetained']])if(row[field]>0&&row[retained]===true)validDate(row[date],Date.parse(data.checkedAt));}
     metrics={total:data.total,interiorColors:data.vehicles.filter(v=>v.interiorColor.trim()).length,verifiedAmounts:data.vehicles.filter(v=>(v.condition==='new'?v.msrp:v.advertisedPrice)>0).length,retainedAmounts:data.vehicles.filter(v=>v.condition==='new'?v.msrpRetained===true:v.priceRetained===true).length,carfaxReports:data.vehicles.filter(v=>v.carfaxUrl).length,carfaxAuditAt:data.carfaxAuditAt||null,retainedCarfaxReports:data.vehicles.filter(v=>v.carfaxRetained===true).length,carfaxCurrent:!!data.carfaxAuditAt&&Number.isFinite(Date.parse(data.carfaxAuditAt))&&Date.parse(data.carfaxAuditAt)<=now&&Date.parse(data.carfaxAuditAt)>=Date.parse(slotStartedAt)&&data.vehicles.filter(v=>v.condition==='used').every(v=>Number.isFinite(Date.parse(v.carfaxCheckedAt))&&Date.parse(v.carfaxCheckedAt)>=Date.parse(slotStartedAt)&&Date.parse(v.carfaxCheckedAt)<=now)};
-   }else throw Error('Unregistered official map adapter');
+   }else if(config.adapter==='wayne-reaves-browser'){validateSevenStarsFeed(data,config);metrics={total:data.total,verifiedAmounts:data.vehicles.filter(v=>v.advertisedPrice>0).length,retainedAmounts:data.vehicles.filter(v=>v.priceRetained===true).length,interiorColors:data.vehicles.filter(v=>v.interiorColor).length,carfaxReports:data.vehicles.filter(v=>v.carfaxUrl).length,carfaxAuditAt:data.carfaxAuditAt,refreshMode:config.refreshMode};}else throw Error('Unregistered official map adapter');
    const current=Date.parse(data.checkedAt)>=Date.parse(slotStartedAt);
    report.stores[key]={status:current?(metrics.missingInteriorFields?'incomplete-current-fields':'verified-in-current-slot'):'retained-earlier-verification',checkedAt:data.checkedAt,...metrics};
   }catch(e){report.stores[key]={status:'unverified-live-evidence',reason:e.message};}
  }
- report.allCurrent=Object.keys(report.stores).length===Object.keys(registry).length&&Object.values(report.stores).every(s=>s.status==='verified-in-current-slot'&&s.carfaxCurrent!==false);
+ const isCurrent = key => report.stores[key]?.status === 'verified-in-current-slot' && report.stores[key].carfaxCurrent !== false;
+ const allStores = Object.keys(registry);
+ report.scheduledStores = allStores.filter(key => registry[key].refreshMode !== 'on-demand');
+ report.allCurrent = allStores.length > 0 && allStores.every(isCurrent);
+ report.scheduledStoresCurrent = report.scheduledStores.length > 0 && report.scheduledStores.every(isCurrent);
  // Map freshness alone cannot establish which trigger ran or whether anyone
  // intervened. Scheduled execution must be proved from independent run evidence.
  return report;
@@ -74,10 +85,12 @@ async function main(){
  const files=[...Object.values(registry).map(c=>c.priceFile||'autonation-jacksonville.json'),'greenway-carfax.json'];
  const maps={},errors={};
  await Promise.all(files.map(async file=>{try{const response=await fetch('https://prosponky.github.io/inventory/'+file+'?audit='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!response.ok)throw Error('Live map HTTP '+response.status);maps[file]=await response.json();}catch(e){errors[file]=e.message;}}));
- const report=auditOfficialMaps(registry,maps,{errors});
+ const report=auditOfficialMaps(registry,maps,{errors,slotStartedAt:process.argv.includes('--daily')?dailyStart():localSlot()});
  const dir=resolve(root,'tmp/unattended-audit');await mkdir(dir,{recursive:true});
  const save=async path=>{await writeFile(path+'.tmp',JSON.stringify(report,null,2));await rename(path+'.tmp',path);};
+ try{report.pollingTimings=await savePollingTimings(resolve(root,'tmp'));}
+ catch(error){report.timingWarning=error.message;}
  await save(resolve(dir,report.checkedAt.replaceAll(':','-')+'.json'));await save(resolve(dir,'latest-report.json'));
- console.log(JSON.stringify(report));if(!report.allCurrent)process.exitCode=2;
+ console.log(JSON.stringify(report));if(!report.scheduledStoresCurrent)process.exitCode=2;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)await main();

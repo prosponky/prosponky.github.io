@@ -13,9 +13,22 @@ export function cogginVehicleFields(row){
  return {condition,year,make,model,color:[exterior?.normalizedValue,exterior?.value,row.exteriorColor].map(text).find(Boolean)||'',mileage:/^\d+$/.test(rawMileage)?Number(rawMileage):null};
 }
 export function cogginOfferPage(html,account,now=Date.now()){
- const match=[...html.matchAll(/DDC\.WS\.state\['ws-inv-data'\]\['[^']+'\] = (\{[^\n]+\});/g)].find(m=>{try{return JSON.parse(m[1]).moreRequestData?.siteId===account;}catch{return false;}});
- if(!match)throw Error('Official inventory data missing; retain previous offers.');
- const wis=JSON.parse(match[1]).WIS;if(!Array.isArray(wis?.inventory)||!Number.isInteger(wis.pageInfo?.totalCount)||!wis.pageInfo?.pageSize)throw Error('Invalid official inventory page.');
+ // Parse each public data block once. Never combine two matching blocks.
+ let wis;
+ for(const match of html.matchAll(/DDC\.WS\.state\['ws-inv-data'\]\['[^']+'\] = (\{[^\n]+\});/g)){
+  let block;
+  try{block=JSON.parse(match[1]);}catch{continue;}
+  if(block.moreRequestData?.siteId!==account)continue;
+  if(wis)throw Error('Ambiguous official inventory page; previous offers retained.');
+  wis=block.WIS;
+  if(!Array.isArray(wis?.inventory))throw Error('Invalid official inventory page. Missing inventory rows.');
+ }
+ if(!wis)throw Error('Official inventory data missing; retain previous offers.');
+ const {totalCount,pageSize,pageStart}=wis.pageInfo||{};
+ if(!Number.isSafeInteger(totalCount)||totalCount<1||!Number.isSafeInteger(pageSize)||pageSize<1||!Number.isSafeInteger(pageStart)||pageStart<0||pageStart>=totalCount)
+  throw Error('Invalid official inventory page. Incomplete pagination.');
+ if(wis.inventory.length!==Math.min(pageSize,totalCount-pageStart))
+  throw Error('Incomplete official inventory page; previous offers retained.');
  const records=wis.inventory.map(row=>{if(row.accountId!==account||!row.stockNumber||!/^[A-HJ-NPR-Z0-9]{17}$/.test(row.vin))throw Error('Official inventory belongs to another store.');
  const offers=row.type==='new'?(row.incentiveIds||[]).map(id=>wis.incentives?.['['+id+']']).filter(o=>o?.manufacturerOffer===true&&(o.conditional===false||/military|college graduate/i.test(o.title))&&o.make===row.make&&o.condition==='NEW'&&o.specific?._type==='CASH'&&/customer cash|military|college graduate/i.test(o.title)&&Number.isFinite(o.specific.cashOption)&&o.specific.cashOption>0&&Date.parse(o.effectiveDate)<=now&&Date.parse(o.expirationDate)+86400000>now).map(o=>({id:o.uniqueId,title:o.title,category:/military/i.test(o.title)?'military':/college graduate/i.test(o.title)?'graduate':'general',conditional:o.conditional===true,amount:o.specific.cashOption,effectiveDate:o.effectiveDate,expirationDate:o.expirationDate,terms:o.disclaimer||''})):[];
  const retail=row.type!=='new'?(row.pricing?.dprice||[]).find(p=>p.typeClass==='retailValue'&&/^retail price$/i.test(String(p.label).trim())):null;
