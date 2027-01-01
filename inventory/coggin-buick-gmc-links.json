@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-31T17:00:04.170Z",
+  "checkedAt": "2027-01-01T12:00:03.330Z",
   "source": "https://www.cogginbuickgmc.com",
   "account": "cogginbuickgmcoforangepjacksonville",
   "complete": true,
-  "total": 202,
+  "total": 193,
   "inventoryVins": [
     "5GAERCKS9VJ110754",
     "5GAERCKS3VJ155916",
@@ -24,7 +24,6 @@
     "KL4AMBSL0TB203274",
     "KL4AMCSL8TB170188",
     "KL4AMCSLXTB205314",
-    "KL4AMCSL1TB214953",
     "KL4AMCSL1TB128302",
     "KL4AMBSL1RB163344",
     "KL4AMESL3TB130676",
@@ -52,7 +51,6 @@
     "KL47LCEP8TB328427",
     "KL47LAEP3TB304640",
     "KL47LAEP9TB120190",
-    "KL47LAEP9TB318204",
     "KL47LAEPXTB318406",
     "KL47LAEP3TB318392",
     "KL47LAEP2TB318237",
@@ -95,7 +93,6 @@
     "1GTUUCE89TZ545734",
     "1GTPHCE85TZ545618",
     "1GTUUCE82TZ545610",
-    "1GTUUCE83TZ545700",
     "1GTPHCE89TZ548621",
     "1GTPHCE8XTZ548322",
     "3GTUUCED4TG525775",
@@ -109,12 +106,10 @@
     "1GTUUCE88TZ511767",
     "1GTUUCE81TZ511996",
     "3GTUUCED9TG522385",
-    "1GTPUJEK0TZ415029",
     "1GTUUCED7RZ156564",
     "1GTRUAEK2TZ325812",
     "1GTRUAED6TZ278821",
     "3GTPHAED2TG495245",
-    "1GTPHAED5TZ462921",
     "3GTUUAED6TG512904",
     "3GTUUAED4TG512481",
     "1GTPHAED6TZ462975",
@@ -130,7 +125,6 @@
     "3GTUUDEL9PG281060",
     "3GTUUDE82PG285981",
     "1GT4UPEY7TF316221",
-    "1GT49PEY2RF312734",
     "1GT4URE78TF445944",
     "1GT4UREY2TF390013",
     "1GT4UREY7TF432823",
@@ -170,17 +164,14 @@
     "1GKS2JK80TR448691",
     "1GKS2GKD2TR211457",
     "1GKS1GKD0PR349281",
-    "3GTUUPE87VG138716",
-    "3GTUULEN9VG125478",
-    "3GTUULEN4VG125470",
     "1GT4UPER5VF122573",
     "1GYFZDR43PF110295",
     "1GYKPHRS2PZ111186",
     "1G1FZ6S06P4185800",
     "1GCPABEK7PZ204527",
-    "1GCUDJED3RZ386610",
     "3GCPYFED7MG289501",
     "3GCUYGED3LG208114",
+    "1GNSCCE07BR401254",
     "1GNSKPKD3RR100895",
     "2C3CDZFJ3PH596723",
     "1FMSK7DH4MGA49030",
@@ -226,7 +217,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-bd87c87dac18131151cd1f59bdca6a0c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ15591",
@@ -245,7 +236,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-ce432a71ac185fa6e5f523fcc044d48b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTJ39525",
@@ -264,7 +255,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-4784b68aac183200ff501480fc12629f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTJ39537",
@@ -283,7 +274,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-4784b7f5ac1843223622966abd666ac7.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTJ39645",
@@ -302,7 +293,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-4cae49a1ac183b168f093f16d2259074.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTJ39807",
@@ -321,7 +312,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-5b798bfcac182381677b0ba96240db66.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ13359",
@@ -340,7 +331,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-7682f195ac1838ffae3a022aedea83e2.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ12193",
@@ -359,7 +350,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-9a8a2547ac1817c99dfd0f5c34d37c3b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ11989",
@@ -378,7 +369,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-9a8a2a0bac183203311d4ef292fdade3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBLVJ1120",
@@ -397,7 +388,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-cd31846dac183327c49f3a7e2feff256.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ12182",
@@ -416,7 +407,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-d88e9488ac1804e508f25d87919f886e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260145",
@@ -435,7 +426,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-f29b1a4eac181ed93e12257564d3fbdb.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ13596",
@@ -454,7 +445,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-579e135dac184cfc4acd3d287baa9d03.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ13293",
@@ -473,7 +464,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-67459241ac184d75e32c2e1048c974c6.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ13220",
@@ -492,7 +483,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2027-Buick-Enclave-9a8a23f4ac183203311d4ef23276ae08.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260127",
@@ -511,7 +502,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Enclave-a6e95cd3ac185540a18f3316e2c9e42b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTB20327",
@@ -530,7 +521,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-0760e581ac1837f47d123b9027e0143f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260488",
@@ -549,7 +540,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-10972cabac1826fc4220aec5470b6057.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTB20531",
@@ -568,26 +559,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-3b1236b1ac183ba3afde46e97ada4a9b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "CGBTB21495",
-      "vin": "KL4AMCSL1TB214953",
-      "condition": "new",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Encore GX",
-      "trim": "Preferred",
-      "color": "Gray",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 33564,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-4a159aecac18460841a5502548991539.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260305",
@@ -606,7 +578,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-f037af63ac1852b06426f33fc351906d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RB163344T",
@@ -625,7 +597,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Buick/2024-Buick-Encore-GX-c1ce1f8aac180a6739c1121a3b225dd1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260303",
@@ -644,7 +616,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-04ce093dac1852b06426f33f6d23b043.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260304",
@@ -663,7 +635,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-1966d2fdac18160793fbd890f052092b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260182",
@@ -682,7 +654,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-5ef716f7ac185c80b37a623fd9925f6e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB328521D",
@@ -701,7 +673,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-68f4b4a9ac1857f472ee0864570a0107.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260415",
@@ -720,7 +692,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-e208e2a0ac182b044d8bf2ddfce4cf8f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260239",
@@ -739,7 +711,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-29184330ac182ac7cb1327f02cebf0b0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD04041",
@@ -758,7 +730,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-5277c01cac182f002812faebd960b8c4.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TD012204T",
@@ -777,7 +749,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Buick/2026-Buick-Envision-6f9e7f67ac180f60b9fb6bcd5943fa30.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10894",
@@ -796,7 +768,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-959a4955ac185fef39d0f00fc560767e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10868",
@@ -815,7 +787,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-959a4a86ac183203311d4ef24a06fdec.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10846",
@@ -834,7 +806,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-959a4babac185fef39d0f00f1d51f1a9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10884",
@@ -853,7 +825,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a27b5ac183f8e6f12a6e3afae3f80.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10873",
@@ -872,7 +844,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a2d77ac18004e1d0db14ee87d1533.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10842",
@@ -891,7 +863,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a2ed3ac18004e1d0db14e21278fb1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10876",
@@ -910,7 +882,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a329aac183f8e6f12a6e3e461fc58.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "SD018505T",
@@ -929,7 +901,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Buick/2025-Buick-Envision-79ec760cac1848b03573ff5772fef536.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260479",
@@ -948,7 +920,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-10972b52ac1841976aff950520808026.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260480",
@@ -967,7 +939,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-1554aa3bac181d0a4090da904adeeeb7.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260232",
@@ -986,7 +958,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-2c50da15ac180f634167ef8acaec7b3f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10558",
@@ -1005,7 +977,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a2906ac1851979897d8869283d403.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10859",
@@ -1024,7 +996,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a2c40ac1811a5b94575c61d252e95.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTD10860",
@@ -1043,7 +1015,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envision-9a8a3187ac183f8e6f12a6e3fc9464f5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB328427",
@@ -1062,7 +1034,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ed5e49ceac184f02216b4e47bf0f0d3e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTB30464",
@@ -1081,7 +1053,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-959a4ce2ac183203311d4ef27b22ebf0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB120190P",
@@ -1100,26 +1072,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Buick/2026-Buick-Envista-a87967bbac180a6739c1121af804af52.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "TB318204",
-      "vin": "KL47LAEP9TB318204",
-      "condition": "new",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Envista",
-      "trim": "Preferred",
-      "color": "Black",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 29175,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2b7aac18146d3def4bf3b54f0f3f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB318406",
@@ -1138,7 +1091,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2d18ac1819395c9b6f736549ffc2.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB318392",
@@ -1157,7 +1110,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2e50ac183b1cb562739b9a2126a3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB318237",
@@ -1176,7 +1129,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e34cfac1800e06ea8fa61dce18fa8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB321551",
@@ -1195,7 +1148,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2f8bac182aa7afa19cb40e88184c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB316887",
@@ -1214,7 +1167,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e3268ac185c3a4b66caaa1ae868f3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBLTB2256",
@@ -1233,7 +1186,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-b7f391f9ac18401abea45d0a63f7c474.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTB22649",
@@ -1252,7 +1205,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-bcce731fac181b0c5f24b7f1237968c6.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB351447",
@@ -1271,7 +1224,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-6f9eb582ac181a84e557d2f7efede0f6.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB349530",
@@ -1290,7 +1243,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-8434b352ac18137292bfd8fb59d180de.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB354839",
@@ -1309,7 +1262,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-8434b4ccac184c5bfb718b9e36ee9610.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TB347326",
@@ -1328,7 +1281,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-8d02e8a7ac182801074d8587b259a795.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VJ183927D",
@@ -1347,7 +1300,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-17d661a1ac182e99cb23db7b987db0ca.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ13855",
@@ -1366,7 +1319,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-670f4b22ac1806566e6ba949693b393b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ14117",
@@ -1385,7 +1338,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-6745937cac1849bfafd15ef5a0a5fbcf.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ14171",
@@ -1404,7 +1357,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-6c321ba7ac1838ffae3a022a628106d3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ12052",
@@ -1423,7 +1376,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-9a551fc0ac1817c99dfd0f5cde801709.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ12631",
@@ -1442,7 +1395,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-9a8a2b26ac184088ef41bc97e55ff5c3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ15695",
@@ -1461,7 +1414,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-ce4326b8ac182e060860d9a896b2111b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBVJ15626",
@@ -1480,7 +1433,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Acadia-ce4327e6ac180e99e8df50976413164e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260026",
@@ -1499,7 +1452,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Acadia-6fb9e390ac1812f8737f819ebfd8311a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TJ326699P",
@@ -1518,7 +1471,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2026-GMC-Acadia-a879655cac181757888731c74494b567.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBT129095",
@@ -1537,7 +1490,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Canyon-89d05dd8ac183586ac64e56ab4b194d1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBT132276",
@@ -1556,7 +1509,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Canyon-ac8d3ea6ac185bc6fc1af9b5cca93440.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBT129552",
@@ -1575,7 +1528,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Canyon-ae15b7e0ac183b7cfe9e7d6951aae44b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "T1331318",
@@ -1594,7 +1547,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Canyon-ddb4e9e6ac18317c333ce9bd650c2e5f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBT133290",
@@ -1613,7 +1566,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Canyon-e6b7f4bcac1811ad1dcb562310131a8e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "S1230599T",
@@ -1632,7 +1585,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2025-GMC-Canyon-7f0cfce7ac1824185b86c0fd01117122.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RU104478S",
@@ -1651,7 +1604,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/electric-used/GMC/2024-GMC-HUMMER-EV-9fe4ce1dac181757888731c721c5a2a9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VG105164",
@@ -1670,7 +1623,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-ac1e36cfac182aa7afa19cb448f4b094.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VG107548",
@@ -1689,7 +1642,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-e9b7776fac183cda1b0d463330620308.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VG104461",
@@ -1708,7 +1661,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-e9b7791aac1847c97acf18a4704b9433.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ214455T",
@@ -1727,7 +1680,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2026-GMC-Sierra-1500-a46434beac183b79e2f63c22d3d7573c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MG410526TA",
@@ -1746,7 +1699,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2021-GMC-Sierra-1500-b85c8db7ac18582232194adcca339f30.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "LG155585T",
@@ -1765,7 +1718,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2020-GMC-Sierra-1500-d5589b04ac18061cf5be9d53e1c9515d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ544639",
@@ -1784,7 +1737,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-639b6d30ac181f6a0691195d7f57d2fb.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ544915",
@@ -1803,7 +1756,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-639b6e83ac1855aabac68b1e42a6157b.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ46628",
@@ -1822,10 +1775,10 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-e64c1f27ac180771dd7429cb20b76943.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
-      "stockNumber": "VG108945T",
+      "stockNumber": "VG108945D",
       "vin": "3GTUUKE80VG108945",
       "condition": "new",
       "year": 2027,
@@ -1841,7 +1794,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-caca8857ac183b79e2f63c223016e19e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ53225",
@@ -1860,7 +1813,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-2dbc0991ac185f3ac5185ec4e15b34b0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ545734",
@@ -1879,7 +1832,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be787aac1808fa9e51b264c65164a5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ545618",
@@ -1898,7 +1851,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be7b53ac18224eefc6e7de7f5a6553.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ545610",
@@ -1917,26 +1870,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be7d12ac181183f6af7e15300978b1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "TZ545700",
-      "vin": "1GTUUCE83TZ545700",
-      "condition": "new",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Elevation",
-      "color": "Black",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 69190,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-6de3724eac1822f5a3c0cac9d81ffe65.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ548621",
@@ -1955,7 +1889,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-76e7ad1aac180c02c60003945226eb3c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ548322",
@@ -1974,7 +1908,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-76e7aea5ac185949e7beb42fbfc56781.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TG525775",
@@ -1993,7 +1927,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ac1e2a10ac183b1cb562739b4358e8a9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ50903",
@@ -2012,7 +1946,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-b44bceafac182917f2b474949c09bbfe.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ50901",
@@ -2031,7 +1965,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-b44bd059ac1804415d9b37e046a3dbd4.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ50904",
@@ -2050,7 +1984,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-b44bd1c4ac184da0e298c9194fa7106e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ50935",
@@ -2069,7 +2003,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-b44bd31eac1804415d9b37e0a8d373c8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ50908",
@@ -2088,7 +2022,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-b44bd479ac185e19df2a9b92b66bb8bc.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTG47060",
@@ -2107,7 +2041,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-bd87ce4aac1829477e81ca702716b742.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ51182",
@@ -2126,7 +2060,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-c8e0d202ac1812bef6ec80183acd629f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ51176",
@@ -2145,7 +2079,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ce432948ac184b985b31168a58c726f1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ51199",
@@ -2164,7 +2098,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ce432bdbac183e1692c7be59e938bc67.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTG52238",
@@ -2183,26 +2117,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d332593cac18109a99ec78168700ea7d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "CGBLTZ4150",
-      "vin": "1GTPUJEK0TZ415029",
-      "condition": "new",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Elevation",
-      "color": "Black",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 56890,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d7bec3b2ac181d6fce3c741c44834d5a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RZ156564T",
@@ -2221,7 +2136,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2024-GMC-Sierra-1500-cfc38805ac1852839bb3a6f88cbfeb5d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260404",
@@ -2240,7 +2155,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-0b3caa03ac1826fc4220aec56ac411b0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260302",
@@ -2259,7 +2174,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-23b26a4bac183a923e39147d933b0332.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBLTG4952",
@@ -2278,26 +2193,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-579e1647ac1827bdf324c55b710d6e42.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "CGBTZ46292",
-      "vin": "1GTPHAED5TZ462921",
-      "condition": "new",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Pro",
-      "color": "Gray",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 50810,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d293e1feac180e5df6672cb14f1d15f0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTG51290",
@@ -2316,7 +2212,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d3325a8cac1822ed3b294cb0b9ea9e85.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTG51248",
@@ -2335,7 +2231,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d3325fffac1811ad7a6dbabb0e10bca7.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTZ46297",
@@ -2354,7 +2250,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-e64c1b2fac18388e567ff3a81c3bd333.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTNG6366",
@@ -2373,7 +2269,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2022-GMC-Sierra-1500-4f014570ac183112485ab9166fd8b82e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MG337549TA",
@@ -2392,7 +2288,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2021-GMC-Sierra-1500-98973283ac18582232194adc5819e94f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260249",
@@ -2411,7 +2307,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-4b361865ac181209c8a7ba7db29037d1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260251",
@@ -2430,7 +2326,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-603cfae9ac180e807c0f62b5a45dc3d8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TG524768",
@@ -2449,7 +2345,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-87a4070cac184be69d9d7c1dfabc55dc.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TG522122",
@@ -2468,7 +2364,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-87a40a4bac18228cebdf9d46ff47752f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TG524772",
@@ -2487,7 +2383,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-87a40cd9ac184be69d9d7c1d1cf499fe.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TZ201416P",
@@ -2506,7 +2402,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2026-GMC-Sierra-1500-cc52dcb6ac184f9a5ccb3f1a295b8e58.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "SG246141P",
@@ -2525,7 +2421,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2025-GMC-Sierra-1500-a8796918ac183b79e2f63c22a5c8b3c0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTPG2810",
@@ -2544,7 +2440,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Sierra-1500-a50cf377ac1811a5b94575c68042f1ea.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PG285981P",
@@ -2563,7 +2459,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Sierra-1500-d5589c35ac1815e9b63cb1e950fb6dcc.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF316221T",
@@ -2582,26 +2478,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2026-GMC-Sierra-2500-HD-cc1b41b3ac18582232194adcc283f14d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "CGBTRF3127",
-      "vin": "1GT49PEY2RF312734",
-      "condition": "used",
-      "year": 2024,
-      "make": "GMC",
-      "model": "Sierra 2500 HD",
-      "trim": "AT4",
-      "color": "Black",
-      "interiorColor": "Beige",
-      "mileage": null,
-      "msrp": null,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2024-GMC-Sierra-2500-HD-33c6fdc9ac18461287a8ff47eeb8b373.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF445944",
@@ -2620,7 +2497,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-44e9df74ac18119335225975d6f82f04.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39001",
@@ -2639,7 +2516,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-674594dcac180e99ae1717464b6a5901.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF432823",
@@ -2658,7 +2535,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-6de36e7fac181f6a0691195da4f24153.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "SF314976T",
@@ -2677,7 +2554,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2025-GMC-Sierra-2500-HD-cc1b43ffac18228a522319e7226566e0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RF419474T",
@@ -2696,7 +2573,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2024-GMC-Sierra-2500-HD-cc1b4513ac184f9a5ccb3f1aa1bf0bd9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39264",
@@ -2715,7 +2592,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-9a551d6bac183ecbd73d4eae86b37d26.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39263",
@@ -2734,7 +2611,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-9a552121ac1817c99dfd0f5c1beeb22f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39261",
@@ -2753,7 +2630,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-ac8d3962ac182087090c39b2a7e1bc3e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF41059",
@@ -2772,7 +2649,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-fc9c7188ac185314b2d6ad08ee02bec9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF42079",
@@ -2791,7 +2668,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-2e979583ac184894f7eeb618fe8affbf.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF442761",
@@ -2810,7 +2687,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-a6f891f4ac1817dfac417dcdf1b79933.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF436221",
@@ -2829,7 +2706,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-974db418ac1817dfac417dcd3c1a05fe.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF450778",
@@ -2848,7 +2725,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-d4e7c8ccac1852839bb3a6f8b0c61b8d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TF450566",
@@ -2867,7 +2744,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-df3407a2ac1852839bb3a6f8a891d5b5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39170",
@@ -2886,7 +2763,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-94527937ac184088ef41bc97902ac6e4.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260167",
@@ -2905,7 +2782,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-2c531e55ac18032b3794f63b96f42073.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF38025",
@@ -2924,7 +2801,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-29421504ac183e12886ddde5b0a98afb.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39265",
@@ -2943,7 +2820,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-9a8a3424ac18004e1d0db14ec01387a8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39405",
@@ -2962,7 +2839,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-ac8d3b07ac1811a5b94575c661ce60c7.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTF39394",
@@ -2981,7 +2858,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-3500-HD-ac8d3c6aac185fef39d0f00ffbad602e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VL225229",
@@ -3000,7 +2877,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Terrain-87a40204ac18153549e2c1b4218fa8b9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VL271172",
@@ -3019,7 +2896,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Terrain-cff83313ac18540aa274e9664fbc05b5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "TL427970P",
@@ -3038,7 +2915,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2026-GMC-Terrain-a879641fac181757888731c7b0b08769.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VR169326",
@@ -3057,7 +2934,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Yukon-bb5b61d3ac180692d85d3f9611fd63fb.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR47423",
@@ -3076,7 +2953,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-6221464cac184f13ed91f8cbf101c56e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR44843",
@@ -3095,7 +2972,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-e64c1c5fac185c8404187ace311ca042.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "VR130425D",
@@ -3114,7 +2991,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Yukon-4b582619ac183410e003442abb7877d3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTNR3555",
@@ -3133,7 +3010,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2022-GMC-Yukon-594c34edac1837dc0d71129bcff93b2f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MR478029T",
@@ -3152,7 +3029,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/GMC/2021-GMC-Yukon-cc52e16bac1805cabd78b9e7ae1e3464.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR33997",
@@ -3171,7 +3048,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-36c5ef09ac1818f0744cd050afc1a82f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBL260451",
@@ -3190,7 +3067,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-3e4f3db5ac1846fcc5349b587bcc8de2.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBLTR4735",
@@ -3209,7 +3086,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-622147c9ac181e63234f4fee025abc4a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR47415",
@@ -3228,7 +3105,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-670f48acac184d75e32c2e105476fcf5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR47428",
@@ -3247,7 +3124,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-670f4a01ac1813b262e6ac108bb6a76c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR47483",
@@ -3266,7 +3143,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-670f4c4eac183b721f3e0223e56540b8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260395",
@@ -3285,7 +3162,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-b94482b2ac183a61373cfa70cb67ef3d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTR44869",
@@ -3304,7 +3181,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-e64c1844ac1849ee428c30afe5e33641.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGB260230",
@@ -3323,7 +3200,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-12c8eeabac185a88a5c1d854c0399bb3.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBTPR3492",
@@ -3342,64 +3219,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Yukon-XL-9609ca71ac1817c99dfd0f5cacf939d4.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "",
-      "vin": "3GTUUPE87VG138716",
-      "condition": "new",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "AT4",
-      "color": "Silver",
-      "interiorColor": "Beige",
-      "mileage": null,
-      "msrp": 73990,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2c72dac181757888731c7ea55741c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "",
-      "vin": "3GTUULEN9VG125478",
-      "condition": "new",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Denali",
-      "color": "Black",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 83085,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2c900ac182801074d858769630d58.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "",
-      "vin": "3GTUULEN4VG125470",
-      "condition": "new",
-      "year": 2027,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "trim": "Denali",
-      "color": "White",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": 83685,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2cadfac183b79e2f63c2271857e1e.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "",
@@ -3418,7 +3238,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-2500-HD-cc4fb190ac184f9a5ccb3f1a69b74c0d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PF110295T",
@@ -3437,7 +3257,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/CADILLAC/2023-CADILLAC-XT4-cfc3851bac183240509040ad74e16ad1.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PZ111186T",
@@ -3456,7 +3276,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/CADILLAC/2023-CADILLAC-XT6-9c74c4deac1805cabd78b9e7c66370da.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "P4185800T",
@@ -3475,7 +3295,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/electric-used/Chevrolet/2023-Chevrolet-Bolt-EUV-c5a73932ac18439c9c497096fd13367d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PZ204527T",
@@ -3494,26 +3314,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2023-Chevrolet-Silverado-1500-9c74c5eaac184f9a5ccb3f1a712c86a0.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
-    },
-    {
-      "stockNumber": "RZ386610T",
-      "vin": "1GCUDJED3RZ386610",
-      "condition": "used",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "trim": "High Country",
-      "color": "White",
-      "interiorColor": "Black",
-      "mileage": null,
-      "msrp": null,
-      "advertisedPrice": null,
-      "dealerDiscount": null,
-      "discountKind": "",
-      "sourceName": "Official dealer public inventory",
-      "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2024-Chevrolet-Silverado-1500-f8f57dc8ac184e9cc585269c9884ebb4.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MG289501T",
@@ -3532,7 +3333,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2021-Chevrolet-Silverado-1500-bb5bcf6cac183e3cc302ee48c1818f2a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "LG208114T",
@@ -3551,7 +3352,26 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2020-Chevrolet-Silverado-1500-0b31ec17ac18103ccf0cb542518ee1a8.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
+    },
+    {
+      "stockNumber": "BR401254T",
+      "vin": "1GNSCCE07BR401254",
+      "condition": "used",
+      "year": 2011,
+      "make": "Chevrolet",
+      "model": "Tahoe",
+      "trim": "LTZ",
+      "color": "White",
+      "interiorColor": "Gray",
+      "mileage": null,
+      "msrp": null,
+      "advertisedPrice": null,
+      "dealerDiscount": null,
+      "discountKind": "",
+      "sourceName": "Official dealer public inventory",
+      "sourceUrl": "https://www.cogginbuickgmc.com/used/Chevrolet/2011-Chevrolet-Tahoe-c6f2e6caac181ba02dc05d2c24d35e8f.htm",
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RR100895P",
@@ -3570,7 +3390,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Chevrolet/2024-Chevrolet-Tahoe-cc1b3fdbac180a6739c1121ae4ff0764.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PH596723T",
@@ -3589,7 +3409,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Dodge/2023-Dodge-Challenger-e013ea5cac1815e9b63cb1e96807d671.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MGA49030T",
@@ -3599,7 +3419,7 @@
       "make": "Ford",
       "model": "Explorer",
       "trim": "XLT",
-      "color": "Black",
+      "color": "Red",
       "interiorColor": "Black",
       "mileage": null,
       "msrp": null,
@@ -3608,7 +3428,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Ford/2021-Ford-Explorer-cc52de3aac18453d374d04056ce21749.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "FGB23400T",
@@ -3619,7 +3439,7 @@
       "model": "Explorer",
       "trim": "XLT",
       "color": "Red",
-      "interiorColor": "Red",
+      "interiorColor": "Gray",
       "mileage": null,
       "msrp": null,
       "advertisedPrice": null,
@@ -3627,7 +3447,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Ford/2015-Ford-Explorer-cc52dfecac184eb720e623dcbee8f77c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "SKE13219P",
@@ -3638,7 +3458,7 @@
       "model": "F-150",
       "trim": "XLT",
       "color": "White",
-      "interiorColor": "Black",
+      "interiorColor": "Gray",
       "mileage": null,
       "msrp": null,
       "advertisedPrice": null,
@@ -3646,7 +3466,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Ford/2025-Ford-F-150-a879668aac18453d374d04053f726dae.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "PEC97271T",
@@ -3665,7 +3485,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Ford/2023-Ford-F-250-410ec3a6ac1818ab06a348dbb671896d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "S5408126T",
@@ -3684,7 +3504,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Ford/2025-Ford-Mustang-5baa6fb5ac184091b6f0a3d062b853de.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "ME017529T",
@@ -3703,7 +3523,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Honda/2021-Honda-CR-V-b10e869cac180fa142b71208c8ce593f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "HG503065T",
@@ -3722,7 +3542,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Hyundai/2017-Hyundai-Santa-Fe-Sport-6f9e7e1dac184c6d00a0750891d734a5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "FC861984T",
@@ -3741,7 +3561,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Jeep/2015-Jeep-Grand-Cherokee-c8726bfbac180fc1bd50963379db0675.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "P8771560T",
@@ -3760,7 +3580,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Jeep/2023-Jeep-Grand-Cherokee-4bc9e040ac185ef00c19f31bcac51f22.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RW232957T",
@@ -3771,7 +3591,7 @@
       "model": "Wrangler 4xe",
       "trim": "High Altitude",
       "color": "Green",
-      "interiorColor": "Black",
+      "interiorColor": "Green",
       "mileage": null,
       "msrp": null,
       "advertisedPrice": null,
@@ -3779,7 +3599,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/electric-wholesale-used/Jeep/2024-Jeep-Wrangler-4xe-04bf4062ac1800af6b1f365c69bf57b9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "HL528234TA",
@@ -3798,7 +3618,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Jeep/2017-Jeep-Wrangler-JK-Unlimited-350a43faac183e02992f4da63a07a25a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "RG447510T",
@@ -3817,7 +3637,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Kia/2024-Kia-Telluride-da46e1aeac18061cf5be9d53f4d13010.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CHJTK21520",
@@ -3836,7 +3656,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/LEXUS/2019-LEXUS-NX-300-37307a19ac184e8ee10f99eb582af831.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CTHTP02551",
@@ -3855,7 +3675,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Mazda/2023-Mazda-CX-5-4254f8b9ac183e02992f4da6d4a0edd9.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "R1115761T",
@@ -3874,7 +3694,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Mazda/2024-Mazda-CX-90-77fd6167ac1848eb3b80d88af5a5a330.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CMBSLX3444",
@@ -3893,7 +3713,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Mercedes-Benz/2020-Mercedes-Benz-AMG-G-63-cc1b3e39ac184eb720e623dcad87a02f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "M9662392T",
@@ -3912,7 +3732,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Nissan/2021-Nissan-Armada-55de29f0ac18037e9f76b2d2a582c4e5.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "P9406023T",
@@ -3931,7 +3751,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Nissan/2023-Nissan-Armada-9e2a4dccac1802f7ef272f277a02a232.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CNAPSC2052",
@@ -3950,7 +3770,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Nissan/2025-Nissan-Pathfinder-f8f5798dac18263964378ffeabf6423a.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "CGBPSL8332",
@@ -3969,7 +3789,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Nissan/2025-Nissan-Versa-c91d4808ac185bc6fc1af9b5019dc92c.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "NN143072T",
@@ -3988,7 +3808,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Ram/2022-Ram-1500-7f0cfe82ac182cc477c25d1b7dc2a155.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "LU925325T",
@@ -4007,7 +3827,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Toyota/2020-Toyota-Camry-55de2b68ac181cb2ac90ede1df7dfb0f.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "MC545963T",
@@ -4026,7 +3846,7 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/used/Volkswagen/2021-Volkswagen-Atlas-b85c8be8ac180fc1bd5096332312b811.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     },
     {
       "stockNumber": "R1189338T",
@@ -4045,12 +3865,12 @@
       "discountKind": "",
       "sourceName": "Official dealer public inventory",
       "sourceUrl": "https://www.cogginbuickgmc.com/carbravo/Volvo/2024-Volvo-XC90-cad03c72ac1832b5b898a9dd70ec4a6d.htm",
-      "checkedAt": "2026-12-31T17:00:04.170Z"
+      "checkedAt": "2027-01-01T12:00:03.330Z"
     }
   ],
   "dailyChanges": {
-    "date": "2026-12-31",
-    "baselineDate": "2026-12-30",
+    "date": "2027-01-01",
+    "baselineDate": "2026-12-31",
     "baselineVins": [
       "5GAERCKS9VJ110754",
       "5GAERCKS3VJ155916",
@@ -4103,10 +3923,8 @@
       "KL47LAEPXTB318406",
       "KL47LAEP3TB318392",
       "KL47LAEP2TB318237",
-      "KL47LAE24RB114312",
       "KL47LBEP4TB321551",
       "KL47LBEP1TB316887",
-      "KL47LBEPXTB321764",
       "KL47LBEP4TB225631",
       "KL47LBEP1TB226493",
       "KL4AMDSL5TB351447",
@@ -4129,7 +3947,6 @@
       "1GTP1BEK7T1331318",
       "1GTP1BEK6T1332900",
       "1GTP1BEK9S1230599",
-      "1GTP6BEK6R1122856",
       "1GKB0RDC7RU104478",
       "3GTUUPEM9VG105164",
       "3GTUUPE80VG107548",
@@ -4140,7 +3957,7 @@
       "1GTPHGE89TZ544639",
       "1GTPHGE87TZ544915",
       "1GTUUGE86TZ466285",
-      "3GTU2PEC9JG133215",
+      "3GTUUKE80VG108945",
       "1GTUUCED9TZ532253",
       "1GTUUCE89TZ545734",
       "1GTPHCE85TZ545618",
@@ -4175,13 +3992,17 @@
       "3GTUUDE81TG524768",
       "3GTPHDE87TG522122",
       "3GTUUDE83TG524772",
+      "1GTUUDED3TZ201416",
       "3GTUUDED8SG246141",
       "3GTUUDEL9PG281060",
       "3GTUUDE82PG285981",
+      "1GT4UPEY7TF316221",
       "1GT49PEY2RF312734",
       "1GT4URE78TF445944",
       "1GT4UREY2TF390013",
       "1GT4UREY7TF432823",
+      "1GT4UREY3SF314976",
+      "1GT49REY6RF419474",
       "1GT4UXEY7TF392649",
       "1GT4UXEY8TF392630",
       "1GT4UXEY2TF392610",
@@ -4198,22 +4019,20 @@
       "1GT4UYEY2TF394055",
       "1GT4UYEY6TF393944",
       "3GKALZEG9VL225229",
-      "3GKALUEG0VL270739",
       "3GKALUEG1VL271172",
       "3GKALMEG3TL427970",
       "1GKS2DKL5VR169326",
-      "1GKS1DKL1TR474693",
       "1GKS2DKL1TR474237",
       "1GKS2DK88TR448438",
       "1GKS2BKD3VR130425",
       "1GKS2BKD1NR355555",
+      "1GKS2BKD5MR478029",
       "1GKS1JKL7TR339975",
       "1GKS2JKL1TR310825",
       "1GKS2JKL9TR473528",
       "1GKS2JKL8TR474153",
       "1GKS2JKL5TR474286",
       "1GKS1JKL3TR474838",
-      "1GKS2JKLXTR474848",
       "1GKS2JKL8TR281016",
       "1GKS2JK80TR448691",
       "1GKS2GKD2TR211457",
@@ -4221,6 +4040,7 @@
       "3GTUUPE87VG138716",
       "3GTUULEN9VG125478",
       "3GTUULEN4VG125470",
+      "1GT4UPER5VF122573",
       "1GYFZDR43PF110295",
       "1GYKPHRS2PZ111186",
       "1G1FZ6S06P4185800",
@@ -4228,17 +4048,15 @@
       "1GCUDJED3RZ386610",
       "3GCPYFED7MG289501",
       "3GCUYGED3LG208114",
-      "3GCUKHE88SG389879",
-      "1GNSKDKD8NR177772",
-      "1GNSCCE07BR401254",
+      "1GNSKPKD3RR100895",
       "2C3CDZFJ3PH596723",
+      "1FMSK7DH4MGA49030",
+      "1FM5K7D98FGB23400",
       "1FTEW3LP2SKE13219",
       "1FT8W2BM8PEC97271",
       "1FA6P8CF0S5408126",
       "7FARW1H75ME017529",
-      "5XYZG3AB9BG031314",
       "5XYZW4LA0HG503065",
-      "1C6RJTBG3SL538829",
       "1C4RJFBG8FC861984",
       "1C4RJJEG6P8771560",
       "1C4RJXU69RW232957",
@@ -4247,6 +4065,7 @@
       "JTJYARBZ7K2152085",
       "JM3KFBBM7P0255121",
       "JM3KKEHC0R1115761",
+      "W1NYC7HJ9LX344401",
       "JN8AY2CD1M9662392",
       "JN8AY2BA1P9406023",
       "5N1DR3BA4SC205221",
@@ -4257,17 +4076,7 @@
       "YV4062PF2R1189338"
     ],
     "addedVins": [
-      "3GTUUKE80VG108945",
-      "1GTUUDED3TZ201416",
-      "1GT4UPEY7TF316221",
-      "1GT4UREY3SF314976",
-      "1GT49REY6RF419474",
-      "1GKS2BKD5MR478029",
-      "1GT4UPER5VF122573",
-      "1GNSKPKD3RR100895",
-      "1FMSK7DH4MGA49030",
-      "1FM5K7D98FGB23400",
-      "W1NYC7HJ9LX344401"
+      "1GNSCCE07BR401254"
     ]
   },
   "stocks": {
@@ -4290,7 +4099,6 @@
     "CGBTB20327": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-0760e581ac1837f47d123b9027e0143f.htm",
     "CGB260488": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-10972cabac1826fc4220aec5470b6057.htm",
     "CGBTB20531": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-3b1236b1ac183ba3afde46e97ada4a9b.htm",
-    "CGBTB21495": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-4a159aecac18460841a5502548991539.htm",
     "CGBL260305": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-f037af63ac1852b06426f33fc351906d.htm",
     "RB163344T": "https://www.cogginbuickgmc.com/used/Buick/2024-Buick-Encore-GX-c1ce1f8aac180a6739c1121a3b225dd1.htm",
     "CGBL260303": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Encore-GX-04ce093dac1852b06426f33f6d23b043.htm",
@@ -4318,7 +4126,6 @@
     "TB328427": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ed5e49ceac184f02216b4e47bf0f0d3e.htm",
     "CGBTB30464": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-959a4ce2ac183203311d4ef27b22ebf0.htm",
     "TB120190P": "https://www.cogginbuickgmc.com/carbravo/Buick/2026-Buick-Envista-a87967bbac180a6739c1121af804af52.htm",
-    "TB318204": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2b7aac18146d3def4bf3b54f0f3f.htm",
     "TB318406": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2d18ac1819395c9b6f736549ffc2.htm",
     "TB318392": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e2e50ac183b1cb562739b9a2126a3.htm",
     "TB318237": "https://www.cogginbuickgmc.com/new/Buick/2026-Buick-Envista-ac1e34cfac1800e06ea8fa61dce18fa8.htm",
@@ -4356,12 +4163,11 @@
     "TZ544639": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-639b6d30ac181f6a0691195d7f57d2fb.htm",
     "TZ544915": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-639b6e83ac1855aabac68b1e42a6157b.htm",
     "CGBTZ46628": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-e64c1f27ac180771dd7429cb20b76943.htm",
-    "VG108945T": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-caca8857ac183b79e2f63c223016e19e.htm",
+    "VG108945D": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-caca8857ac183b79e2f63c223016e19e.htm",
     "CGBTZ53225": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-2dbc0991ac185f3ac5185ec4e15b34b0.htm",
     "TZ545734": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be787aac1808fa9e51b264c65164a5.htm",
     "TZ545618": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be7b53ac18224eefc6e7de7f5a6553.htm",
     "TZ545610": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-68be7d12ac181183f6af7e15300978b1.htm",
-    "TZ545700": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-6de3724eac1822f5a3c0cac9d81ffe65.htm",
     "TZ548621": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-76e7ad1aac180c02c60003945226eb3c.htm",
     "TZ548322": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-76e7aea5ac185949e7beb42fbfc56781.htm",
     "TG525775": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ac1e2a10ac183b1cb562739b4358e8a9.htm",
@@ -4375,12 +4181,10 @@
     "CGBTZ51176": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ce432948ac184b985b31168a58c726f1.htm",
     "CGBTZ51199": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-ce432bdbac183e1692c7be59e938bc67.htm",
     "CGBTG52238": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d332593cac18109a99ec78168700ea7d.htm",
-    "CGBLTZ4150": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d7bec3b2ac181d6fce3c741c44834d5a.htm",
     "RZ156564T": "https://www.cogginbuickgmc.com/carbravo/GMC/2024-GMC-Sierra-1500-cfc38805ac1852839bb3a6f88cbfeb5d.htm",
     "CGB260404": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-0b3caa03ac1826fc4220aec56ac411b0.htm",
     "CGBL260302": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-23b26a4bac183a923e39147d933b0332.htm",
     "CGBLTG4952": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-579e1647ac1827bdf324c55b710d6e42.htm",
-    "CGBTZ46292": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d293e1feac180e5df6672cb14f1d15f0.htm",
     "CGBTG51290": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d3325a8cac1822ed3b294cb0b9ea9e85.htm",
     "CGBTG51248": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-d3325fffac1811ad7a6dbabb0e10bca7.htm",
     "CGBTZ46297": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-1500-e64c1b2fac18388e567ff3a81c3bd333.htm",
@@ -4396,7 +4200,6 @@
     "CGBTPG2810": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Sierra-1500-a50cf377ac1811a5b94575c68042f1ea.htm",
     "PG285981P": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Sierra-1500-d5589c35ac1815e9b63cb1e950fb6dcc.htm",
     "TF316221T": "https://www.cogginbuickgmc.com/used/GMC/2026-GMC-Sierra-2500-HD-cc1b41b3ac18582232194adcc283f14d.htm",
-    "CGBTRF3127": "https://www.cogginbuickgmc.com/carbravo/GMC/2024-GMC-Sierra-2500-HD-33c6fdc9ac18461287a8ff47eeb8b373.htm",
     "TF445944": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-44e9df74ac18119335225975d6f82f04.htm",
     "CGBTF39001": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-674594dcac180e99ae1717464b6a5901.htm",
     "TF432823": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Sierra-2500-HD-6de36e7fac181f6a0691195da4f24153.htm",
@@ -4436,17 +4239,14 @@
     "CGBTR44869": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-e64c1844ac1849ee428c30afe5e33641.htm",
     "CGB260230": "https://www.cogginbuickgmc.com/new/GMC/2026-GMC-Yukon-XL-12c8eeabac185a88a5c1d854c0399bb3.htm",
     "CGBTPR3492": "https://www.cogginbuickgmc.com/carbravo/GMC/2023-GMC-Yukon-XL-9609ca71ac1817c99dfd0f5cacf939d4.htm",
-    "VIN:3GTUUPE87VG138716": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2c72dac181757888731c7ea55741c.htm",
-    "VIN:3GTUULEN9VG125478": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2c900ac182801074d858769630d58.htm",
-    "VIN:3GTUULEN4VG125470": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-1500-c6f2cadfac183b79e2f63c2271857e1e.htm",
     "VIN:1GT4UPER5VF122573": "https://www.cogginbuickgmc.com/new/GMC/2027-GMC-Sierra-2500-HD-cc4fb190ac184f9a5ccb3f1a69b74c0d.htm",
     "PF110295T": "https://www.cogginbuickgmc.com/carbravo/CADILLAC/2023-CADILLAC-XT4-cfc3851bac183240509040ad74e16ad1.htm",
     "PZ111186T": "https://www.cogginbuickgmc.com/carbravo/CADILLAC/2023-CADILLAC-XT6-9c74c4deac1805cabd78b9e7c66370da.htm",
     "P4185800T": "https://www.cogginbuickgmc.com/electric-used/Chevrolet/2023-Chevrolet-Bolt-EUV-c5a73932ac18439c9c497096fd13367d.htm",
     "PZ204527T": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2023-Chevrolet-Silverado-1500-9c74c5eaac184f9a5ccb3f1a712c86a0.htm",
-    "RZ386610T": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2024-Chevrolet-Silverado-1500-f8f57dc8ac184e9cc585269c9884ebb4.htm",
     "MG289501T": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2021-Chevrolet-Silverado-1500-bb5bcf6cac183e3cc302ee48c1818f2a.htm",
     "LG208114T": "https://www.cogginbuickgmc.com/carbravo/Chevrolet/2020-Chevrolet-Silverado-1500-0b31ec17ac18103ccf0cb542518ee1a8.htm",
+    "BR401254T": "https://www.cogginbuickgmc.com/used/Chevrolet/2011-Chevrolet-Tahoe-c6f2e6caac181ba02dc05d2c24d35e8f.htm",
     "RR100895P": "https://www.cogginbuickgmc.com/used/Chevrolet/2024-Chevrolet-Tahoe-cc1b3fdbac180a6739c1121ae4ff0764.htm",
     "PH596723T": "https://www.cogginbuickgmc.com/carbravo/Dodge/2023-Dodge-Challenger-e013ea5cac1815e9b63cb1e96807d671.htm",
     "MGA49030T": "https://www.cogginbuickgmc.com/used/Ford/2021-Ford-Explorer-cc52de3aac18453d374d04056ce21749.htm",
@@ -4494,7 +4294,6 @@
     "KL4AMBSL0TB203274": "CGBTB20327",
     "KL4AMCSL8TB170188": "CGB260488",
     "KL4AMCSLXTB205314": "CGBTB20531",
-    "KL4AMCSL1TB214953": "CGBTB21495",
     "KL4AMCSL1TB128302": "CGBL260305",
     "KL4AMBSL1RB163344": "RB163344T",
     "KL4AMESL3TB130676": "CGBL260303",
@@ -4522,7 +4321,6 @@
     "KL47LCEP8TB328427": "TB328427",
     "KL47LAEP3TB304640": "CGBTB30464",
     "KL47LAEP9TB120190": "TB120190P",
-    "KL47LAEP9TB318204": "TB318204",
     "KL47LAEPXTB318406": "TB318406",
     "KL47LAEP3TB318392": "TB318392",
     "KL47LAEP2TB318237": "TB318237",
@@ -4560,12 +4358,11 @@
     "1GTPHGE89TZ544639": "TZ544639",
     "1GTPHGE87TZ544915": "TZ544915",
     "1GTUUGE86TZ466285": "CGBTZ46628",
-    "3GTUUKE80VG108945": "VG108945T",
+    "3GTUUKE80VG108945": "VG108945D",
     "1GTUUCED9TZ532253": "CGBTZ53225",
     "1GTUUCE89TZ545734": "TZ545734",
     "1GTPHCE85TZ545618": "TZ545618",
     "1GTUUCE82TZ545610": "TZ545610",
-    "1GTUUCE83TZ545700": "TZ545700",
     "1GTPHCE89TZ548621": "TZ548621",
     "1GTPHCE8XTZ548322": "TZ548322",
     "3GTUUCED4TG525775": "TG525775",
@@ -4579,12 +4376,10 @@
     "1GTUUCE88TZ511767": "CGBTZ51176",
     "1GTUUCE81TZ511996": "CGBTZ51199",
     "3GTUUCED9TG522385": "CGBTG52238",
-    "1GTPUJEK0TZ415029": "CGBLTZ4150",
     "1GTUUCED7RZ156564": "RZ156564T",
     "1GTRUAEK2TZ325812": "CGB260404",
     "1GTRUAED6TZ278821": "CGBL260302",
     "3GTPHAED2TG495245": "CGBLTG4952",
-    "1GTPHAED5TZ462921": "CGBTZ46292",
     "3GTUUAED6TG512904": "CGBTG51290",
     "3GTUUAED4TG512481": "CGBTG51248",
     "1GTPHAED6TZ462975": "CGBTZ46297",
@@ -4600,7 +4395,6 @@
     "3GTUUDEL9PG281060": "CGBTPG2810",
     "3GTUUDE82PG285981": "PG285981P",
     "1GT4UPEY7TF316221": "TF316221T",
-    "1GT49PEY2RF312734": "CGBTRF3127",
     "1GT4URE78TF445944": "TF445944",
     "1GT4UREY2TF390013": "CGBTF39001",
     "1GT4UREY7TF432823": "TF432823",
@@ -4640,17 +4434,14 @@
     "1GKS2JK80TR448691": "CGBTR44869",
     "1GKS2GKD2TR211457": "CGB260230",
     "1GKS1GKD0PR349281": "CGBTPR3492",
-    "3GTUUPE87VG138716": "",
-    "3GTUULEN9VG125478": "",
-    "3GTUULEN4VG125470": "",
     "1GT4UPER5VF122573": "",
     "1GYFZDR43PF110295": "PF110295T",
     "1GYKPHRS2PZ111186": "PZ111186T",
     "1G1FZ6S06P4185800": "P4185800T",
     "1GCPABEK7PZ204527": "PZ204527T",
-    "1GCUDJED3RZ386610": "RZ386610T",
     "3GCPYFED7MG289501": "MG289501T",
     "3GCUYGED3LG208114": "LG208114T",
+    "1GNSCCE07BR401254": "BR401254T",
     "1GNSKPKD3RR100895": "RR100895P",
     "2C3CDZFJ3PH596723": "PH596723T",
     "1FMSK7DH4MGA49030": "MGA49030T",
@@ -4698,7 +4489,6 @@
     "KL4AMBSL0TB203274": "new",
     "KL4AMCSL8TB170188": "new",
     "KL4AMCSLXTB205314": "new",
-    "KL4AMCSL1TB214953": "new",
     "KL4AMCSL1TB128302": "new",
     "KL4AMBSL1RB163344": "used",
     "KL4AMESL3TB130676": "new",
@@ -4726,7 +4516,6 @@
     "KL47LCEP8TB328427": "new",
     "KL47LAEP3TB304640": "new",
     "KL47LAEP9TB120190": "used",
-    "KL47LAEP9TB318204": "new",
     "KL47LAEPXTB318406": "new",
     "KL47LAEP3TB318392": "new",
     "KL47LAEP2TB318237": "new",
@@ -4769,7 +4558,6 @@
     "1GTUUCE89TZ545734": "new",
     "1GTPHCE85TZ545618": "new",
     "1GTUUCE82TZ545610": "new",
-    "1GTUUCE83TZ545700": "new",
     "1GTPHCE89TZ548621": "new",
     "1GTPHCE8XTZ548322": "new",
     "3GTUUCED4TG525775": "new",
@@ -4783,12 +4571,10 @@
     "1GTUUCE88TZ511767": "new",
     "1GTUUCE81TZ511996": "new",
     "3GTUUCED9TG522385": "new",
-    "1GTPUJEK0TZ415029": "new",
     "1GTUUCED7RZ156564": "used",
     "1GTRUAEK2TZ325812": "new",
     "1GTRUAED6TZ278821": "new",
     "3GTPHAED2TG495245": "new",
-    "1GTPHAED5TZ462921": "new",
     "3GTUUAED6TG512904": "new",
     "3GTUUAED4TG512481": "new",
     "1GTPHAED6TZ462975": "new",
@@ -4804,7 +4590,6 @@
     "3GTUUDEL9PG281060": "used",
     "3GTUUDE82PG285981": "used",
     "1GT4UPEY7TF316221": "used",
-    "1GT49PEY2RF312734": "used",
     "1GT4URE78TF445944": "new",
     "1GT4UREY2TF390013": "new",
     "1GT4UREY7TF432823": "new",
@@ -4844,17 +4629,14 @@
     "1GKS2JK80TR448691": "new",
     "1GKS2GKD2TR211457": "new",
     "1GKS1GKD0PR349281": "used",
-    "3GTUUPE87VG138716": "new",
-    "3GTUULEN9VG125478": "new",
-    "3GTUULEN4VG125470": "new",
     "1GT4UPER5VF122573": "new",
     "1GYFZDR43PF110295": "used",
     "1GYKPHRS2PZ111186": "used",
     "1G1FZ6S06P4185800": "used",
     "1GCPABEK7PZ204527": "used",
-    "1GCUDJED3RZ386610": "used",
     "3GCPYFED7MG289501": "used",
     "3GCUYGED3LG208114": "used",
+    "1GNSCCE07BR401254": "used",
     "1GNSKPKD3RR100895": "used",
     "2C3CDZFJ3PH596723": "used",
     "1FMSK7DH4MGA49030": "used",
@@ -4902,7 +4684,6 @@
     "KL4AMBSL0TB203274": [],
     "KL4AMCSL8TB170188": [],
     "KL4AMCSLXTB205314": [],
-    "KL4AMCSL1TB214953": [],
     "KL4AMCSL1TB128302": [],
     "KL4AMBSL1RB163344": [],
     "KL4AMESL3TB130676": [],
@@ -4930,7 +4711,6 @@
     "KL47LCEP8TB328427": [],
     "KL47LAEP3TB304640": [],
     "KL47LAEP9TB120190": [],
-    "KL47LAEP9TB318204": [],
     "KL47LAEPXTB318406": [],
     "KL47LAEP3TB318392": [],
     "KL47LAEP2TB318237": [],
@@ -4973,7 +4753,6 @@
     "1GTUUCE89TZ545734": [],
     "1GTPHCE85TZ545618": [],
     "1GTUUCE82TZ545610": [],
-    "1GTUUCE83TZ545700": [],
     "1GTPHCE89TZ548621": [],
     "1GTPHCE8XTZ548322": [],
     "3GTUUCED4TG525775": [],
@@ -4987,12 +4766,10 @@
     "1GTUUCE88TZ511767": [],
     "1GTUUCE81TZ511996": [],
     "3GTUUCED9TG522385": [],
-    "1GTPUJEK0TZ415029": [],
     "1GTUUCED7RZ156564": [],
     "1GTRUAEK2TZ325812": [],
     "1GTRUAED6TZ278821": [],
     "3GTPHAED2TG495245": [],
-    "1GTPHAED5TZ462921": [],
     "3GTUUAED6TG512904": [],
     "3GTUUAED4TG512481": [],
     "1GTPHAED6TZ462975": [],
@@ -5008,7 +4785,6 @@
     "3GTUUDEL9PG281060": [],
     "3GTUUDE82PG285981": [],
     "1GT4UPEY7TF316221": [],
-    "1GT49PEY2RF312734": [],
     "1GT4URE78TF445944": [],
     "1GT4UREY2TF390013": [],
     "1GT4UREY7TF432823": [],
@@ -5048,17 +4824,14 @@
     "1GKS2JK80TR448691": [],
     "1GKS2GKD2TR211457": [],
     "1GKS1GKD0PR349281": [],
-    "3GTUUPE87VG138716": [],
-    "3GTUULEN9VG125478": [],
-    "3GTUULEN4VG125470": [],
     "1GT4UPER5VF122573": [],
     "1GYFZDR43PF110295": [],
     "1GYKPHRS2PZ111186": [],
     "1G1FZ6S06P4185800": [],
     "1GCPABEK7PZ204527": [],
-    "1GCUDJED3RZ386610": [],
     "3GCPYFED7MG289501": [],
     "3GCUYGED3LG208114": [],
+    "1GNSCCE07BR401254": [],
     "1GNSKPKD3RR100895": [],
     "2C3CDZFJ3PH596723": [],
     "1FMSK7DH4MGA49030": [],
@@ -5106,7 +4879,6 @@
     "KL4AMBSL0TB203274": null,
     "KL4AMCSL8TB170188": null,
     "KL4AMCSLXTB205314": null,
-    "KL4AMCSL1TB214953": null,
     "KL4AMCSL1TB128302": null,
     "KL4AMBSL1RB163344": null,
     "KL4AMESL3TB130676": null,
@@ -5134,7 +4906,6 @@
     "KL47LCEP8TB328427": null,
     "KL47LAEP3TB304640": null,
     "KL47LAEP9TB120190": 23869,
-    "KL47LAEP9TB318204": null,
     "KL47LAEPXTB318406": null,
     "KL47LAEP3TB318392": null,
     "KL47LAEP2TB318237": null,
@@ -5177,7 +4948,6 @@
     "1GTUUCE89TZ545734": null,
     "1GTPHCE85TZ545618": null,
     "1GTUUCE82TZ545610": null,
-    "1GTUUCE83TZ545700": null,
     "1GTPHCE89TZ548621": null,
     "1GTPHCE8XTZ548322": null,
     "3GTUUCED4TG525775": null,
@@ -5191,12 +4961,10 @@
     "1GTUUCE88TZ511767": null,
     "1GTUUCE81TZ511996": null,
     "3GTUUCED9TG522385": null,
-    "1GTPUJEK0TZ415029": null,
     "1GTUUCED7RZ156564": 40977,
     "1GTRUAEK2TZ325812": null,
     "1GTRUAED6TZ278821": null,
     "3GTPHAED2TG495245": null,
-    "1GTPHAED5TZ462921": null,
     "3GTUUAED6TG512904": null,
     "3GTUUAED4TG512481": null,
     "1GTPHAED6TZ462975": null,
@@ -5212,7 +4980,6 @@
     "3GTUUDEL9PG281060": 34559,
     "3GTUUDE82PG285981": 39977,
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": 62978,
     "1GT4URE78TF445944": null,
     "1GT4UREY2TF390013": null,
     "1GT4UREY7TF432823": null,
@@ -5252,17 +5019,14 @@
     "1GKS2JK80TR448691": null,
     "1GKS2GKD2TR211457": null,
     "1GKS1GKD0PR349281": 36888,
-    "3GTUUPE87VG138716": null,
-    "3GTUULEN9VG125478": null,
-    "3GTUULEN4VG125470": null,
     "1GT4UPER5VF122573": null,
     "1GYFZDR43PF110295": 23977,
     "1GYKPHRS2PZ111186": 36513,
     "1G1FZ6S06P4185800": null,
     "1GCPABEK7PZ204527": 28577,
-    "1GCUDJED3RZ386610": 44997,
     "3GCPYFED7MG289501": 29588,
     "3GCUYGED3LG208114": 32997,
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
     "2C3CDZFJ3PH596723": 33569,
     "1FMSK7DH4MGA49030": null,
@@ -5310,7 +5074,6 @@
     "KL4AMBSL0TB203274": 31369,
     "KL4AMCSL8TB170188": 32680,
     "KL4AMCSLXTB205314": 32720,
-    "KL4AMCSL1TB214953": 33564,
     "KL4AMCSL1TB128302": 32680,
     "KL4AMBSL1RB163344": null,
     "KL4AMESL3TB130676": 32480,
@@ -5338,7 +5101,6 @@
     "KL47LCEP8TB328427": 32090,
     "KL47LAEP3TB304640": 28085,
     "KL47LAEP9TB120190": null,
-    "KL47LAEP9TB318204": 29175,
     "KL47LAEPXTB318406": 28680,
     "KL47LAEP3TB318392": 28680,
     "KL47LAEP2TB318237": 29175,
@@ -5381,7 +5143,6 @@
     "1GTUUCE89TZ545734": 69190,
     "1GTPHCE85TZ545618": 64645,
     "1GTUUCE82TZ545610": 69190,
-    "1GTUUCE83TZ545700": 69190,
     "1GTPHCE89TZ548621": 64645,
     "1GTPHCE8XTZ548322": 64150,
     "3GTUUCED4TG525775": 66355,
@@ -5395,12 +5156,10 @@
     "1GTUUCE88TZ511767": 64035,
     "1GTUUCE81TZ511996": 64325,
     "3GTUUCED9TG522385": 66850,
-    "1GTPUJEK0TZ415029": 56890,
     "1GTUUCED7RZ156564": null,
     "1GTRUAEK2TZ325812": 48295,
     "1GTRUAED6TZ278821": 51240,
     "3GTPHAED2TG495245": 50830,
-    "1GTPHAED5TZ462921": 50810,
     "3GTUUAED6TG512904": 54080,
     "3GTUUAED4TG512481": 53565,
     "1GTPHAED6TZ462975": 50810,
@@ -5416,7 +5175,6 @@
     "3GTUUDEL9PG281060": null,
     "3GTUUDE82PG285981": null,
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": null,
     "1GT4URE78TF445944": 80970,
     "1GT4UREY2TF390013": 90860,
     "1GT4UREY7TF432823": 90860,
@@ -5456,17 +5214,14 @@
     "1GKS2JK80TR448691": 101415,
     "1GKS2GKD2TR211457": 85450,
     "1GKS1GKD0PR349281": null,
-    "3GTUUPE87VG138716": 73990,
-    "3GTUULEN9VG125478": 83085,
-    "3GTUULEN4VG125470": 83685,
     "1GT4UPER5VF122573": 92130,
     "1GYFZDR43PF110295": null,
     "1GYKPHRS2PZ111186": null,
     "1G1FZ6S06P4185800": null,
     "1GCPABEK7PZ204527": null,
-    "1GCUDJED3RZ386610": null,
     "3GCPYFED7MG289501": null,
     "3GCUYGED3LG208114": null,
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
     "2C3CDZFJ3PH596723": null,
     "1FMSK7DH4MGA49030": null,
@@ -5514,7 +5269,6 @@
     "KL4AMBSL0TB203274": "Preferred",
     "KL4AMCSL8TB170188": "Preferred",
     "KL4AMCSLXTB205314": "Preferred",
-    "KL4AMCSL1TB214953": "Preferred",
     "KL4AMCSL1TB128302": "Preferred",
     "KL4AMBSL1RB163344": "Preferred",
     "KL4AMESL3TB130676": "Sport Touring",
@@ -5542,7 +5296,6 @@
     "KL47LCEP8TB328427": "Avenir",
     "KL47LAEP3TB304640": "Preferred",
     "KL47LAEP9TB120190": "Preferred",
-    "KL47LAEP9TB318204": "Preferred",
     "KL47LAEPXTB318406": "Preferred",
     "KL47LAEP3TB318392": "Preferred",
     "KL47LAEP2TB318237": "Preferred",
@@ -5585,7 +5338,6 @@
     "1GTUUCE89TZ545734": "Elevation",
     "1GTPHCE85TZ545618": "Elevation",
     "1GTUUCE82TZ545610": "Elevation",
-    "1GTUUCE83TZ545700": "Elevation",
     "1GTPHCE89TZ548621": "Elevation",
     "1GTPHCE8XTZ548322": "Elevation",
     "3GTUUCED4TG525775": "Elevation",
@@ -5599,12 +5351,10 @@
     "1GTUUCE88TZ511767": "Elevation",
     "1GTUUCE81TZ511996": "Elevation",
     "3GTUUCED9TG522385": "Elevation",
-    "1GTPUJEK0TZ415029": "Elevation",
     "1GTUUCED7RZ156564": "Elevation",
     "1GTRUAEK2TZ325812": "Pro",
     "1GTRUAED6TZ278821": "Pro",
     "3GTPHAED2TG495245": "Pro",
-    "1GTPHAED5TZ462921": "Pro",
     "3GTUUAED6TG512904": "Pro",
     "3GTUUAED4TG512481": "Pro",
     "1GTPHAED6TZ462975": "Pro",
@@ -5620,7 +5370,6 @@
     "3GTUUDEL9PG281060": "SLT",
     "3GTUUDE82PG285981": "SLT",
     "1GT4UPEY7TF316221": "AT4",
-    "1GT49PEY2RF312734": "AT4",
     "1GT4URE78TF445944": "Denali",
     "1GT4UREY2TF390013": "Denali",
     "1GT4UREY7TF432823": "Denali",
@@ -5660,17 +5409,14 @@
     "1GKS2JK80TR448691": "Denali",
     "1GKS2GKD2TR211457": "Elevation",
     "1GKS1GKD0PR349281": "SLT",
-    "3GTUUPE87VG138716": "AT4",
-    "3GTUULEN9VG125478": "Denali",
-    "3GTUULEN4VG125470": "Denali",
     "1GT4UPER5VF122573": "AT4",
     "1GYFZDR43PF110295": "AWD Premium Luxury",
     "1GYKPHRS2PZ111186": "AWD Sport",
     "1G1FZ6S06P4185800": "Premier",
     "1GCPABEK7PZ204527": "Custom",
-    "1GCUDJED3RZ386610": "High Country",
     "3GCPYFED7MG289501": "LT Trail Boss",
     "3GCUYGED3LG208114": "LTZ",
+    "1GNSCCE07BR401254": "LTZ",
     "1GNSKPKD3RR100895": "Z71",
     "2C3CDZFJ3PH596723": "R/T Scat Pack",
     "1FMSK7DH4MGA49030": "XLT",
@@ -5718,7 +5464,6 @@
     "KL4AMBSL0TB203274": "Black",
     "KL4AMCSL8TB170188": "Black",
     "KL4AMCSLXTB205314": "Black",
-    "KL4AMCSL1TB214953": "Black",
     "KL4AMCSL1TB128302": "Black",
     "KL4AMBSL1RB163344": "Black",
     "KL4AMESL3TB130676": "Black",
@@ -5746,7 +5491,6 @@
     "KL47LCEP8TB328427": "Gray",
     "KL47LAEP3TB304640": "Black",
     "KL47LAEP9TB120190": "Black",
-    "KL47LAEP9TB318204": "Black",
     "KL47LAEPXTB318406": "Black",
     "KL47LAEP3TB318392": "Black",
     "KL47LAEP2TB318237": "Black",
@@ -5789,7 +5533,6 @@
     "1GTUUCE89TZ545734": "Black",
     "1GTPHCE85TZ545618": "Black",
     "1GTUUCE82TZ545610": "Black",
-    "1GTUUCE83TZ545700": "Black",
     "1GTPHCE89TZ548621": "Black",
     "1GTPHCE8XTZ548322": "Black",
     "3GTUUCED4TG525775": "Black",
@@ -5803,12 +5546,10 @@
     "1GTUUCE88TZ511767": "Black",
     "1GTUUCE81TZ511996": "Black",
     "3GTUUCED9TG522385": "Black",
-    "1GTPUJEK0TZ415029": "Black",
     "1GTUUCED7RZ156564": "Black",
     "1GTRUAEK2TZ325812": "Black",
     "1GTRUAED6TZ278821": "Black",
     "3GTPHAED2TG495245": "Black",
-    "1GTPHAED5TZ462921": "Black",
     "3GTUUAED6TG512904": "Black",
     "3GTUUAED4TG512481": "Black",
     "1GTPHAED6TZ462975": "Black",
@@ -5824,7 +5565,6 @@
     "3GTUUDEL9PG281060": "Black",
     "3GTUUDE82PG285981": "Black",
     "1GT4UPEY7TF316221": "Beige",
-    "1GT49PEY2RF312734": "Beige",
     "1GT4URE78TF445944": "Black",
     "1GT4UREY2TF390013": "Black",
     "1GT4UREY7TF432823": "Black",
@@ -5864,29 +5604,26 @@
     "1GKS2JK80TR448691": "Black",
     "1GKS2GKD2TR211457": "Black",
     "1GKS1GKD0PR349281": "Brown",
-    "3GTUUPE87VG138716": "Beige",
-    "3GTUULEN9VG125478": "Black",
-    "3GTUULEN4VG125470": "Black",
     "1GT4UPER5VF122573": "Beige",
     "1GYFZDR43PF110295": "Black",
     "1GYKPHRS2PZ111186": "Black",
     "1G1FZ6S06P4185800": "Black",
     "1GCPABEK7PZ204527": "Black",
-    "1GCUDJED3RZ386610": "Black",
     "3GCPYFED7MG289501": "Black",
     "3GCUYGED3LG208114": "Black",
+    "1GNSCCE07BR401254": "Gray",
     "1GNSKPKD3RR100895": "Black",
     "2C3CDZFJ3PH596723": "Black",
     "1FMSK7DH4MGA49030": "Black",
-    "1FM5K7D98FGB23400": "Red",
-    "1FTEW3LP2SKE13219": "Black",
+    "1FM5K7D98FGB23400": "Gray",
+    "1FTEW3LP2SKE13219": "Gray",
     "1FT8W2BM8PEC97271": "Other",
     "1FA6P8CF0S5408126": "Black",
     "7FARW1H75ME017529": "Gray",
     "5XYZW4LA0HG503065": "Beige",
     "1C4RJFBG8FC861984": "Black",
     "1C4RJJEG6P8771560": "Black",
-    "1C4RJXU69RW232957": "Black",
+    "1C4RJXU69RW232957": "Green",
     "1C4BJWDG8HL528234": "Black",
     "5XYP64GC4RG447510": "Black",
     "JTJYARBZ7K2152085": "Black",
@@ -5922,9 +5659,8 @@
     "KL4AMBSL0TB203274": null,
     "KL4AMCSL8TB170188": null,
     "KL4AMCSLXTB205314": null,
-    "KL4AMCSL1TB214953": null,
     "KL4AMCSL1TB128302": null,
-    "KL4AMBSL1RB163344": "https://www.carfax.com/vehiclehistory/ar20/mOY6e6svsYhr2chOHhxDxQ_hM9vrCaL0aUFfyhU6XpRCCMeEcueFoU9GDwUc4TzyP5gej72ZDTSwa10_g5hrOvknWdo9RbCGRm8",
+    "KL4AMBSL1RB163344": "https://www.carfax.com/vehiclehistory/ar20/B90j5gMUNRbv8ei59hyxXSm35qmOnlnSSL0Vw1xQgdhQbIIY2fU7Rhq3uaMIS7rs8nrZsQkS-tE7vf4UNUS0a0gOwyb_tZR5pxc",
     "KL4AMESL3TB130676": null,
     "KL4AMESL2TB131611": null,
     "KL4AMESLXTB073571": null,
@@ -5932,7 +5668,7 @@
     "KL4AMDSL3TB157998": null,
     "LRBFZSR49TD012936": null,
     "LRBFZSR45TD040412": null,
-    "LRBFZSR41TD012204": "https://www.carfax.com/vehiclehistory/ar20/-KakyNQt1vaaKdOGQpJmjKPlO1D4FcbwHr6BIHDJS7YAEKhogQhUS5S1OCMe5HATl0LvtsJw89MAGpdpmnrganJ6n1v6_n3XwFg",
+    "LRBFZSR41TD012204": "https://www.carfax.com/vehiclehistory/ar20/Bh9UgT36CYrXZJ_r21TgijnUhHKc5PEfHw3aONTzqsG7NWfoQ6NYvuangnuyNjuPFU2_L8QVAPvbpgT7Fq4dguN2_EpkiJMUQAA",
     "LRBFZSR48TD108945": null,
     "LRBFZSR49TD108680": null,
     "LRBFZSR43TD108464": null,
@@ -5940,7 +5676,7 @@
     "LRBFZSR48TD108735": null,
     "LRBFZSR45TD108420": null,
     "LRBFZSR42TD108763": null,
-    "LRBFZME41SD018505": "https://www.carfax.com/vehiclehistory/ar20/5cJdeQ8owKoZf0IKXU60XeOnRHyNHr7bPbYKeNgIklgVtL8FwrmR5vbOP6NNmORzuyNT4xsYmrujy5Mq6IFUEZh19JC0KvU3VY4",
+    "LRBFZME41SD018505": "https://www.carfax.com/vehiclehistory/ar20/QW1QG3slsuP7LGeoiy-JIT70ZwY3C_MOHEWNOfgSregjk4NMY_1kKK9GTywqfvnk3BWpX3Gcvu9xZ8CF2mG-uYtlcUiQCiy8bg0",
     "LRBFZPR4XTD035784": null,
     "LRBFZPR41TD036967": null,
     "LRBFZPR4XTD013865": null,
@@ -5949,8 +5685,7 @@
     "LRBFZPR48TD108604": null,
     "KL47LCEP8TB328427": null,
     "KL47LAEP3TB304640": null,
-    "KL47LAEP9TB120190": "https://www.carfax.com/vehiclehistory/ar20/MUpuiCkMXpatwYHMZ7APNwS3yy1NVI413rR-cK_4ATxQ8vq3LCykgAh4iV5LWoATALlWWddNU_gBUsZYCUfOncamRIMxKZQ4P28",
-    "KL47LAEP9TB318204": null,
+    "KL47LAEP9TB120190": "https://www.carfax.com/vehiclehistory/ar20/BvqNPb2aaxtMAcQ7GbhgHxLMsOVj47QQPwaHcHVc5GGD-CmjVM4stQ6a-Ld2HVt-z-HN7K-NLY2Q-9IY1H9XW2uvCyRGr2HoX_k",
     "KL47LAEPXTB318406": null,
     "KL47LAEP3TB318392": null,
     "KL47LAEP2TB318237": null,
@@ -5971,20 +5706,20 @@
     "1GKENKKS9VJ156951": null,
     "1GKENKKS0VJ156269": null,
     "1GKENKKS3TJ125370": null,
-    "1GKENKKS3TJ326699": "https://www.carfax.com/vehiclehistory/ar20/BZkTtnSnleCebDJXM404_dKsAJrX_j2MRpI2m9I-F7jzARBE-JMUnxnwStQcc-6Zj5mI9kNCSGrMaucAmz8iXUwtXlpY4-Cesso",
+    "1GKENKKS3TJ326699": "https://www.carfax.com/vehiclehistory/ar20/pVgM12Y3QgtTux3VuBNYR7KBzsD1HTxSHqVMuS8FdmftDgqx9AAcQ0hx-slRTwcziB2tHG-e059lCwOlLrQmmeMy93jhXnvc2iA",
     "1GTP1BEK6T1290955": null,
     "1GTP1BEK4T1322768": null,
     "1GTP1BEK4T1295524": null,
     "1GTP1BEK7T1331318": null,
     "1GTP1BEK6T1332900": null,
-    "1GTP1BEK9S1230599": "https://www.carfax.com/vehiclehistory/ar20/JKkxPSgzbNhq-xju5n_PFneJOjjiv5ovFa9hbX1wyZh8fCHPhFJRH_TgJGh5Uw4kraKR6YGVABjpGqxYwKgWYd6_x9SVzHUkXv4",
-    "1GKB0RDC7RU104478": "https://www.carfax.com/vehiclehistory/ar20/Y4RVw3WCJmfsqrupo8gypp-i-EZqQWzE_0EScEvH4V-f2_EEmfIHremPjHAeXh5chZAUwtX5R_pfPHGJXIPSD_yczBuhE2cUfoo",
+    "1GTP1BEK9S1230599": "https://www.carfax.com/vehiclehistory/ar20/YNCjc-OTU0REuQ4fjCPgYC_MkECSpRDwSyxvmdN6mlgbrlU6jn4PF_cgR8O10nYbrz1f0UKyRZ2eZ1pG-rRs0DRArtes_lUI9e0",
+    "1GKB0RDC7RU104478": "https://www.carfax.com/vehiclehistory/ar20/POJqtXdMKz0lVlc8p0QI3vBtLYp_Wm_ikL7UqSqDJLlvDP6fvyfsXXcqbckvdXk5pkQ29UgqVzTUSi220Gblsmx0tdFbxpGhULs",
     "3GTUUPEM9VG105164": null,
     "3GTUUPE80VG107548": null,
     "3GTUUPEMXVG104461": null,
-    "1GTUUEE80TZ214455": "https://www.carfax.com/vehiclehistory/ar20/DE3vZ3jt9ZRWeXamorzlxyEpT1YHurtX4S2YAmq5C-JKHlC9BaWzNuJHWEYWGbeZ_Nqvc-3vDSzUujIKeuzjXzvGTr62tdYVVRs",
-    "3GTP9EEL7MG410526": "https://www.carfax.com/vehiclehistory/ar20/eyAUsTnVvdHyrawaQO5xXvrboCjWRgMxQJKdZdXf2xzxMFZMCsZxbEtDNlb0wr5tiRMFjhf1aj4V0Zrdt4PRQquMKxo_FW22c1c",
-    "3GTP9EEL9LG155585": "https://www.carfax.com/vehiclehistory/ar20/hy7i8ffCmZ9r5qKDnhzd38xDNGzpkacmHTsi8egI_V5STK90Dd4XDXUcfKqiuBEo_cGijgcut7IhhI4AUK8w38qEfelqc4jPuGs",
+    "1GTUUEE80TZ214455": "https://www.carfax.com/vehiclehistory/ar20/4EDaVRsaDYnlMRJtE5tp3sj2S0oQWpP8DJWR8YW1lEWyYLlbICtog-8Ygwi5_3Elyx7vTKOR_aeYYi60jydGKBXch5KhRwxrJEQ",
+    "3GTP9EEL7MG410526": "https://www.carfax.com/vehiclehistory/ar20/RSrW8SyqGZNwuW-h1bbD5H8RIPSr2vakezy54mBb4Gq_pCRQa6FkjFHDpFUHULmmSuhcSUTpYy2veEkJIBomw1p_EEiSrMr4c_w",
+    "3GTP9EEL9LG155585": "https://www.carfax.com/vehiclehistory/ar20/f0tIqsnl9IgirEbcTOpT0bjZjyogpIl534-th8SqKq3KWzL6HlIRrLIXCnAvgiPUUSbYV-4JZaamBJFoYrT4WSwRAdXlS5J1gns",
     "1GTPHGE89TZ544639": null,
     "1GTPHGE87TZ544915": null,
     "1GTUUGE86TZ466285": null,
@@ -5993,7 +5728,6 @@
     "1GTUUCE89TZ545734": null,
     "1GTPHCE85TZ545618": null,
     "1GTUUCE82TZ545610": null,
-    "1GTUUCE83TZ545700": null,
     "1GTPHCE89TZ548621": null,
     "1GTPHCE8XTZ548322": null,
     "3GTUUCED4TG525775": null,
@@ -6007,28 +5741,25 @@
     "1GTUUCE88TZ511767": null,
     "1GTUUCE81TZ511996": null,
     "3GTUUCED9TG522385": null,
-    "1GTPUJEK0TZ415029": null,
-    "1GTUUCED7RZ156564": "https://www.carfax.com/vehiclehistory/ar20/acqOY61c6iQo57zwSVKnaeaJ_srzWICoypc-YUC9gyTsWlbHr2o_43-7IqvSxwo5X1PB9p7DuLkxoXGas6mePTeOLCQufV_GXPY",
+    "1GTUUCED7RZ156564": "https://www.carfax.com/vehiclehistory/ar20/-bb6GMV8FsF23JJmacbdHjsXnCK2u8qipFCx0nb91a4dvubufEmtOU8WxOoyH4CBsqScnvMsU_VpxEHFrUdhslgQozss3uz2PRc",
     "1GTRUAEK2TZ325812": null,
     "1GTRUAED6TZ278821": null,
     "3GTPHAED2TG495245": null,
-    "1GTPHAED5TZ462921": null,
     "3GTUUAED6TG512904": null,
     "3GTUUAED4TG512481": null,
     "1GTPHAED6TZ462975": null,
-    "3GTUUBET6NG636638": "https://www.carfax.com/vehiclehistory/ar20/SidO545kXkrlfkGd6e5IW5LC7EBRJ7lZqQG1TJUcqg5BQL0nsU_nE9hsIytsBXxCOiG7SWR2qrB-7KfAN0-srUKrqGFcT9nCE9g",
-    "3GTU9BET2MG337549": "https://www.carfax.com/vehiclehistory/ar20/cxOrK88TkKpPiid6dHtRz6E-J12hZUpyQPBzSvE7ei1AKd2w2Iqe13HFBseA-GLIKCwmmpVlglDg_teOymbw_7IOHN_AvPN8a2Y",
+    "3GTUUBET6NG636638": "https://www.carfax.com/vehiclehistory/ar20/9Nsou3gHDenxaiCadLlGkGkdqNeEDE43lfRgOITD07yNoJis2xozzeD0mI0Z9kys3RfsudjOAzd8s8pOt1dJKNKzLD-TSEehZj8",
+    "3GTU9BET2MG337549": "https://www.carfax.com/vehiclehistory/ar20/BRAR5E49Z4d125Vz1wb4Sb9vkDVPxferEdusgIip8p8g9rtt1KQb-MqTG_m84eGJf0guOgpK5QIPQa8dNJo4UU0GPrcLx_lc8RI",
     "3GTPHDE84TG222134": null,
     "3GTPHDE8XTG227676": null,
     "3GTUUDE81TG524768": null,
     "3GTPHDE87TG522122": null,
     "3GTUUDE83TG524772": null,
     "1GTUUDED3TZ201416": null,
-    "3GTUUDED8SG246141": "https://www.carfax.com/vehiclehistory/ar20/YN2QHeeQySALXGyLo6BwFWigBwFYBrpmBKqgtjz4J5Dw1qHPuMSj99Ax58TCCl0K1kW6IKmqiOdzL1pU8xKjGU6WHC1Dj3JKfS0",
-    "3GTUUDEL9PG281060": "https://www.carfax.com/vehiclehistory/ar20/ILpIMInhYSDapbw5mux5O2qxsrWyN_-U4t8_V5SPmtAvQnv4YcznOg90WT5gtIb1Fu7swGDjJH-HuDR7VacxP_E__nWuCE9A-M4",
-    "3GTUUDE82PG285981": "https://www.carfax.com/vehiclehistory/ar20/6mwy0d_fJnt3LheZzCDSmwIAd_EPXLf1Uw7t8GWgSExECHMYJjc-PmfddzwbGQWAMYEp7rS08BMmDUYCoMoFUD8VVzZYRZduLGE",
+    "3GTUUDED8SG246141": "https://www.carfax.com/vehiclehistory/ar20/vpECXyyfVFrXgxodhuTk2yO5LaUWp9ytqeFRFn2j6H5erSSmuPekB75hie78mSSx0h1BPNyWMXBIeXwq72Df7ZLraChouangJ0Q",
+    "3GTUUDEL9PG281060": "https://www.carfax.com/vehiclehistory/ar20/44lpIUe7td2tMNcgAphR66544e56yBpHe-i8vNg7wEhdrVlCaB-R_W22zQ-aYcVagi77RATnJtGiLBMbQcJVXZY47MYorEnh7SQ",
+    "3GTUUDE82PG285981": "https://www.carfax.com/vehiclehistory/ar20/R-hfSiEyH5dAdFiuBGX5Z1dk8_y6WCQ2q6Sk09ayyB6aymsaRRdAu2kg8P9za3E9Txv1oMaKX_pq1hTYM5xtX4RRF_l81Hpi1Xk",
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": "https://www.carfax.com/vehiclehistory/ar20/pin7G6rnLcpp9m7tW3fPHoeytskCc-fDkrbzJEPvaHuXgNA82k21krZwAocFD2ctSFlCO7XIryIIAkIE0vixdAUerSiSGRYgdTM",
     "1GT4URE78TF445944": null,
     "1GT4UREY2TF390013": null,
     "1GT4UREY7TF432823": null,
@@ -6051,12 +5782,12 @@
     "1GT4UYEY6TF393944": null,
     "3GKALZEG9VL225229": null,
     "3GKALUEG1VL271172": null,
-    "3GKALMEG3TL427970": "https://www.carfax.com/vehiclehistory/ar20/76egwPnkLIrWv9nK19G9NV0Lac1IVgOGUEjiZ0H3U6zEEQo7GWVR8TQYBnSnXdLOPvM3WIydJmVSgroLtdQlRW07ABbM3QEPYOQ",
+    "3GKALMEG3TL427970": "https://www.carfax.com/vehiclehistory/ar20/e5CL0_yqlQE7yc13i8pPxdiCu6oqBBk3OkDoeV-ml9E42Bj3G26MucDaJpLxlCPdvwXjluQlTn1eJalAVCHEVf5Va4syRNKiM2E",
     "1GKS2DKL5VR169326": null,
     "1GKS2DKL1TR474237": null,
     "1GKS2DK88TR448438": null,
     "1GKS2BKD3VR130425": null,
-    "1GKS2BKD1NR355555": "https://www.carfax.com/vehiclehistory/ar20/j_UiInSvvXkHVdeIrMJ4ulS-KVp_TxaoEh9yX0nThP3K2URqTB86UUGO2-bESHvwUT-dKIe-ojsQh3keSw0Fs1jFqdOrum2SIwI",
+    "1GKS2BKD1NR355555": "https://www.carfax.com/vehiclehistory/ar20/jz1XEKM3fqy9aIC8hejHppOgRBHf2IzS8_7YUEnPM-8lfbDewk8_LVcbslKHmeJX0icYJ2FvUFZwn8jjVZRTp7mJJuTKUYDZ5xU",
     "1GKS2BKD5MR478029": null,
     "1GKS1JKL7TR339975": null,
     "1GKS2JKL1TR310825": null,
@@ -6067,44 +5798,41 @@
     "1GKS2JKL8TR281016": null,
     "1GKS2JK80TR448691": null,
     "1GKS2GKD2TR211457": null,
-    "1GKS1GKD0PR349281": "https://www.carfax.com/vehiclehistory/ar20/3vFNzgSXraRlsfbBC52LoWrKXN7BLfLVoXf8IxEx-owGWK98ZjecW7JOEpUnr1faPGiJ9glpt057cpCRH_GmtLYAxb4sM6XbZ-k",
-    "3GTUUPE87VG138716": null,
-    "3GTUULEN9VG125478": null,
-    "3GTUULEN4VG125470": null,
+    "1GKS1GKD0PR349281": "https://www.carfax.com/vehiclehistory/ar20/xzpK7Ilf3buR6xrxdTwg4ccY8-KHRCGascuHJdXsJQ4mOoOt7X2bnkuhRA4NXv55trIUtcbtWSjgOyWcSSw5-cWHIHR5ZAQHXtI",
     "1GT4UPER5VF122573": null,
-    "1GYFZDR43PF110295": "https://www.carfax.com/vehiclehistory/ar20/moxEGEulB-Fq2q_DNlyehaXVPQQwcrH1q3bIoG36MWJp1ApGLZ7ttuNGgKzdDlbNkCsmNJ6of5Zvo39Bfgjv1puBGT2urZeeT4Y",
-    "1GYKPHRS2PZ111186": "https://www.carfax.com/vehiclehistory/ar20/CYuNDVwlKH67UCVYg5wGFE6dpqxug9YYzGLChTJLRJ5asMGoQlXa77yYpD0a1A0m1H90_j5vQ8NOexZVRL_vSYbTuWjfS8T3EM8",
-    "1G1FZ6S06P4185800": "https://www.carfax.com/vehiclehistory/ar20/AE7gTpnAO-7tsB5gEToTLlMwBb20WrzPfi3c7tjwh8EgcMUX75LCSiNjQH9nTnrMn0mQNlC2DYt_4eiEnz8coMyGAyXpKKkQIg4",
-    "1GCPABEK7PZ204527": "https://www.carfax.com/vehiclehistory/ar20/7z4xCR20i7le3oDP-ilnMjNxUdhEefY3X9Y6iegF0p7rxn-nShCFqFPE0YLthJT8Nuoi9mhz_W9sJmJtRgW-cKwywt0pepJAAko",
-    "1GCUDJED3RZ386610": "https://www.carfax.com/vehiclehistory/ar20/Ya_Qdcd67eFAx98poTwGWBqPIFmcCALF2e4Ypf8DKat43b-6411ftbgOfm1pxhkQaWKtBOiE4zAYedV5DsSDFAdt9mts9tauuEo",
-    "3GCPYFED7MG289501": "https://www.carfax.com/vehiclehistory/ar20/6yXJxc623MDMPFB6RrLHIbh0hJeYnHZzFLpQgnjI4_YXkTtEQTgc0RNzyjFHgda1IZCjGHyMf13CLwYRXGk9BgJHi7B8Ivl-M-g",
-    "3GCUYGED3LG208114": "https://www.carfax.com/vehiclehistory/ar20/hOpe6SpO6ZXfXSEsOjwQUacEKS9_3dxtR_JIZSz4a8KzMzfVnOZ2oS7prSGXOmtTP6febFsKGHVFgVXJrOMxcuABJEI3JZ-zE5c",
+    "1GYFZDR43PF110295": "https://www.carfax.com/vehiclehistory/ar20/3qhUIyvmHYfzyHpvNKO7RrUN7oHpeSkVKOLxAnvJnv12u8uxg4bf0HlXbiDtNP0IzLzOP2zSAo-xKBtxQlVoB4vrojkxGKFsDs8",
+    "1GYKPHRS2PZ111186": "https://www.carfax.com/vehiclehistory/ar20/c8egVh2CgDRKBbhtjDeOmMWcbc-ZTc8U-4P0iA874R0TtgBOf-OA8HBwn7l5ts0IdmMhCddmCt1ZmdHVJJZqD3zYu6aoMgS4U4s",
+    "1G1FZ6S06P4185800": "https://www.carfax.com/vehiclehistory/ar20/0WyrYWviT0d4MFFqSNaNMcyFubjWqEYr32zGK5rMx0SMt6jzrfZGX2MBdnyKxE9wCOyV38R53GNFjQ1TMG88lEpdH4nqXZoS6D8",
+    "1GCPABEK7PZ204527": "https://www.carfax.com/vehiclehistory/ar20/aD5Hxe4Jyp_tQooRFt60awWhw2IZ-n29M79rBZlo-zexT1QHE3UpvXuoVgX7k4QQJMGrjLSzopr5pCSnFS-W8ibWxB5Y_0JGASQ",
+    "3GCPYFED7MG289501": "https://www.carfax.com/vehiclehistory/ar20/hxMJhj2IpYZmb7ebHDpeA0N6SspObBF6YPt09RElbKsjz6G56lAkR-SDN2tF3MuggfFnFOo2jNygH9yoJsrloBD6_y6xZbCoHiE",
+    "3GCUYGED3LG208114": "https://www.carfax.com/vehiclehistory/ar20/XSO_zxyU90QL7T8Kz--lzHr5-HfWb4s_HFJFygDhyNz978pK84hWw3zQJ-qfFQb2xAUZK6zDDecLqY-qLTXmtnz_KOupBTEomsQ",
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
-    "2C3CDZFJ3PH596723": "https://www.carfax.com/vehiclehistory/ar20/pFp6lPMtT-pzvCTaMwxymkVvB8asy_APczDrviBzoisxKFvHChOXiWRS9MpVhmZyxWA0OudwHLSXIMYBUomBhIxKMbVFcN5VpCE",
+    "2C3CDZFJ3PH596723": "https://www.carfax.com/vehiclehistory/ar20/DXFodRBAO1WrnVWZ5EzVywBGZwkvn0ZUw6diCstc6p2D1ZSRkNYisCrRxrgowlCkiT5PImYXCV3Z2GiegxCaL4vlGcFof-mIACQ",
     "1FMSK7DH4MGA49030": null,
     "1FM5K7D98FGB23400": null,
-    "1FTEW3LP2SKE13219": "https://www.carfax.com/vehiclehistory/ar20/PI3H2h3eZT1EWp6qzhZmonmCqPxKdpNv5qlKOSgIDN7GqwJPK02tbooULEsNOhz0wGRZ-ymu_34rd-Vn7ZJ4ePnptNgyE3CtnDA",
-    "1FT8W2BM8PEC97271": "https://www.carfax.com/vehiclehistory/ar20/x4n6FLtGGRBSHtdOSomM3s9Sbm_yC2JmrtDerOmYdd0uyQelGagzx0X3NCDgCE1PDwvDNjleDRrVUeHIWDlRJRzWgZrBT3ih_-8",
-    "1FA6P8CF0S5408126": "https://www.carfax.com/vehiclehistory/ar20/sjIgDl2egR83-w_12rWEXh044XmZFdwjNl6bnXX0Hi5slvs2BgHdU_IKcHhz_oYFtlNnikfaYgTQH8dgBRlk4upnOyn3PHBKPRU",
-    "7FARW1H75ME017529": "https://www.carfax.com/vehiclehistory/ar20/2FS7qIA-pHVeBoalyowkQsAXwDN0TafX90t7eTLsP-l-LWAYGiLrXcgCg31czOWAiVNK0fQhinW6cCy5Nc-HwJHL4eESjrwZBx0",
-    "5XYZW4LA0HG503065": "https://www.carfax.com/vehiclehistory/ar20/2Y9lwwO28wO--PAnoIFvh5cvR0akJglsHDnCg_6qp4-y4tpCNNZ9JDnVrwAio1ioJDgBAdoaTFGxd7twHHifJ1n4YDS0DlaXcxM",
-    "1C4RJFBG8FC861984": null,
-    "1C4RJJEG6P8771560": "https://www.carfax.com/vehiclehistory/ar20/m4_wOlV5Dgkkep1h-c4DD64TkOOHPiAV4kIuv-_LIqZ_l_HQldtHsrqmhKNaAb0_wHwMjNZqzAPU5H98F7q5mxLoOGBKoqtY1wU",
-    "1C4RJXU69RW232957": "https://www.carfax.com/vehiclehistory/ar20/Wsm2-A8I0gty1Rmbu814Xm6L6OehurPjrUBU04YnOvKxir8u1oSU9QhLdRbtxuA5X-uvOlAQ4ALKU9PbrlFZY0hCKE2DNbBg35s",
-    "1C4BJWDG8HL528234": "https://www.carfax.com/vehiclehistory/ar20/Ye37x7_8F80PddIcrQuflwUGnxBOAq3eUjPa5es53D7EwHuoGTSSf48_khJQ8M7iRb0GW1fguxjtsp686ZGjGNvs1dU5fd68cdw",
-    "5XYP64GC4RG447510": "https://www.carfax.com/vehiclehistory/ar20/FKSrTONiT2wSf5mtzx1yPj0r-x_OidF0HgOa5WI2ke5tAXiSzfSj4zJcBgchu4wOd0IfQj_djcOd-d_0NRAHjXkeVWJl1qd-FuU",
-    "JTJYARBZ7K2152085": "https://www.carfax.com/vehiclehistory/ar20/f8p3Mna5V0K8p3blqczKY6ljFqr-tB7WZD9TQxA9wehU5yAvxbzttgb-iTAUqmVBt4DqXPHscPKtCeZlA_dKvWFgrTjAjkFXoj0",
-    "JM3KFBBM7P0255121": "https://www.carfax.com/vehiclehistory/ar20/M0p7Gu6tIeLkkqGmyrkVNnUJR8nQDML_5lMsZtbws-MaqNCHV8Z3RpusqzOPzfk2VSNvuupmj_VbyXT2GacquVDrRM85xC9NrfY",
-    "JM3KKEHC0R1115761": "https://www.carfax.com/vehiclehistory/ar20/O_EV4bTl64L6aOeBZhml1z5XVAULQ5CfioOyO9DbIz46-YsncXYVf_g4Mr_yD6mF7bO-M8mh2mlroaIRgmiOnSG2o9f6iZ38yTs",
+    "1FTEW3LP2SKE13219": "https://www.carfax.com/vehiclehistory/ar20/f3JU70hZgllcftBTOe9xmsIBo8nE5NwCbBhs47pw1tRdjD28cXBD9S8WvjJTb5HkmOABuN8I-zhF1EdISKVwEUl4dg_IyutDnek",
+    "1FT8W2BM8PEC97271": "https://www.carfax.com/vehiclehistory/ar20/b4ZhGCO-Yt1VthCMbcLtLYPmznF93jYViMaOpjkaybHtM-Zc4vj2Yv3YMB30Kchhw7Ffii42hEUOj9mWlRU3UpePGu-UkEGqECA",
+    "1FA6P8CF0S5408126": "https://www.carfax.com/vehiclehistory/ar20/SdJanm0WJxXN5JF8Rw2cigjP-nfKkAeRZoppn4rCl_c7Yre8GvSmeq7csxcEV0RmYOBvEcT34ZLuDrBCsagNbRiKYBkmbCB4UbA",
+    "7FARW1H75ME017529": "https://www.carfax.com/vehiclehistory/ar20/gGzGrkA5fk9sp12-2gUisTuebILFYCHD49eRVCmRfFRR27cy21iE14lgiq5RUcrHpWaqxDoO3bhD_4_as3QdFcEwLfkQxAgznLg",
+    "5XYZW4LA0HG503065": "https://www.carfax.com/vehiclehistory/ar20/h7bLfMqMeUwUP8CI8pXanHR5Xdy2FiFXiFGk0NC1rD6vfpnPj_aiy6ML-QLdKOAGEyCfaJXfBGWG0EdnEZzjb_5MtCtDKz7iEsc",
+    "1C4RJFBG8FC861984": "https://www.carfax.com/vehiclehistory/ar20/lYVF9FQcg6wPCJTnD-WecqYf59nDG-xBKMDhJOJJAwO4GxnV3yQIDZURveC0owE9Y6CwRFsQGreCS41uQ8_mLOCaINlytCYLO5w",
+    "1C4RJJEG6P8771560": "https://www.carfax.com/vehiclehistory/ar20/eKMDuJQJQ7r1FvT-eB7sW1MVzpKtcdV8vZJiYE5EjEkXo24jaHdv2CKfsuBowNDy0sEjGMst_gOrB2VSyUHauO14c69vHMnJyW4",
+    "1C4RJXU69RW232957": "https://www.carfax.com/vehiclehistory/ar20/Yogh4KLfwaU1GTx42ZLjW8LbnPJ_U0FXELNF5hdYQNe76xSXURyNxCqd3A6b5InuFkxYzymic6DheuJhViNxuRUI7Ei_SnILpqs",
+    "1C4BJWDG8HL528234": "https://www.carfax.com/vehiclehistory/ar20/YZVlCuZxngXglY0dhrIM5Pb60Y39UmhTehT7paWUPbjEEVAxDqvq2CYUv8vGxctBrTlOenl1wos0OjGRD_pb47pE7a3mzEsZsQ4",
+    "5XYP64GC4RG447510": "https://www.carfax.com/vehiclehistory/ar20/6t-NaHbGp6XUXDv9Q-RmXrOX-Vt5Fa376ITG8DrX7Yhi7Ki_z-ZLWgLVWUCqiOR5g6I0lr749yBOGT5PWrPPbFC6_FG4bATA06I",
+    "JTJYARBZ7K2152085": "https://www.carfax.com/vehiclehistory/ar20/jH3bJ-m4MJWgbT36OHPIR6Mco3dFT_4juXGKLzlyj8RO-OURQCU3ifGS5gci7H4TbnQ-nCm4JvX6IPNq1XZaLViBlUeZXVAcNj0",
+    "JM3KFBBM7P0255121": "https://www.carfax.com/vehiclehistory/ar20/8pl05QQxiDLFVp073ldrz-dnVSx-dnzVY3pC7feE7Cjeg-uNKmjNr7VYMKFHBaVMZhIwlHi7xBhXC3X3ogDpXddYBFximXndz2M",
+    "JM3KKEHC0R1115761": "https://www.carfax.com/vehiclehistory/ar20/x4hJ5JQSyCuzq_lv3ShPJMMzlnACpNg20EglSMVvaGk0Xw-cxyzgfl-9nObNNjF9wwedRtNDZXD-dAy92rSQfaTYk8rqKVxQm1c",
     "W1NYC7HJ9LX344401": null,
-    "JN8AY2CD1M9662392": "https://www.carfax.com/vehiclehistory/ar20/WGoU9ZvU1C9WoNfmaH-gZ67uL_2riJiiAoDyRDb2_IKg9ZzIe-tPHg67jISXV_W6drdMGu_ObeZWMJeF3PrI3yqWYElfGuEvPN0",
-    "JN8AY2BA1P9406023": "https://www.carfax.com/vehiclehistory/ar20/vxwFqoidM13_iWl5_d_dCUl0rFRrma3dnh1yYYAbCJiF1PRcKHXxmB5Hoem3Yc7IAW7TIXC-Vl7Oh7GsbuhjPREMIVOHYfCuHuY",
-    "5N1DR3BA4SC205221": "https://www.carfax.com/vehiclehistory/ar20/s3p5JbfsGLU2yUM6Qam652UZeVgLrdTRj50e_w1TsULerIVFVyhRutFNu_BQDDO515GILcvNa3yNmaz7rlf9wOEGoQ59iRetwfM",
-    "3N1CN8EVXSL833282": "https://www.carfax.com/vehiclehistory/ar20/nXD9SEDdKLzJ-o6aitw6u0kJq02gwI26H1mHsPOlNEFY12hbJphCxrZUlGX_WShcMHp8LMqHcqnYqDTwJzhT6ky1c7od7S_qfko",
-    "1C6RREFT7NN143072": "https://www.carfax.com/vehiclehistory/ar20/d4Lir0-8vW_3B2jY0GIa5WqQFugSvpM09kFB1SIBiv2rR9Gm_9mVSiD35LAcTBoLpWBFoFc2-ix6Oavg0DX4PQj4BN6LNiD1ejc",
-    "4T1G11AK2LU925325": "https://www.carfax.com/vehiclehistory/ar20/FvVayCXYhVtw9D3bbAvDwkHqZbX6rEDKgClKLixhg9myZacvR-vvvKtV9HeY6C-rmc8PXalowj1uyuP-6s1VJ775pkSCpx59KHg",
-    "1V2FR2CA6MC545963": "https://www.carfax.com/vehiclehistory/ar20/7izmJmjTgGyHHUVFhIKwASiPo-P8sY9pGGnFkIushlumdumWTWo8pPMybN_9dfizeA41S9fyEv4Lwl306BGot6GAdRHvjjR_zQQ",
-    "YV4062PF2R1189338": "https://www.carfax.com/vehiclehistory/ar20/gc7ghuhTwJIiYm_EuIDLSd4D_fmURiSrbqiIdc2vC06hakoYA0jQ8hHUz423S8EpZIjktoaDHc4Xv4wyN9SGGTIE2FC4IvwfKPM"
+    "JN8AY2CD1M9662392": "https://www.carfax.com/vehiclehistory/ar20/uHfwoaYLbrixyOu306JzKFf59dnYwvEqaovosu1kMDpBx_FVDzdoeE18H3anxs2AhKeRZWscDyZ2U2e2SlHCRtiyjCvGgZchsXA",
+    "JN8AY2BA1P9406023": "https://www.carfax.com/vehiclehistory/ar20/k8u-BOYmAFK9s4j-hhzu7LbgxXvCohNt8cC8aoX1vILNBvjMXDAWezw8xsWY1IgGTEJzhYSpzvxa6kO3rf90BLILJ3QYyd7rIXk",
+    "5N1DR3BA4SC205221": "https://www.carfax.com/vehiclehistory/ar20/rknPCHeQJYwZNNK5QcdKW-DlHHO9cVDlRfH8usrwWnQPb3N5wXajQcqAfpLNdNLE6vT9XTfmcLaHgOPJtc0vD9pvnW3kSk-1g7k",
+    "3N1CN8EVXSL833282": "https://www.carfax.com/vehiclehistory/ar20/yKxT9JcwmUJBpscFyicWb0Ns9jBvetUM0Omm9S_AYQAsR1RqestwgYf7KWX-GqX3F2860M6LX-5ChHxXRHRV9BO-soYZbn-BUdI",
+    "1C6RREFT7NN143072": "https://www.carfax.com/vehiclehistory/ar20/cvZ1R6TcMQBxLRL7dCb1brR7lHgnmTuuJ5JEcxWi0VOa1uY2Rgwk823vX-6xWon99P0tGNjL5-DvCXVv4iYKnfYH7-HDxPAXqiU",
+    "4T1G11AK2LU925325": "https://www.carfax.com/vehiclehistory/ar20/H7CGxTXSTpNIQHk9Xd85BmJ0LCZJpRQLZ3g-yoiVByst5oKcbXt0jwAgpizZ2dmXdralKTIu33FyvZX-ValMqPXbZGj6zDbwjM8",
+    "1V2FR2CA6MC545963": "https://www.carfax.com/vehiclehistory/ar20/YYb0QKg_CBsGKApcVGrKbRE2iHEDrHG2Lws57pUzXJ4Q4BR7pi5YSH6ibvojKBu_XA7H_FbwujJpxe0FxRZz-kuJkoETz7G361U",
+    "YV4062PF2R1189338": "https://www.carfax.com/vehiclehistory/ar20/IO-urB4WdTSk9Hkt7GiFbfhEX5wiq9x_bAE4-jT-cfVbMP0rBRsBWySAAYvi21L_JM3tH1r7rls__FQlulsNiXStY_kLAoc9EtQ"
   },
   "certified": {
     "5GAERCKS9VJ110754": false,
@@ -6126,7 +5854,6 @@
     "KL4AMBSL0TB203274": false,
     "KL4AMCSL8TB170188": false,
     "KL4AMCSLXTB205314": false,
-    "KL4AMCSL1TB214953": false,
     "KL4AMCSL1TB128302": false,
     "KL4AMBSL1RB163344": false,
     "KL4AMESL3TB130676": false,
@@ -6154,7 +5881,6 @@
     "KL47LCEP8TB328427": false,
     "KL47LAEP3TB304640": false,
     "KL47LAEP9TB120190": false,
-    "KL47LAEP9TB318204": false,
     "KL47LAEPXTB318406": false,
     "KL47LAEP3TB318392": false,
     "KL47LAEP2TB318237": false,
@@ -6197,7 +5923,6 @@
     "1GTUUCE89TZ545734": false,
     "1GTPHCE85TZ545618": false,
     "1GTUUCE82TZ545610": false,
-    "1GTUUCE83TZ545700": false,
     "1GTPHCE89TZ548621": false,
     "1GTPHCE8XTZ548322": false,
     "3GTUUCED4TG525775": false,
@@ -6211,12 +5936,10 @@
     "1GTUUCE88TZ511767": false,
     "1GTUUCE81TZ511996": false,
     "3GTUUCED9TG522385": false,
-    "1GTPUJEK0TZ415029": false,
     "1GTUUCED7RZ156564": false,
     "1GTRUAEK2TZ325812": false,
     "1GTRUAED6TZ278821": false,
     "3GTPHAED2TG495245": false,
-    "1GTPHAED5TZ462921": false,
     "3GTUUAED6TG512904": false,
     "3GTUUAED4TG512481": false,
     "1GTPHAED6TZ462975": false,
@@ -6232,7 +5955,6 @@
     "3GTUUDEL9PG281060": false,
     "3GTUUDE82PG285981": false,
     "1GT4UPEY7TF316221": false,
-    "1GT49PEY2RF312734": false,
     "1GT4URE78TF445944": false,
     "1GT4UREY2TF390013": false,
     "1GT4UREY7TF432823": false,
@@ -6272,17 +5994,14 @@
     "1GKS2JK80TR448691": false,
     "1GKS2GKD2TR211457": false,
     "1GKS1GKD0PR349281": false,
-    "3GTUUPE87VG138716": false,
-    "3GTUULEN9VG125478": false,
-    "3GTUULEN4VG125470": false,
     "1GT4UPER5VF122573": false,
     "1GYFZDR43PF110295": false,
     "1GYKPHRS2PZ111186": false,
     "1G1FZ6S06P4185800": false,
     "1GCPABEK7PZ204527": false,
-    "1GCUDJED3RZ386610": false,
     "3GCPYFED7MG289501": false,
     "3GCUYGED3LG208114": false,
+    "1GNSCCE07BR401254": false,
     "1GNSKPKD3RR100895": false,
     "2C3CDZFJ3PH596723": false,
     "1FMSK7DH4MGA49030": false,
@@ -6330,7 +6049,6 @@
     "KL4AMBSL0TB203274": null,
     "KL4AMCSL8TB170188": null,
     "KL4AMCSLXTB205314": null,
-    "KL4AMCSL1TB214953": null,
     "KL4AMCSL1TB128302": null,
     "KL4AMBSL1RB163344": null,
     "KL4AMESL3TB130676": null,
@@ -6340,7 +6058,7 @@
     "KL4AMDSL3TB157998": null,
     "LRBFZSR49TD012936": null,
     "LRBFZSR45TD040412": null,
-    "LRBFZSR41TD012204": "2026-12-31T17:00:04.170Z",
+    "LRBFZSR41TD012204": "2027-01-01T12:00:03.330Z",
     "LRBFZSR48TD108945": null,
     "LRBFZSR49TD108680": null,
     "LRBFZSR43TD108464": null,
@@ -6357,8 +6075,7 @@
     "LRBFZPR48TD108604": null,
     "KL47LCEP8TB328427": null,
     "KL47LAEP3TB304640": null,
-    "KL47LAEP9TB120190": "2026-12-31T17:00:04.170Z",
-    "KL47LAEP9TB318204": null,
+    "KL47LAEP9TB120190": "2027-01-01T12:00:03.330Z",
     "KL47LAEPXTB318406": null,
     "KL47LAEP3TB318392": null,
     "KL47LAEP2TB318237": null,
@@ -6379,20 +6096,20 @@
     "1GKENKKS9VJ156951": null,
     "1GKENKKS0VJ156269": null,
     "1GKENKKS3TJ125370": null,
-    "1GKENKKS3TJ326699": "2026-12-31T17:00:04.170Z",
+    "1GKENKKS3TJ326699": "2027-01-01T12:00:03.330Z",
     "1GTP1BEK6T1290955": null,
     "1GTP1BEK4T1322768": null,
     "1GTP1BEK4T1295524": null,
     "1GTP1BEK7T1331318": null,
     "1GTP1BEK6T1332900": null,
-    "1GTP1BEK9S1230599": "2026-12-31T17:00:04.170Z",
+    "1GTP1BEK9S1230599": "2027-01-01T12:00:03.330Z",
     "1GKB0RDC7RU104478": null,
     "3GTUUPEM9VG105164": null,
     "3GTUUPE80VG107548": null,
     "3GTUUPEMXVG104461": null,
-    "1GTUUEE80TZ214455": "2026-12-31T17:00:04.170Z",
+    "1GTUUEE80TZ214455": "2027-01-01T12:00:03.330Z",
     "3GTP9EEL7MG410526": null,
-    "3GTP9EEL9LG155585": "2026-12-31T17:00:04.170Z",
+    "3GTP9EEL9LG155585": "2027-01-01T12:00:03.330Z",
     "1GTPHGE89TZ544639": null,
     "1GTPHGE87TZ544915": null,
     "1GTUUGE86TZ466285": null,
@@ -6401,7 +6118,6 @@
     "1GTUUCE89TZ545734": null,
     "1GTPHCE85TZ545618": null,
     "1GTUUCE82TZ545610": null,
-    "1GTUUCE83TZ545700": null,
     "1GTPHCE89TZ548621": null,
     "1GTPHCE8XTZ548322": null,
     "3GTUUCED4TG525775": null,
@@ -6415,16 +6131,14 @@
     "1GTUUCE88TZ511767": null,
     "1GTUUCE81TZ511996": null,
     "3GTUUCED9TG522385": null,
-    "1GTPUJEK0TZ415029": null,
-    "1GTUUCED7RZ156564": "2026-12-31T17:00:04.170Z",
+    "1GTUUCED7RZ156564": "2027-01-01T12:00:03.330Z",
     "1GTRUAEK2TZ325812": null,
     "1GTRUAED6TZ278821": null,
     "3GTPHAED2TG495245": null,
-    "1GTPHAED5TZ462921": null,
     "3GTUUAED6TG512904": null,
     "3GTUUAED4TG512481": null,
     "1GTPHAED6TZ462975": null,
-    "3GTUUBET6NG636638": "2026-12-31T17:00:04.170Z",
+    "3GTUUBET6NG636638": "2027-01-01T12:00:03.330Z",
     "3GTU9BET2MG337549": null,
     "3GTPHDE84TG222134": null,
     "3GTPHDE8XTG227676": null,
@@ -6432,11 +6146,10 @@
     "3GTPHDE87TG522122": null,
     "3GTUUDE83TG524772": null,
     "1GTUUDED3TZ201416": null,
-    "3GTUUDED8SG246141": "2026-12-31T17:00:04.170Z",
-    "3GTUUDEL9PG281060": "2026-12-31T17:00:04.170Z",
-    "3GTUUDE82PG285981": "2026-12-31T17:00:04.170Z",
+    "3GTUUDED8SG246141": "2027-01-01T12:00:03.330Z",
+    "3GTUUDEL9PG281060": "2027-01-01T12:00:03.330Z",
+    "3GTUUDE82PG285981": "2027-01-01T12:00:03.330Z",
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": "2026-12-31T17:00:04.170Z",
     "1GT4URE78TF445944": null,
     "1GT4UREY2TF390013": null,
     "1GT4UREY7TF432823": null,
@@ -6459,12 +6172,12 @@
     "1GT4UYEY6TF393944": null,
     "3GKALZEG9VL225229": null,
     "3GKALUEG1VL271172": null,
-    "3GKALMEG3TL427970": "2026-12-31T17:00:04.170Z",
+    "3GKALMEG3TL427970": "2027-01-01T12:00:03.330Z",
     "1GKS2DKL5VR169326": null,
     "1GKS2DKL1TR474237": null,
     "1GKS2DK88TR448438": null,
     "1GKS2BKD3VR130425": null,
-    "1GKS2BKD1NR355555": "2026-12-31T17:00:04.170Z",
+    "1GKS2BKD1NR355555": "2027-01-01T12:00:03.330Z",
     "1GKS2BKD5MR478029": null,
     "1GKS1JKL7TR339975": null,
     "1GKS2JKL1TR310825": null,
@@ -6475,44 +6188,41 @@
     "1GKS2JKL8TR281016": null,
     "1GKS2JK80TR448691": null,
     "1GKS2GKD2TR211457": null,
-    "1GKS1GKD0PR349281": "2026-12-31T17:00:04.170Z",
-    "3GTUUPE87VG138716": null,
-    "3GTUULEN9VG125478": null,
-    "3GTUULEN4VG125470": null,
+    "1GKS1GKD0PR349281": "2027-01-01T12:00:03.330Z",
     "1GT4UPER5VF122573": null,
-    "1GYFZDR43PF110295": "2026-12-31T17:00:04.170Z",
-    "1GYKPHRS2PZ111186": "2026-12-31T17:00:04.170Z",
+    "1GYFZDR43PF110295": "2027-01-01T12:00:03.330Z",
+    "1GYKPHRS2PZ111186": "2027-01-01T12:00:03.330Z",
     "1G1FZ6S06P4185800": null,
-    "1GCPABEK7PZ204527": "2026-12-31T17:00:04.170Z",
-    "1GCUDJED3RZ386610": "2026-12-31T17:00:04.170Z",
-    "3GCPYFED7MG289501": "2026-12-31T17:00:04.170Z",
-    "3GCUYGED3LG208114": "2026-12-31T17:00:04.170Z",
+    "1GCPABEK7PZ204527": "2027-01-01T12:00:03.330Z",
+    "3GCPYFED7MG289501": "2027-01-01T12:00:03.330Z",
+    "3GCUYGED3LG208114": "2027-01-01T12:00:03.330Z",
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
-    "2C3CDZFJ3PH596723": "2026-12-31T17:00:04.170Z",
+    "2C3CDZFJ3PH596723": "2027-01-01T12:00:03.330Z",
     "1FMSK7DH4MGA49030": null,
     "1FM5K7D98FGB23400": null,
     "1FTEW3LP2SKE13219": null,
-    "1FT8W2BM8PEC97271": "2026-12-31T17:00:04.170Z",
+    "1FT8W2BM8PEC97271": "2027-01-01T12:00:03.330Z",
     "1FA6P8CF0S5408126": null,
-    "7FARW1H75ME017529": "2026-12-31T17:00:04.170Z",
-    "5XYZW4LA0HG503065": "2026-12-31T17:00:04.170Z",
+    "7FARW1H75ME017529": "2027-01-01T12:00:03.330Z",
+    "5XYZW4LA0HG503065": "2027-01-01T12:00:03.330Z",
     "1C4RJFBG8FC861984": null,
     "1C4RJJEG6P8771560": null,
-    "1C4RJXU69RW232957": "2026-12-31T17:00:04.170Z",
-    "1C4BJWDG8HL528234": "2026-12-31T17:00:04.170Z",
+    "1C4RJXU69RW232957": "2027-01-01T12:00:03.330Z",
+    "1C4BJWDG8HL528234": "2027-01-01T12:00:03.330Z",
     "5XYP64GC4RG447510": null,
-    "JTJYARBZ7K2152085": "2026-12-31T17:00:04.170Z",
-    "JM3KFBBM7P0255121": "2026-12-31T17:00:04.170Z",
-    "JM3KKEHC0R1115761": "2026-12-31T17:00:04.170Z",
+    "JTJYARBZ7K2152085": "2027-01-01T12:00:03.330Z",
+    "JM3KFBBM7P0255121": "2027-01-01T12:00:03.330Z",
+    "JM3KKEHC0R1115761": "2027-01-01T12:00:03.330Z",
     "W1NYC7HJ9LX344401": null,
     "JN8AY2CD1M9662392": null,
-    "JN8AY2BA1P9406023": "2026-12-31T17:00:04.170Z",
-    "5N1DR3BA4SC205221": "2026-12-31T17:00:04.170Z",
-    "3N1CN8EVXSL833282": "2026-12-31T17:00:04.170Z",
+    "JN8AY2BA1P9406023": "2027-01-01T12:00:03.330Z",
+    "5N1DR3BA4SC205221": "2027-01-01T12:00:03.330Z",
+    "3N1CN8EVXSL833282": "2027-01-01T12:00:03.330Z",
     "1C6RREFT7NN143072": null,
-    "4T1G11AK2LU925325": "2026-12-31T17:00:04.170Z",
+    "4T1G11AK2LU925325": "2027-01-01T12:00:03.330Z",
     "1V2FR2CA6MC545963": null,
-    "YV4062PF2R1189338": "2026-12-31T17:00:04.170Z"
+    "YV4062PF2R1189338": "2027-01-01T12:00:03.330Z"
   },
   "priceRetained": {
     "5GAERCKS9VJ110754": false,
@@ -6534,7 +6244,6 @@
     "KL4AMBSL0TB203274": false,
     "KL4AMCSL8TB170188": false,
     "KL4AMCSLXTB205314": false,
-    "KL4AMCSL1TB214953": false,
     "KL4AMCSL1TB128302": false,
     "KL4AMBSL1RB163344": false,
     "KL4AMESL3TB130676": false,
@@ -6562,7 +6271,6 @@
     "KL47LCEP8TB328427": false,
     "KL47LAEP3TB304640": false,
     "KL47LAEP9TB120190": false,
-    "KL47LAEP9TB318204": false,
     "KL47LAEPXTB318406": false,
     "KL47LAEP3TB318392": false,
     "KL47LAEP2TB318237": false,
@@ -6605,7 +6313,6 @@
     "1GTUUCE89TZ545734": false,
     "1GTPHCE85TZ545618": false,
     "1GTUUCE82TZ545610": false,
-    "1GTUUCE83TZ545700": false,
     "1GTPHCE89TZ548621": false,
     "1GTPHCE8XTZ548322": false,
     "3GTUUCED4TG525775": false,
@@ -6619,12 +6326,10 @@
     "1GTUUCE88TZ511767": false,
     "1GTUUCE81TZ511996": false,
     "3GTUUCED9TG522385": false,
-    "1GTPUJEK0TZ415029": false,
     "1GTUUCED7RZ156564": false,
     "1GTRUAEK2TZ325812": false,
     "1GTRUAED6TZ278821": false,
     "3GTPHAED2TG495245": false,
-    "1GTPHAED5TZ462921": false,
     "3GTUUAED6TG512904": false,
     "3GTUUAED4TG512481": false,
     "1GTPHAED6TZ462975": false,
@@ -6640,7 +6345,6 @@
     "3GTUUDEL9PG281060": false,
     "3GTUUDE82PG285981": false,
     "1GT4UPEY7TF316221": false,
-    "1GT49PEY2RF312734": false,
     "1GT4URE78TF445944": false,
     "1GT4UREY2TF390013": false,
     "1GT4UREY7TF432823": false,
@@ -6680,17 +6384,14 @@
     "1GKS2JK80TR448691": false,
     "1GKS2GKD2TR211457": false,
     "1GKS1GKD0PR349281": false,
-    "3GTUUPE87VG138716": false,
-    "3GTUULEN9VG125478": false,
-    "3GTUULEN4VG125470": false,
     "1GT4UPER5VF122573": false,
     "1GYFZDR43PF110295": false,
     "1GYKPHRS2PZ111186": false,
     "1G1FZ6S06P4185800": false,
     "1GCPABEK7PZ204527": false,
-    "1GCUDJED3RZ386610": false,
     "3GCPYFED7MG289501": false,
     "3GCUYGED3LG208114": false,
+    "1GNSCCE07BR401254": false,
     "1GNSKPKD3RR100895": false,
     "2C3CDZFJ3PH596723": false,
     "1FMSK7DH4MGA49030": false,
@@ -6738,7 +6439,6 @@
     "KL4AMBSL0TB203274": null,
     "KL4AMCSL8TB170188": null,
     "KL4AMCSLXTB205314": null,
-    "KL4AMCSL1TB214953": null,
     "KL4AMCSL1TB128302": null,
     "KL4AMBSL1RB163344": null,
     "KL4AMESL3TB130676": null,
@@ -6766,7 +6466,6 @@
     "KL47LCEP8TB328427": null,
     "KL47LAEP3TB304640": null,
     "KL47LAEP9TB120190": 23869,
-    "KL47LAEP9TB318204": null,
     "KL47LAEPXTB318406": null,
     "KL47LAEP3TB318392": null,
     "KL47LAEP2TB318237": null,
@@ -6809,7 +6508,6 @@
     "1GTUUCE89TZ545734": null,
     "1GTPHCE85TZ545618": null,
     "1GTUUCE82TZ545610": null,
-    "1GTUUCE83TZ545700": null,
     "1GTPHCE89TZ548621": null,
     "1GTPHCE8XTZ548322": null,
     "3GTUUCED4TG525775": null,
@@ -6823,12 +6521,10 @@
     "1GTUUCE88TZ511767": null,
     "1GTUUCE81TZ511996": null,
     "3GTUUCED9TG522385": null,
-    "1GTPUJEK0TZ415029": null,
     "1GTUUCED7RZ156564": 40977,
     "1GTRUAEK2TZ325812": null,
     "1GTRUAED6TZ278821": null,
     "3GTPHAED2TG495245": null,
-    "1GTPHAED5TZ462921": null,
     "3GTUUAED6TG512904": null,
     "3GTUUAED4TG512481": null,
     "1GTPHAED6TZ462975": null,
@@ -6844,7 +6540,6 @@
     "3GTUUDEL9PG281060": 34559,
     "3GTUUDE82PG285981": 39977,
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": 62978,
     "1GT4URE78TF445944": null,
     "1GT4UREY2TF390013": null,
     "1GT4UREY7TF432823": null,
@@ -6884,17 +6579,14 @@
     "1GKS2JK80TR448691": null,
     "1GKS2GKD2TR211457": null,
     "1GKS1GKD0PR349281": 36888,
-    "3GTUUPE87VG138716": null,
-    "3GTUULEN9VG125478": null,
-    "3GTUULEN4VG125470": null,
     "1GT4UPER5VF122573": null,
     "1GYFZDR43PF110295": 23977,
     "1GYKPHRS2PZ111186": 36513,
     "1G1FZ6S06P4185800": null,
     "1GCPABEK7PZ204527": 28577,
-    "1GCUDJED3RZ386610": 44997,
     "3GCPYFED7MG289501": 29588,
     "3GCUYGED3LG208114": 32997,
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
     "2C3CDZFJ3PH596723": 33569,
     "1FMSK7DH4MGA49030": null,
@@ -6923,182 +6615,173 @@
     "YV4062PF2R1189338": 41997
   },
   "msrpCheckedAt": {
-    "5GAERCKS9VJ110754": "2026-12-31T17:00:04.170Z",
-    "5GAERCKS3VJ155916": "2026-12-31T17:00:04.170Z",
-    "5GAERCKS1TJ395253": "2026-12-31T17:00:04.170Z",
-    "5GAERCKS4TJ395375": "2026-12-31T17:00:04.170Z",
-    "5GAERCKS0TJ396457": "2026-12-31T17:00:04.170Z",
-    "5GAEVCKS7TJ398072": "2026-12-31T17:00:04.170Z",
-    "5GAEVAKS5VJ133593": "2026-12-31T17:00:04.170Z",
-    "5GAERAKS4VJ121939": "2026-12-31T17:00:04.170Z",
-    "5GAERAKS9VJ119894": "2026-12-31T17:00:04.170Z",
-    "5GAEVAKS2VJ112040": "2026-12-31T17:00:04.170Z",
-    "5GAERAKS0VJ121825": "2026-12-31T17:00:04.170Z",
-    "5GAEVAKS9TJ190473": "2026-12-31T17:00:04.170Z",
-    "5GAEVBKS4VJ135969": "2026-12-31T17:00:04.170Z",
-    "5GAERBKSXVJ132935": "2026-12-31T17:00:04.170Z",
-    "5GAEVBKS8VJ132203": "2026-12-31T17:00:04.170Z",
-    "5GAERBKS9TJ178835": "2026-12-31T17:00:04.170Z",
-    "KL4AMBSL0TB203274": "2026-12-31T17:00:04.170Z",
-    "KL4AMCSL8TB170188": "2026-12-31T17:00:04.170Z",
-    "KL4AMCSLXTB205314": "2026-12-31T17:00:04.170Z",
-    "KL4AMCSL1TB214953": "2026-12-31T17:00:04.170Z",
-    "KL4AMCSL1TB128302": "2026-12-31T17:00:04.170Z",
+    "5GAERCKS9VJ110754": "2027-01-01T12:00:03.330Z",
+    "5GAERCKS3VJ155916": "2027-01-01T12:00:03.330Z",
+    "5GAERCKS1TJ395253": "2027-01-01T12:00:03.330Z",
+    "5GAERCKS4TJ395375": "2027-01-01T12:00:03.330Z",
+    "5GAERCKS0TJ396457": "2027-01-01T12:00:03.330Z",
+    "5GAEVCKS7TJ398072": "2027-01-01T12:00:03.330Z",
+    "5GAEVAKS5VJ133593": "2027-01-01T12:00:03.330Z",
+    "5GAERAKS4VJ121939": "2027-01-01T12:00:03.330Z",
+    "5GAERAKS9VJ119894": "2027-01-01T12:00:03.330Z",
+    "5GAEVAKS2VJ112040": "2027-01-01T12:00:03.330Z",
+    "5GAERAKS0VJ121825": "2027-01-01T12:00:03.330Z",
+    "5GAEVAKS9TJ190473": "2027-01-01T12:00:03.330Z",
+    "5GAEVBKS4VJ135969": "2027-01-01T12:00:03.330Z",
+    "5GAERBKSXVJ132935": "2027-01-01T12:00:03.330Z",
+    "5GAEVBKS8VJ132203": "2027-01-01T12:00:03.330Z",
+    "5GAERBKS9TJ178835": "2027-01-01T12:00:03.330Z",
+    "KL4AMBSL0TB203274": "2027-01-01T12:00:03.330Z",
+    "KL4AMCSL8TB170188": "2027-01-01T12:00:03.330Z",
+    "KL4AMCSLXTB205314": "2027-01-01T12:00:03.330Z",
+    "KL4AMCSL1TB128302": "2027-01-01T12:00:03.330Z",
     "KL4AMBSL1RB163344": null,
-    "KL4AMESL3TB130676": "2026-12-31T17:00:04.170Z",
-    "KL4AMESL2TB131611": "2026-12-31T17:00:04.170Z",
-    "KL4AMESLXTB073571": "2026-12-31T17:00:04.170Z",
-    "KL4AMDSL8TB328521": "2026-12-31T17:00:04.170Z",
-    "KL4AMDSL3TB157998": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR49TD012936": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR45TD040412": "2026-12-31T17:00:04.170Z",
+    "KL4AMESL3TB130676": "2027-01-01T12:00:03.330Z",
+    "KL4AMESL2TB131611": "2027-01-01T12:00:03.330Z",
+    "KL4AMESLXTB073571": "2027-01-01T12:00:03.330Z",
+    "KL4AMDSL8TB328521": "2027-01-01T12:00:03.330Z",
+    "KL4AMDSL3TB157998": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR49TD012936": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR45TD040412": "2027-01-01T12:00:03.330Z",
     "LRBFZSR41TD012204": null,
-    "LRBFZSR48TD108945": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR49TD108680": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR43TD108464": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR4XTD108848": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR48TD108735": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR45TD108420": "2026-12-31T17:00:04.170Z",
-    "LRBFZSR42TD108763": "2026-12-31T17:00:04.170Z",
+    "LRBFZSR48TD108945": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR49TD108680": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR43TD108464": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR4XTD108848": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR48TD108735": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR45TD108420": "2027-01-01T12:00:03.330Z",
+    "LRBFZSR42TD108763": "2027-01-01T12:00:03.330Z",
     "LRBFZME41SD018505": null,
-    "LRBFZPR4XTD035784": "2026-12-31T17:00:04.170Z",
-    "LRBFZPR41TD036967": "2026-12-31T17:00:04.170Z",
-    "LRBFZPR4XTD013865": "2026-12-31T17:00:04.170Z",
-    "LRBFZPR40TD105583": "2026-12-31T17:00:04.170Z",
-    "LRBFZPR45TD108592": "2026-12-31T17:00:04.170Z",
-    "LRBFZPR48TD108604": "2026-12-31T17:00:04.170Z",
-    "KL47LCEP8TB328427": "2026-12-31T17:00:04.170Z",
-    "KL47LAEP3TB304640": "2026-12-31T17:00:04.170Z",
+    "LRBFZPR4XTD035784": "2027-01-01T12:00:03.330Z",
+    "LRBFZPR41TD036967": "2027-01-01T12:00:03.330Z",
+    "LRBFZPR4XTD013865": "2027-01-01T12:00:03.330Z",
+    "LRBFZPR40TD105583": "2027-01-01T12:00:03.330Z",
+    "LRBFZPR45TD108592": "2027-01-01T12:00:03.330Z",
+    "LRBFZPR48TD108604": "2027-01-01T12:00:03.330Z",
+    "KL47LCEP8TB328427": "2027-01-01T12:00:03.330Z",
+    "KL47LAEP3TB304640": "2027-01-01T12:00:03.330Z",
     "KL47LAEP9TB120190": null,
-    "KL47LAEP9TB318204": "2026-12-31T17:00:04.170Z",
-    "KL47LAEPXTB318406": "2026-12-31T17:00:04.170Z",
-    "KL47LAEP3TB318392": "2026-12-31T17:00:04.170Z",
-    "KL47LAEP2TB318237": "2026-12-31T17:00:04.170Z",
-    "KL47LBEP4TB321551": "2026-12-31T17:00:04.170Z",
-    "KL47LBEP1TB316887": "2026-12-31T17:00:04.170Z",
-    "KL47LBEP4TB225631": "2026-12-31T17:00:04.170Z",
-    "KL47LBEP1TB226493": "2026-12-31T17:00:04.170Z",
-    "KL4AMDSL5TB351447": "2026-12-31T17:00:04.170Z",
-    "KL4AMESL7TB349530": "2026-12-31T17:00:04.170Z",
-    "KL4AMDSL4TB354839": "2026-12-31T17:00:04.170Z",
-    "KL4AMDSL6TB347326": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS4VJ183927": "2026-12-31T17:00:04.170Z",
-    "1GKENKKSXVJ138555": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS1VJ141179": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS1VJ141716": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS4VJ120522": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS3VJ126313": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS9VJ156951": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS0VJ156269": "2026-12-31T17:00:04.170Z",
-    "1GKENKKS3TJ125370": "2026-12-31T17:00:04.170Z",
+    "KL47LAEPXTB318406": "2027-01-01T12:00:03.330Z",
+    "KL47LAEP3TB318392": "2027-01-01T12:00:03.330Z",
+    "KL47LAEP2TB318237": "2027-01-01T12:00:03.330Z",
+    "KL47LBEP4TB321551": "2027-01-01T12:00:03.330Z",
+    "KL47LBEP1TB316887": "2027-01-01T12:00:03.330Z",
+    "KL47LBEP4TB225631": "2027-01-01T12:00:03.330Z",
+    "KL47LBEP1TB226493": "2027-01-01T12:00:03.330Z",
+    "KL4AMDSL5TB351447": "2027-01-01T12:00:03.330Z",
+    "KL4AMESL7TB349530": "2027-01-01T12:00:03.330Z",
+    "KL4AMDSL4TB354839": "2027-01-01T12:00:03.330Z",
+    "KL4AMDSL6TB347326": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS4VJ183927": "2027-01-01T12:00:03.330Z",
+    "1GKENKKSXVJ138555": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS1VJ141179": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS1VJ141716": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS4VJ120522": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS3VJ126313": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS9VJ156951": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS0VJ156269": "2027-01-01T12:00:03.330Z",
+    "1GKENKKS3TJ125370": "2027-01-01T12:00:03.330Z",
     "1GKENKKS3TJ326699": null,
-    "1GTP1BEK6T1290955": "2026-12-31T17:00:04.170Z",
-    "1GTP1BEK4T1322768": "2026-12-31T17:00:04.170Z",
-    "1GTP1BEK4T1295524": "2026-12-31T17:00:04.170Z",
-    "1GTP1BEK7T1331318": "2026-12-31T17:00:04.170Z",
-    "1GTP1BEK6T1332900": "2026-12-31T17:00:04.170Z",
+    "1GTP1BEK6T1290955": "2027-01-01T12:00:03.330Z",
+    "1GTP1BEK4T1322768": "2027-01-01T12:00:03.330Z",
+    "1GTP1BEK4T1295524": "2027-01-01T12:00:03.330Z",
+    "1GTP1BEK7T1331318": "2027-01-01T12:00:03.330Z",
+    "1GTP1BEK6T1332900": "2027-01-01T12:00:03.330Z",
     "1GTP1BEK9S1230599": null,
     "1GKB0RDC7RU104478": null,
-    "3GTUUPEM9VG105164": "2026-12-31T17:00:04.170Z",
-    "3GTUUPE80VG107548": "2026-12-31T17:00:04.170Z",
-    "3GTUUPEMXVG104461": "2026-12-31T17:00:04.170Z",
+    "3GTUUPEM9VG105164": "2027-01-01T12:00:03.330Z",
+    "3GTUUPE80VG107548": "2027-01-01T12:00:03.330Z",
+    "3GTUUPEMXVG104461": "2027-01-01T12:00:03.330Z",
     "1GTUUEE80TZ214455": null,
     "3GTP9EEL7MG410526": null,
     "3GTP9EEL9LG155585": null,
-    "1GTPHGE89TZ544639": "2026-12-31T17:00:04.170Z",
-    "1GTPHGE87TZ544915": "2026-12-31T17:00:04.170Z",
-    "1GTUUGE86TZ466285": "2026-12-31T17:00:04.170Z",
-    "3GTUUKE80VG108945": "2026-12-31T17:00:04.170Z",
-    "1GTUUCED9TZ532253": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE89TZ545734": "2026-12-31T17:00:04.170Z",
-    "1GTPHCE85TZ545618": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE82TZ545610": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE83TZ545700": "2026-12-31T17:00:04.170Z",
-    "1GTPHCE89TZ548621": "2026-12-31T17:00:04.170Z",
-    "1GTPHCE8XTZ548322": "2026-12-31T17:00:04.170Z",
-    "3GTUUCED4TG525775": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE88TZ509033": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE8XTZ509017": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE87TZ509041": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE89TZ509350": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE87TZ509086": "2026-12-31T17:00:04.170Z",
-    "3GTUUCE80TG470602": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE83TZ511823": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE88TZ511767": "2026-12-31T17:00:04.170Z",
-    "1GTUUCE81TZ511996": "2026-12-31T17:00:04.170Z",
-    "3GTUUCED9TG522385": "2026-12-31T17:00:04.170Z",
-    "1GTPUJEK0TZ415029": "2026-12-31T17:00:04.170Z",
+    "1GTPHGE89TZ544639": "2027-01-01T12:00:03.330Z",
+    "1GTPHGE87TZ544915": "2027-01-01T12:00:03.330Z",
+    "1GTUUGE86TZ466285": "2027-01-01T12:00:03.330Z",
+    "3GTUUKE80VG108945": "2027-01-01T12:00:03.330Z",
+    "1GTUUCED9TZ532253": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE89TZ545734": "2027-01-01T12:00:03.330Z",
+    "1GTPHCE85TZ545618": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE82TZ545610": "2027-01-01T12:00:03.330Z",
+    "1GTPHCE89TZ548621": "2027-01-01T12:00:03.330Z",
+    "1GTPHCE8XTZ548322": "2027-01-01T12:00:03.330Z",
+    "3GTUUCED4TG525775": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE88TZ509033": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE8XTZ509017": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE87TZ509041": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE89TZ509350": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE87TZ509086": "2027-01-01T12:00:03.330Z",
+    "3GTUUCE80TG470602": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE83TZ511823": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE88TZ511767": "2027-01-01T12:00:03.330Z",
+    "1GTUUCE81TZ511996": "2027-01-01T12:00:03.330Z",
+    "3GTUUCED9TG522385": "2027-01-01T12:00:03.330Z",
     "1GTUUCED7RZ156564": null,
-    "1GTRUAEK2TZ325812": "2026-12-31T17:00:04.170Z",
-    "1GTRUAED6TZ278821": "2026-12-31T17:00:04.170Z",
-    "3GTPHAED2TG495245": "2026-12-31T17:00:04.170Z",
-    "1GTPHAED5TZ462921": "2026-12-31T17:00:04.170Z",
-    "3GTUUAED6TG512904": "2026-12-31T17:00:04.170Z",
-    "3GTUUAED4TG512481": "2026-12-31T17:00:04.170Z",
-    "1GTPHAED6TZ462975": "2026-12-31T17:00:04.170Z",
+    "1GTRUAEK2TZ325812": "2027-01-01T12:00:03.330Z",
+    "1GTRUAED6TZ278821": "2027-01-01T12:00:03.330Z",
+    "3GTPHAED2TG495245": "2027-01-01T12:00:03.330Z",
+    "3GTUUAED6TG512904": "2027-01-01T12:00:03.330Z",
+    "3GTUUAED4TG512481": "2027-01-01T12:00:03.330Z",
+    "1GTPHAED6TZ462975": "2027-01-01T12:00:03.330Z",
     "3GTUUBET6NG636638": null,
     "3GTU9BET2MG337549": null,
-    "3GTPHDE84TG222134": "2026-12-31T17:00:04.170Z",
-    "3GTPHDE8XTG227676": "2026-12-31T17:00:04.170Z",
-    "3GTUUDE81TG524768": "2026-12-31T17:00:04.170Z",
-    "3GTPHDE87TG522122": "2026-12-31T17:00:04.170Z",
-    "3GTUUDE83TG524772": "2026-12-31T17:00:04.170Z",
+    "3GTPHDE84TG222134": "2027-01-01T12:00:03.330Z",
+    "3GTPHDE8XTG227676": "2027-01-01T12:00:03.330Z",
+    "3GTUUDE81TG524768": "2027-01-01T12:00:03.330Z",
+    "3GTPHDE87TG522122": "2027-01-01T12:00:03.330Z",
+    "3GTUUDE83TG524772": "2027-01-01T12:00:03.330Z",
     "1GTUUDED3TZ201416": null,
     "3GTUUDED8SG246141": null,
     "3GTUUDEL9PG281060": null,
     "3GTUUDE82PG285981": null,
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": null,
-    "1GT4URE78TF445944": "2026-12-31T17:00:04.170Z",
-    "1GT4UREY2TF390013": "2026-12-31T17:00:04.170Z",
-    "1GT4UREY7TF432823": "2026-12-31T17:00:04.170Z",
+    "1GT4URE78TF445944": "2027-01-01T12:00:03.330Z",
+    "1GT4UREY2TF390013": "2027-01-01T12:00:03.330Z",
+    "1GT4UREY7TF432823": "2027-01-01T12:00:03.330Z",
     "1GT4UREY3SF314976": null,
     "1GT49REY6RF419474": null,
-    "1GT4UXEY7TF392649": "2026-12-31T17:00:04.170Z",
-    "1GT4UXEY8TF392630": "2026-12-31T17:00:04.170Z",
-    "1GT4UXEY2TF392610": "2026-12-31T17:00:04.170Z",
-    "1GT5ULE70TF410591": "2026-12-31T17:00:04.170Z",
-    "1GT5UME70TF420799": "2026-12-31T17:00:04.170Z",
-    "1GT4UME73TF442761": "2026-12-31T17:00:04.170Z",
-    "1GT4UNEY9TF436221": "2026-12-31T17:00:04.170Z",
-    "1GT4UNE78TF450778": "2026-12-31T17:00:04.170Z",
-    "1GT4UNE74TF450566": "2026-12-31T17:00:04.170Z",
-    "1GT4UVEYXTF391709": "2026-12-31T17:00:04.170Z",
-    "1GT4UWEY4TF162688": "2026-12-31T17:00:04.170Z",
-    "1GT4UYEY2TF380253": "2026-12-31T17:00:04.170Z",
-    "1GT4UYEY9TF392657": "2026-12-31T17:00:04.170Z",
-    "1GT4UYEY2TF394055": "2026-12-31T17:00:04.170Z",
-    "1GT4UYEY6TF393944": "2026-12-31T17:00:04.170Z",
-    "3GKALZEG9VL225229": "2026-12-31T17:00:04.170Z",
-    "3GKALUEG1VL271172": "2026-12-31T17:00:04.170Z",
+    "1GT4UXEY7TF392649": "2027-01-01T12:00:03.330Z",
+    "1GT4UXEY8TF392630": "2027-01-01T12:00:03.330Z",
+    "1GT4UXEY2TF392610": "2027-01-01T12:00:03.330Z",
+    "1GT5ULE70TF410591": "2027-01-01T12:00:03.330Z",
+    "1GT5UME70TF420799": "2027-01-01T12:00:03.330Z",
+    "1GT4UME73TF442761": "2027-01-01T12:00:03.330Z",
+    "1GT4UNEY9TF436221": "2027-01-01T12:00:03.330Z",
+    "1GT4UNE78TF450778": "2027-01-01T12:00:03.330Z",
+    "1GT4UNE74TF450566": "2027-01-01T12:00:03.330Z",
+    "1GT4UVEYXTF391709": "2027-01-01T12:00:03.330Z",
+    "1GT4UWEY4TF162688": "2027-01-01T12:00:03.330Z",
+    "1GT4UYEY2TF380253": "2027-01-01T12:00:03.330Z",
+    "1GT4UYEY9TF392657": "2027-01-01T12:00:03.330Z",
+    "1GT4UYEY2TF394055": "2027-01-01T12:00:03.330Z",
+    "1GT4UYEY6TF393944": "2027-01-01T12:00:03.330Z",
+    "3GKALZEG9VL225229": "2027-01-01T12:00:03.330Z",
+    "3GKALUEG1VL271172": "2027-01-01T12:00:03.330Z",
     "3GKALMEG3TL427970": null,
-    "1GKS2DKL5VR169326": "2026-12-31T17:00:04.170Z",
-    "1GKS2DKL1TR474237": "2026-12-31T17:00:04.170Z",
-    "1GKS2DK88TR448438": "2026-12-31T17:00:04.170Z",
-    "1GKS2BKD3VR130425": "2026-12-31T17:00:04.170Z",
+    "1GKS2DKL5VR169326": "2027-01-01T12:00:03.330Z",
+    "1GKS2DKL1TR474237": "2027-01-01T12:00:03.330Z",
+    "1GKS2DK88TR448438": "2027-01-01T12:00:03.330Z",
+    "1GKS2BKD3VR130425": "2027-01-01T12:00:03.330Z",
     "1GKS2BKD1NR355555": null,
     "1GKS2BKD5MR478029": null,
-    "1GKS1JKL7TR339975": "2026-12-31T17:00:04.170Z",
-    "1GKS2JKL1TR310825": "2026-12-31T17:00:04.170Z",
-    "1GKS2JKL9TR473528": "2026-12-31T17:00:04.170Z",
-    "1GKS2JKL8TR474153": "2026-12-31T17:00:04.170Z",
-    "1GKS2JKL5TR474286": "2026-12-31T17:00:04.170Z",
-    "1GKS1JKL3TR474838": "2026-12-31T17:00:04.170Z",
-    "1GKS2JKL8TR281016": "2026-12-31T17:00:04.170Z",
-    "1GKS2JK80TR448691": "2026-12-31T17:00:04.170Z",
-    "1GKS2GKD2TR211457": "2026-12-31T17:00:04.170Z",
+    "1GKS1JKL7TR339975": "2027-01-01T12:00:03.330Z",
+    "1GKS2JKL1TR310825": "2027-01-01T12:00:03.330Z",
+    "1GKS2JKL9TR473528": "2027-01-01T12:00:03.330Z",
+    "1GKS2JKL8TR474153": "2027-01-01T12:00:03.330Z",
+    "1GKS2JKL5TR474286": "2027-01-01T12:00:03.330Z",
+    "1GKS1JKL3TR474838": "2027-01-01T12:00:03.330Z",
+    "1GKS2JKL8TR281016": "2027-01-01T12:00:03.330Z",
+    "1GKS2JK80TR448691": "2027-01-01T12:00:03.330Z",
+    "1GKS2GKD2TR211457": "2027-01-01T12:00:03.330Z",
     "1GKS1GKD0PR349281": null,
-    "3GTUUPE87VG138716": "2026-12-31T17:00:04.170Z",
-    "3GTUULEN9VG125478": "2026-12-31T17:00:04.170Z",
-    "3GTUULEN4VG125470": "2026-12-31T17:00:04.170Z",
-    "1GT4UPER5VF122573": "2026-12-31T17:00:04.170Z",
+    "1GT4UPER5VF122573": "2027-01-01T12:00:03.330Z",
     "1GYFZDR43PF110295": null,
     "1GYKPHRS2PZ111186": null,
     "1G1FZ6S06P4185800": null,
     "1GCPABEK7PZ204527": null,
-    "1GCUDJED3RZ386610": null,
     "3GCPYFED7MG289501": null,
     "3GCUYGED3LG208114": null,
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
     "2C3CDZFJ3PH596723": null,
     "1FMSK7DH4MGA49030": null,
@@ -7146,7 +6829,6 @@
     "KL4AMBSL0TB203274": false,
     "KL4AMCSL8TB170188": false,
     "KL4AMCSLXTB205314": false,
-    "KL4AMCSL1TB214953": false,
     "KL4AMCSL1TB128302": false,
     "KL4AMBSL1RB163344": false,
     "KL4AMESL3TB130676": false,
@@ -7174,7 +6856,6 @@
     "KL47LCEP8TB328427": false,
     "KL47LAEP3TB304640": false,
     "KL47LAEP9TB120190": false,
-    "KL47LAEP9TB318204": false,
     "KL47LAEPXTB318406": false,
     "KL47LAEP3TB318392": false,
     "KL47LAEP2TB318237": false,
@@ -7217,7 +6898,6 @@
     "1GTUUCE89TZ545734": false,
     "1GTPHCE85TZ545618": false,
     "1GTUUCE82TZ545610": false,
-    "1GTUUCE83TZ545700": false,
     "1GTPHCE89TZ548621": false,
     "1GTPHCE8XTZ548322": false,
     "3GTUUCED4TG525775": false,
@@ -7231,12 +6911,10 @@
     "1GTUUCE88TZ511767": false,
     "1GTUUCE81TZ511996": false,
     "3GTUUCED9TG522385": false,
-    "1GTPUJEK0TZ415029": false,
     "1GTUUCED7RZ156564": false,
     "1GTRUAEK2TZ325812": false,
     "1GTRUAED6TZ278821": false,
     "3GTPHAED2TG495245": false,
-    "1GTPHAED5TZ462921": false,
     "3GTUUAED6TG512904": false,
     "3GTUUAED4TG512481": false,
     "1GTPHAED6TZ462975": false,
@@ -7252,7 +6930,6 @@
     "3GTUUDEL9PG281060": false,
     "3GTUUDE82PG285981": false,
     "1GT4UPEY7TF316221": false,
-    "1GT49PEY2RF312734": false,
     "1GT4URE78TF445944": false,
     "1GT4UREY2TF390013": false,
     "1GT4UREY7TF432823": false,
@@ -7292,17 +6969,14 @@
     "1GKS2JK80TR448691": false,
     "1GKS2GKD2TR211457": false,
     "1GKS1GKD0PR349281": false,
-    "3GTUUPE87VG138716": false,
-    "3GTUULEN9VG125478": false,
-    "3GTUULEN4VG125470": false,
     "1GT4UPER5VF122573": false,
     "1GYFZDR43PF110295": false,
     "1GYKPHRS2PZ111186": false,
     "1G1FZ6S06P4185800": false,
     "1GCPABEK7PZ204527": false,
-    "1GCUDJED3RZ386610": false,
     "3GCPYFED7MG289501": false,
     "3GCUYGED3LG208114": false,
+    "1GNSCCE07BR401254": false,
     "1GNSKPKD3RR100895": false,
     "2C3CDZFJ3PH596723": false,
     "1FMSK7DH4MGA49030": false,
@@ -7350,7 +7024,6 @@
     "KL4AMBSL0TB203274": 31369,
     "KL4AMCSL8TB170188": 32680,
     "KL4AMCSLXTB205314": 32720,
-    "KL4AMCSL1TB214953": 33564,
     "KL4AMCSL1TB128302": 32680,
     "KL4AMBSL1RB163344": null,
     "KL4AMESL3TB130676": 32480,
@@ -7378,7 +7051,6 @@
     "KL47LCEP8TB328427": 32090,
     "KL47LAEP3TB304640": 28085,
     "KL47LAEP9TB120190": null,
-    "KL47LAEP9TB318204": 29175,
     "KL47LAEPXTB318406": 28680,
     "KL47LAEP3TB318392": 28680,
     "KL47LAEP2TB318237": 29175,
@@ -7421,7 +7093,6 @@
     "1GTUUCE89TZ545734": 69190,
     "1GTPHCE85TZ545618": 64645,
     "1GTUUCE82TZ545610": 69190,
-    "1GTUUCE83TZ545700": 69190,
     "1GTPHCE89TZ548621": 64645,
     "1GTPHCE8XTZ548322": 64150,
     "3GTUUCED4TG525775": 66355,
@@ -7435,12 +7106,10 @@
     "1GTUUCE88TZ511767": 64035,
     "1GTUUCE81TZ511996": 64325,
     "3GTUUCED9TG522385": 66850,
-    "1GTPUJEK0TZ415029": 56890,
     "1GTUUCED7RZ156564": null,
     "1GTRUAEK2TZ325812": 48295,
     "1GTRUAED6TZ278821": 51240,
     "3GTPHAED2TG495245": 50830,
-    "1GTPHAED5TZ462921": 50810,
     "3GTUUAED6TG512904": 54080,
     "3GTUUAED4TG512481": 53565,
     "1GTPHAED6TZ462975": 50810,
@@ -7456,7 +7125,6 @@
     "3GTUUDEL9PG281060": null,
     "3GTUUDE82PG285981": null,
     "1GT4UPEY7TF316221": null,
-    "1GT49PEY2RF312734": null,
     "1GT4URE78TF445944": 80970,
     "1GT4UREY2TF390013": 90860,
     "1GT4UREY7TF432823": 90860,
@@ -7496,17 +7164,14 @@
     "1GKS2JK80TR448691": 101415,
     "1GKS2GKD2TR211457": 85450,
     "1GKS1GKD0PR349281": null,
-    "3GTUUPE87VG138716": 73990,
-    "3GTUULEN9VG125478": 83085,
-    "3GTUULEN4VG125470": 83685,
     "1GT4UPER5VF122573": 92130,
     "1GYFZDR43PF110295": null,
     "1GYKPHRS2PZ111186": null,
     "1G1FZ6S06P4185800": null,
     "1GCPABEK7PZ204527": null,
-    "1GCUDJED3RZ386610": null,
     "3GCPYFED7MG289501": null,
     "3GCUYGED3LG208114": null,
+    "1GNSCCE07BR401254": null,
     "1GNSKPKD3RR100895": null,
     "2C3CDZFJ3PH596723": null,
     "1FMSK7DH4MGA49030": null,
